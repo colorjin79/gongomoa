@@ -1,6 +1,40 @@
 {
- "updatedAt": "2026-11-29T07:03:16.486Z",
+ "updatedAt": "2026-11-29T22:44:41.576Z",
  "posts": [
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "서울특별시 성북구 한시임기제9호(대체인력) 채용 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45385",
+   "date": "2026-11-30",
+   "region": "성북",
+   "firstSeen": "2026-11-29T22:44:41.576Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": "2027-12-31",
+   "dl": null
+  },
+  {
+   "source": "gn-job",
+   "sourceName": "강남구일자리통합지원센터",
+   "title": "서울특별시 강남구 일반임기제공무원(7급, 안전관리자) 채용 서류전형 합격자 및 면접시험 일정 공고",
+   "url": "https://www.gangnam.go.kr/office/giesc/recruit/notice/view.do?not_ancmt_mgt_no=66203&mid=giesc_recruit_notice",
+   "date": "2026-11-30",
+   "region": "강남",
+   "firstSeen": "2026-11-29T22:44:41.576Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "(채용공고)서울특별시 강남구 인사위원회 공고 제2026-1845호 2026-11-30 | 중대재해예방실 강남구 중대재해예방실에서 일반임기제공무원(7급, 안전관리자) 채용 서류전형 합격자 및…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
   {
    "source": "artmore-job",
    "sourceName": "아트모아 채용",
@@ -33,6 +67,108 @@
    "summary": "",
    "ai": false,
    "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "nowon-gu",
+   "sourceName": "노원구청",
+   "title": "2027년 어르신일자리 및 사회활동 지원사업 전담인력(기간제근로자) 채용 최종합격자 공고(2026-11-30~2026-11-30)",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1003&q_bbscttSn=20261129163750189",
+   "date": "2026-11-29",
+   "region": "노원",
+   "firstSeen": "2026-11-29T22:44:41.576Z",
+   "category": "채용",
+   "audiences": [
+    "중장년·어르신"
+   ],
+   "summary": "2027년 어르신일자리 및 사회활동 지원사업 전담인력(기간제근로자) 채용 최종합격자 공고…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "gcn-gu",
+   "sourceName": "금천구청",
+   "title": "시흥1동 자치회관 프로그램 강사모집 공고",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&bbsNo=4&nttNo=271929",
+   "date": "2026-11-29",
+   "region": "금천",
+   "firstSeen": "2026-11-29T22:44:41.576Z",
+   "category": "강사모집",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "담당부서 시흥1동 연락처 02-2104-5643 작성일 2026.11.29 서울특별시 금천구 주민자치회 실시 및 자치회관 설치·운영에 관한 조례」제 39조 및 「시흥1동 주민자치회 및 자치회관…",
+   "ai": false,
+   "deadline": "2026-12-08",
+   "dl": null
+  },
+  {
+   "source": "gcn-gu",
+   "sourceName": "금천구청",
+   "title": "2027년 1분기 시흥1동 자치회관 프로그램 수강생 모집 공고",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&bbsNo=4&nttNo=271928",
+   "date": "2026-11-29",
+   "region": "금천",
+   "firstSeen": "2026-11-29T22:44:41.576Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "담당부서 시흥1동 연락처 02-2104-5643 작성일 2026.11.29 ｢서울특별시 금천구 주민자치회 실시 및 자치회관 설치·운영에 관한 조례｣ 에 따라 2027년 1분기 시흥1동 자치회관…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "[구인] 제5회 국민일보 아르브뤼미술상 코디네이터 모집",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=95890",
+   "date": "2026-11-29",
+   "region": "종로",
+   "deadline": "2026-12-03",
+   "firstSeen": "2026-11-29T22:44:41.576Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "국민일보 채용. 근무지 서울 종로구 대학로 112 (동숭동). 신입. 월급 0원 ~ 0원. 마감…",
+   "ai": false,
+   "dl": null
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "예술의전당 음악당.오페라하우스 하우스 어텐던트 2026년 12월 모집 (11/27 ~ 12/8)",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=95889",
+   "date": "2026-11-29",
+   "region": "서초",
+   "deadline": "2026-12-08",
+   "firstSeen": "2026-11-29T22:44:41.576Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "예술의전당 채용. 근무지 서울 서초구 남부순환로 2406 (서초동). 경력무관. 시급 11,000원 ~ 16,500원. 마감…",
+   "ai": false,
+   "dl": null
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "[할리퀸크리에이션즈] 서울숲 씨어터 하우스 스태프 모집 공고 (성동구)",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=95888",
+   "date": "2026-11-29",
+   "region": "성동",
+   "deadline": null,
+   "firstSeen": "2026-11-29T22:44:41.576Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "할리퀸크리에이션즈 채용. 근무지 서울 성동구 서울숲2길 32-14 (성수동1가, 갤러리아 포레). 경력무관. 시급 10,320원 ~ 10,320원. 마감 원문…",
+   "ai": false,
    "dl": null
   },
   {
@@ -1660,7 +1796,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45388",
    "date": "2026-11-27",
    "region": "성북",
-   "firstSeen": "2026-11-29T07:03:16.486Z",
+   "firstSeen": "2026-11-29T22:44:41.576Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -1677,7 +1813,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45353",
    "date": "2026-11-27",
    "region": "성북",
-   "firstSeen": "2026-11-29T07:03:16.486Z",
+   "firstSeen": "2026-11-29T22:44:41.576Z",
    "category": "채용",
    "audiences": [
     "아동·청소년"
@@ -2935,7 +3071,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45358",
    "date": "2026-11-26",
    "region": "성북",
-   "firstSeen": "2026-11-29T07:03:16.486Z",
+   "firstSeen": "2026-11-29T22:44:41.576Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -2952,7 +3088,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45355",
    "date": "2026-11-26",
    "region": "성북",
-   "firstSeen": "2026-11-29T07:03:16.486Z",
+   "firstSeen": "2026-11-29T22:44:41.576Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -2969,7 +3105,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45352",
    "date": "2026-11-26",
    "region": "성북",
-   "firstSeen": "2026-11-29T07:03:16.486Z",
+   "firstSeen": "2026-11-29T22:44:41.576Z",
    "category": "채용",
    "audiences": [
     "청년"
@@ -2986,7 +3122,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45342",
    "date": "2026-11-26",
    "region": "성북",
-   "firstSeen": "2026-11-29T07:03:16.486Z",
+   "firstSeen": "2026-11-29T22:44:41.576Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -2994,6 +3130,23 @@
    "summary": "",
    "ai": false,
    "deadline": "2026-12-10",
+   "dl": null
+  },
+  {
+   "source": "nowon-gu",
+   "sourceName": "노원구청",
+   "title": "서울특별시 노원구 시간선택제임기제공무원 라급 (하천 유지관리원) 채용 공고(2026-12-14~2026-12-16)",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1003&q_bbscttSn=20261126171502376",
+   "date": "2026-11-26",
+   "region": "노원",
+   "firstSeen": "2026-11-29T22:44:41.576Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "서울특별시 노원구 시간선택제임기제공무원 라급 (하천 유지관리원) 채용 공고…",
+   "ai": false,
+   "deadline": null,
    "dl": null
   },
   {
@@ -4485,7 +4638,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45339",
    "date": "2026-11-25",
    "region": "성북",
-   "firstSeen": "2026-11-29T07:03:16.486Z",
+   "firstSeen": "2026-11-29T22:44:41.576Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -4502,7 +4655,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45334",
    "date": "2026-11-25",
    "region": "성북",
-   "firstSeen": "2026-11-29T07:03:16.486Z",
+   "firstSeen": "2026-11-29T22:44:41.576Z",
    "category": "채용",
    "audiences": [
     "중장년·어르신"
@@ -5864,24 +6017,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45330",
    "date": "2026-11-24",
    "region": "성북",
-   "firstSeen": "2026-11-29T07:03:16.486Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "서울특별시 성북구 시간선택제임기제공무원 (나급, 구조분야) 최종 면접합격자(임용후보자) 발표 및 등록 안내",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45322",
-   "date": "2026-11-24",
-   "region": "성북",
-   "firstSeen": "2026-11-29T07:03:16.486Z",
+   "firstSeen": "2026-11-29T22:44:41.576Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
