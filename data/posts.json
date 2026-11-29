@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T22:41:41.428Z",
+ "updatedAt": "2026-11-29T07:03:16.486Z",
  "posts": [
   {
    "source": "artmore-job",
@@ -16,6 +16,23 @@
    ],
    "summary": "엠(M)발레단 채용. 근무지 서울 서대문구 연희로 103 (연희동). 경력무관. 월급 1,500,000원 ~ 1,800,000원. 마감 원문…",
    "ai": false,
+   "dl": null
+  },
+  {
+   "source": "gn-job",
+   "sourceName": "강남구일자리통합지원센터",
+   "title": "구인정보(11월 5주차)",
+   "url": "https://www.gangnam.go.kr/office/giesc/board/giesc_center_notice/71/view.do?mid=giesc_center_notice",
+   "date": "2026-11-29",
+   "region": "강남",
+   "firstSeen": "2026-11-29T07:03:16.486Z",
+   "category": "운영안내",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
    "dl": null
   },
   {
@@ -1643,7 +1660,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45388",
    "date": "2026-11-27",
    "region": "성북",
-   "firstSeen": "2026-11-28T22:41:41.428Z",
+   "firstSeen": "2026-11-29T07:03:16.486Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -1660,7 +1677,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45353",
    "date": "2026-11-27",
    "region": "성북",
-   "firstSeen": "2026-11-28T22:41:41.428Z",
+   "firstSeen": "2026-11-29T07:03:16.486Z",
    "category": "채용",
    "audiences": [
     "아동·청소년"
@@ -2918,7 +2935,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45358",
    "date": "2026-11-26",
    "region": "성북",
-   "firstSeen": "2026-11-28T22:41:41.428Z",
+   "firstSeen": "2026-11-29T07:03:16.486Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -2935,7 +2952,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45355",
    "date": "2026-11-26",
    "region": "성북",
-   "firstSeen": "2026-11-28T22:41:41.428Z",
+   "firstSeen": "2026-11-29T07:03:16.486Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -2952,7 +2969,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45352",
    "date": "2026-11-26",
    "region": "성북",
-   "firstSeen": "2026-11-28T22:41:41.428Z",
+   "firstSeen": "2026-11-29T07:03:16.486Z",
    "category": "채용",
    "audiences": [
     "청년"
@@ -2969,7 +2986,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45342",
    "date": "2026-11-26",
    "region": "성북",
-   "firstSeen": "2026-11-28T22:41:41.428Z",
+   "firstSeen": "2026-11-29T07:03:16.486Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -4468,7 +4485,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45339",
    "date": "2026-11-25",
    "region": "성북",
-   "firstSeen": "2026-11-28T22:41:41.428Z",
+   "firstSeen": "2026-11-29T07:03:16.486Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -4485,7 +4502,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45334",
    "date": "2026-11-25",
    "region": "성북",
-   "firstSeen": "2026-11-28T22:41:41.428Z",
+   "firstSeen": "2026-11-29T07:03:16.486Z",
    "category": "채용",
    "audiences": [
     "중장년·어르신"
@@ -5847,7 +5864,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45330",
    "date": "2026-11-24",
    "region": "성북",
-   "firstSeen": "2026-11-28T22:41:41.428Z",
+   "firstSeen": "2026-11-29T07:03:16.486Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -5864,7 +5881,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45322",
    "date": "2026-11-24",
    "region": "성북",
-   "firstSeen": "2026-11-28T22:41:41.428Z",
+   "firstSeen": "2026-11-29T07:03:16.486Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
