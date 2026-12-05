@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T07:04:09.995Z",
+ "updatedAt": "2026-12-05T22:43:19.308Z",
  "posts": [
   {
    "source": "gcn-gu",
@@ -32,6 +32,23 @@
     "시민 일반"
    ],
    "summary": "에스더쉬퍼 채용. 근무지 서울 용산구 한남대로46길 24 (한남동). 경력무관. 월급 0원 ~ 0원. 마감 원문…",
+   "ai": false,
+   "dl": null
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "[할리퀸크리에이션즈] [HQC KIDS] 뮤지컬 알사탕 음향 오퍼레이터 모집",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=95978",
+   "date": "2026-12-05",
+   "region": "성동",
+   "deadline": null,
+   "firstSeen": "2026-12-05T22:43:19.308Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "할리퀸크리에이션즈 채용. 근무지 서울 성동구 서울숲2길 32-14 (성수동1가, 갤러리아 포레). 경력무관. 일급 0원 ~ 0원. 마감 원문…",
    "ai": false,
    "dl": null
   },
@@ -1319,7 +1336,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45462",
    "date": "2026-12-04",
    "region": "성북",
-   "firstSeen": "2026-12-05T07:04:09.995Z",
+   "firstSeen": "2026-12-05T22:43:19.308Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -1336,7 +1353,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45458",
    "date": "2026-12-04",
    "region": "성북",
-   "firstSeen": "2026-12-05T07:04:09.995Z",
+   "firstSeen": "2026-12-05T22:43:19.308Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -1353,7 +1370,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45453",
    "date": "2026-12-04",
    "region": "성북",
-   "firstSeen": "2026-12-05T07:04:09.995Z",
+   "firstSeen": "2026-12-05T22:43:19.308Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -1370,7 +1387,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45437",
    "date": "2026-12-04",
    "region": "성북",
-   "firstSeen": "2026-12-05T07:04:09.995Z",
+   "firstSeen": "2026-12-05T22:43:19.308Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -1379,6 +1396,57 @@
    "ai": false,
    "deadline": null,
    "dl": "closed"
+  },
+  {
+   "source": "gangdong-gu",
+   "sourceName": "강동구청",
+   "title": "[모집] 2026 강동구 사회적경제 아카데미 설립기초교육 교육생 모집 (~12.10.)",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158637",
+   "date": "2026-12-04",
+   "region": "강동",
+   "firstSeen": "2026-12-05T22:43:19.308Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": "2026-12-10",
+   "dl": null
+  },
+  {
+   "source": "gangdong-gu",
+   "sourceName": "강동구청",
+   "title": "2027년 정미년 구정보고회 참여자 모집 안내",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158623",
+   "date": "2026-12-04",
+   "region": "강동",
+   "firstSeen": "2026-12-05T22:43:19.308Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "<< 2027년 정미년(丁未年) 구정보고회 참여자 모집 안내 >> 강동구의 비전을 공유하고 구민의 다양한 의견을 청취하고자 \"2027년 정미년 구정보고회\"를 아래와 같이 개최하오니 관심있는 분들의…",
+   "ai": false,
+   "deadline": "2027-01-22",
+   "dl": null
+  },
+  {
+   "source": "gangdong-gu",
+   "sourceName": "강동구청",
+   "title": "[공군 제15비행단] 야간비행훈련 실시 협조사항 안내(12월2주)",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_075/158641",
+   "date": "2026-12-04",
+   "region": "강동",
+   "firstSeen": "2026-12-05T22:43:19.308Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "공군 제15비행단 야간비행훈련 계획에 따른 협조사항을 다음과 같이 안내드립니다. - 훈련일시: 2026년 12월9일(수) / 22시 이전까지 - 비행이유: 대한민국 영공방위 및 항공작전능력 향상…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
   },
   {
    "source": "sb-gu",
@@ -2441,7 +2509,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45443",
    "date": "2026-12-03",
    "region": "성북",
-   "firstSeen": "2026-12-05T07:04:09.995Z",
+   "firstSeen": "2026-12-05T22:43:19.308Z",
    "category": "프로그램",
    "audiences": [
     "시민 일반"
@@ -2458,7 +2526,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45417",
    "date": "2026-12-03",
    "region": "성북",
-   "firstSeen": "2026-12-05T07:04:09.995Z",
+   "firstSeen": "2026-12-05T22:43:19.308Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -2475,7 +2543,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45404",
    "date": "2026-12-03",
    "region": "성북",
-   "firstSeen": "2026-12-05T07:04:09.995Z",
+   "firstSeen": "2026-12-05T22:43:19.308Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -2492,7 +2560,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45400",
    "date": "2026-12-03",
    "region": "성북",
-   "firstSeen": "2026-12-05T07:04:09.995Z",
+   "firstSeen": "2026-12-05T22:43:19.308Z",
    "category": "채용",
    "audiences": [
     "가족·다문화"
@@ -2500,6 +2568,125 @@
    "summary": "",
    "ai": false,
    "deadline": "2026-12-10",
+   "dl": null
+  },
+  {
+   "source": "gangdong-gu",
+   "sourceName": "강동구청",
+   "title": "위반건축물 양성화 안내",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158612",
+   "date": "2026-12-03",
+   "region": "강동",
+   "firstSeen": "2026-12-05T22:43:19.308Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gangdong-gu",
+   "sourceName": "강동구청",
+   "title": "[고덕비즈밸리 (주)그린스토어] 어린이 과학교실 12월 참가자 모집👩‍⚕🧪",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158610",
+   "date": "2026-12-03",
+   "region": "강동",
+   "firstSeen": "2026-12-05T22:43:19.308Z",
+   "category": "프로그램",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "고덕비즈밸리 입주기업 ㈜그린스토어에서 주관하여 진행하는 “어린이 과학교실”의 12월 신청자를 모집하오니 주민 여러분들의 많은 관심과 참여 부탁드립니다. <12월 체험: 잠수함을 만들어보자> ○…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gangdong-gu",
+   "sourceName": "강동구청",
+   "title": "【강동커리어플러스센터】 2027년 장애인일자리(시간제, 복지) 참여자 모집 공고",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_075/158621",
+   "date": "2026-12-03",
+   "region": "강동",
+   "firstSeen": "2026-12-05T22:43:19.308Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "강동커리어플러스센터에서 2027년 장애인일자리사업(시간제, 복지) 참여자를 모집하오니 많은 지원 바랍니다. 자세한 사항은 붙임 자료를 참고하여 주시기 바랍니다. 붙임 공고문 및 신청서식 각…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gangdong-gu",
+   "sourceName": "강동구청",
+   "title": "【강동어울림복지관】 2027년 장애인일자리(복지) 참여자 모집 공고",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_075/158618",
+   "date": "2026-12-03",
+   "region": "강동",
+   "firstSeen": "2026-12-05T22:43:19.308Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "강동어울림복지관에서 2027년 장애인일자리사업(복지) 참여자를 모집하오니 많은 지원 바랍니다. 자세한 사항은 붙임 자료를 참고하여 주시기 바랍니다. 붙임 1. 모집 홍보물 및 공고문 각 1부.…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gangdong-gu",
+   "sourceName": "강동구청",
+   "title": "【강동그린나래복지센터】 2027년 장애인일자리(복지,특화형) 참여자 모집 공고",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_075/158609",
+   "date": "2026-12-03",
+   "region": "강동",
+   "firstSeen": "2026-12-05T22:43:19.308Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "강동그린나래복지센터에서 2027년 장애인일자리사업(복지, 특화형) 참여자를 모집하오니 많은 지원 바랍니다. 자세한 사항은 붙임 자료를 참고하여 주시기 바랍니다. 붙임 공고문 및 신청서식 각…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gangdong-gu",
+   "sourceName": "강동구청",
+   "title": "【강동장애인자립생활센터】 2027년 장애인일자리(복지) 참여자 모집 공고",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_075/158608",
+   "date": "2026-12-03",
+   "region": "강동",
+   "firstSeen": "2026-12-05T22:43:19.308Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "강동장애인자립생활센터에서 2027년 장애인일자리사업(복지) 참여자를 모집하오니 많은 지원 바랍니다. 자세한 사항은 붙임 자료를 참고하여 주시기 바랍니다. 붙임 1. 모집 홍보물 및 공고문 각…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gangdong-gu",
+   "sourceName": "강동구청",
+   "title": "【강동장애인자립생활센터】 2027년 장애인일자리(시간제) 참여자 모집 공고",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_075/158606",
+   "date": "2026-12-03",
+   "region": "강동",
+   "firstSeen": "2026-12-05T22:43:19.308Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "강동장애인자립생활센터에서 2027년 장애인일자리사업(시간제) 참여자를 모집하오니 많은 지원 바랍니다. 자세한 사항은 붙임 자료를 참고하여 주시기 바랍니다. 붙임 1. 모집 홍보물 및 공고문 각…",
+   "ai": false,
+   "deadline": null,
    "dl": null
   },
   {
@@ -3665,7 +3852,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45422",
    "date": "2026-12-02",
    "region": "성북",
-   "firstSeen": "2026-12-05T07:04:09.995Z",
+   "firstSeen": "2026-12-05T22:43:19.308Z",
    "category": "채용",
    "audiences": [
     "중장년·어르신"
@@ -5400,7 +5587,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45403",
    "date": "2026-12-01",
    "region": "성북",
-   "firstSeen": "2026-12-05T07:04:09.995Z",
+   "firstSeen": "2026-12-05T22:43:19.308Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
