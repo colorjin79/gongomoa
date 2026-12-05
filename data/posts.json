@@ -1,6 +1,40 @@
 {
- "updatedAt": "2026-12-04T22:51:45.038Z",
+ "updatedAt": "2026-12-05T07:04:09.995Z",
  "posts": [
+  {
+   "source": "gcn-gu",
+   "sourceName": "금천구청",
+   "title": "2027년 1분기 가산동 자치회관 프로그램 수강생 모집 공고",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&bbsNo=4&nttNo=272060",
+   "date": "2026-12-05",
+   "region": "금천",
+   "firstSeen": "2026-12-05T07:04:09.995Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "담당부서 가산동 연락처 02-2104-5202 작성일 2026.12.05 서울특별시 금천구 가산동 주민자치회에서 『서울특별시 금천구 주민자치회 실시 및 자치회관 설치·운영에 관한…",
+   "ai": false,
+   "deadline": "2027-03-31",
+   "dl": null
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "에스더쉬퍼 서울 전시장 지킴이 모집 공고",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=95977",
+   "date": "2026-12-05",
+   "region": "용산",
+   "deadline": null,
+   "firstSeen": "2026-12-05T07:04:09.995Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "에스더쉬퍼 채용. 근무지 서울 용산구 한남대로46길 24 (한남동). 경력무관. 월급 0원 ~ 0원. 마감 원문…",
+   "ai": false,
+   "dl": null
+  },
   {
    "source": "gn-job",
    "sourceName": "강남구일자리통합지원센터",
@@ -752,74 +786,6 @@
    "dl": null
   },
   {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "서울 매력일자리 아나운서 및 소셜미디어(유튜브) 제작 전문가 최종합격자 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45462",
-   "date": "2026-12-04",
-   "region": "성북",
-   "firstSeen": "2026-12-04T22:51:45.038Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "성북구 도로굴착복구업무보조원(기간제) 채용 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45458",
-   "date": "2026-12-04",
-   "region": "성북",
-   "firstSeen": "2026-12-04T22:51:45.038Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": "2026-12-17",
-   "dl": null
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "2027년 공동주택 커뮤니티 플래너 채용 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45453",
-   "date": "2026-12-04",
-   "region": "성북",
-   "firstSeen": "2026-12-04T22:51:45.038Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": "2026-12-15",
-   "dl": null
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "2027년 통합사례관리사(기간제근로자) 채용 면접심사 결과 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45437",
-   "date": "2026-12-04",
-   "region": "성북",
-   "firstSeen": "2026-12-04T22:51:45.038Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
    "source": "seoul-youth",
    "sourceName": "서울청년센터",
    "title": "[서울청년센터 성북] 12월 프로그램 캘린더",
@@ -1345,6 +1311,74 @@
    "summary": "한국방송협회 채용. 근무지 서울특별시 양천구 목동동로 233. 경력무관. 월급 3,300,000원 ~ 3,300,000원. 마감…",
    "ai": false,
    "dl": null
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "서울 매력일자리 아나운서 및 소셜미디어(유튜브) 제작 전문가 최종합격자 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45462",
+   "date": "2026-12-04",
+   "region": "성북",
+   "firstSeen": "2026-12-05T07:04:09.995Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "성북구 도로굴착복구업무보조원(기간제) 채용 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45458",
+   "date": "2026-12-04",
+   "region": "성북",
+   "firstSeen": "2026-12-05T07:04:09.995Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": "2026-12-17",
+   "dl": null
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "2027년 공동주택 커뮤니티 플래너 채용 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45453",
+   "date": "2026-12-04",
+   "region": "성북",
+   "firstSeen": "2026-12-05T07:04:09.995Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": "2026-12-15",
+   "dl": null
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "2027년 통합사례관리사(기간제근로자) 채용 면접심사 결과 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45437",
+   "date": "2026-12-04",
+   "region": "성북",
+   "firstSeen": "2026-12-05T07:04:09.995Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
   },
   {
    "source": "sb-gu",
@@ -2384,13 +2418,30 @@
    "dl": null
   },
   {
+   "source": "p50-gch",
+   "sourceName": "금천50플러스센터",
+   "title": "[공고] 2027년 금천50플러스센터 인생설계 교육사업 상반기 ‘금빛학교:모음교실’ 교육 콘텐츠 공모 최종합격 발표",
+   "url": "https://www.50plus.or.kr/gch/detail.do?id=78997122",
+   "date": "2026-12-03",
+   "region": "금천",
+   "firstSeen": "2026-12-04T22:51:45.038Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "중장년·어르신"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
    "source": "sb-gu-gosi",
    "sourceName": "성북구청",
    "title": "2027년 상반기 모아센터(마을관리사무소) 동행일자리 사업 참여자 모집 재공고",
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45443",
    "date": "2026-12-03",
    "region": "성북",
-   "firstSeen": "2026-12-04T22:51:45.038Z",
+   "firstSeen": "2026-12-05T07:04:09.995Z",
    "category": "프로그램",
    "audiences": [
     "시민 일반"
@@ -2407,7 +2458,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45417",
    "date": "2026-12-03",
    "region": "성북",
-   "firstSeen": "2026-12-04T22:51:45.038Z",
+   "firstSeen": "2026-12-05T07:04:09.995Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -2424,7 +2475,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45404",
    "date": "2026-12-03",
    "region": "성북",
-   "firstSeen": "2026-12-04T22:51:45.038Z",
+   "firstSeen": "2026-12-05T07:04:09.995Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -2441,7 +2492,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45400",
    "date": "2026-12-03",
    "region": "성북",
-   "firstSeen": "2026-12-04T22:51:45.038Z",
+   "firstSeen": "2026-12-05T07:04:09.995Z",
    "category": "채용",
    "audiences": [
     "가족·다문화"
@@ -2450,23 +2501,6 @@
    "ai": false,
    "deadline": "2026-12-10",
    "dl": null
-  },
-  {
-   "source": "p50-gch",
-   "sourceName": "금천50플러스센터",
-   "title": "[공고] 2027년 금천50플러스센터 인생설계 교육사업 상반기 ‘금빛학교:모음교실’ 교육 콘텐츠 공모 최종합격 발표",
-   "url": "https://www.50plus.or.kr/gch/detail.do?id=78997122",
-   "date": "2026-12-03",
-   "region": "금천",
-   "firstSeen": "2026-12-04T22:51:45.038Z",
-   "category": "지원사업·공모",
-   "audiences": [
-    "중장년·어르신"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
   },
   {
    "source": "sb-gu",
@@ -3631,7 +3665,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45422",
    "date": "2026-12-02",
    "region": "성북",
-   "firstSeen": "2026-12-04T22:51:45.038Z",
+   "firstSeen": "2026-12-05T07:04:09.995Z",
    "category": "채용",
    "audiences": [
     "중장년·어르신"
@@ -5366,7 +5400,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45403",
    "date": "2026-12-01",
    "region": "성북",
-   "firstSeen": "2026-12-04T22:51:45.038Z",
+   "firstSeen": "2026-12-05T07:04:09.995Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
