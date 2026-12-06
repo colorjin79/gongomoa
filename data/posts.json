@@ -1,6 +1,23 @@
 {
- "updatedAt": "2026-12-06T07:04:00.183Z",
+ "updatedAt": "2026-12-06T22:44:15.718Z",
  "posts": [
+  {
+   "source": "gn-job",
+   "sourceName": "강남구일자리통합지원센터",
+   "title": "서울특별시 강남구 주차관리과 시간선택제임기제 공무원 마급 채용 면접시험 합격자 발표 및 등록 안내 공고",
+   "url": "https://www.gangnam.go.kr/office/giesc/recruit/notice/view.do?not_ancmt_mgt_no=66281&mid=giesc_recruit_notice",
+   "date": "2026-12-07",
+   "region": "강남",
+   "firstSeen": "2026-12-06T22:44:15.718Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "(채용공고)서울특별시 강남구 인사위원회 공고 제2026-1849호 2026-12-07 | 주차관리과 서울특별시 강남구 주차관리과 시간선택제임기제 공무원 마급 채용 면접시험 합격자의 발표 및 등록…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
   {
    "source": "nowon-gu",
    "sourceName": "노원구청",
@@ -13,6 +30,23 @@
    "audiences": [
     "가족·다문화",
     "소상공인·사회적기업"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "nowon-gu",
+   "sourceName": "노원구청",
+   "title": "정부 인증기관 가사서비스 누리집「가사랑」안내",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261206164426378",
+   "date": "2026-12-06",
+   "region": "노원",
+   "firstSeen": "2026-12-06T22:44:15.718Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
    ],
    "summary": "",
    "ai": false,
@@ -1405,7 +1439,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45462",
    "date": "2026-12-04",
    "region": "성북",
-   "firstSeen": "2026-12-06T07:04:00.183Z",
+   "firstSeen": "2026-12-06T22:44:15.718Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -1422,7 +1456,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45458",
    "date": "2026-12-04",
    "region": "성북",
-   "firstSeen": "2026-12-06T07:04:00.183Z",
+   "firstSeen": "2026-12-06T22:44:15.718Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -1439,7 +1473,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45453",
    "date": "2026-12-04",
    "region": "성북",
-   "firstSeen": "2026-12-06T07:04:00.183Z",
+   "firstSeen": "2026-12-06T22:44:15.718Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -1456,7 +1490,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45437",
    "date": "2026-12-04",
    "region": "성북",
-   "firstSeen": "2026-12-06T07:04:00.183Z",
+   "firstSeen": "2026-12-06T22:44:15.718Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -2646,7 +2680,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45443",
    "date": "2026-12-03",
    "region": "성북",
-   "firstSeen": "2026-12-06T07:04:00.183Z",
+   "firstSeen": "2026-12-06T22:44:15.718Z",
    "category": "프로그램",
    "audiences": [
     "시민 일반"
@@ -2663,7 +2697,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45417",
    "date": "2026-12-03",
    "region": "성북",
-   "firstSeen": "2026-12-06T07:04:00.183Z",
+   "firstSeen": "2026-12-06T22:44:15.718Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -2680,7 +2714,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45404",
    "date": "2026-12-03",
    "region": "성북",
-   "firstSeen": "2026-12-06T07:04:00.183Z",
+   "firstSeen": "2026-12-06T22:44:15.718Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -2697,7 +2731,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45400",
    "date": "2026-12-03",
    "region": "성북",
-   "firstSeen": "2026-12-06T07:04:00.183Z",
+   "firstSeen": "2026-12-06T22:44:15.718Z",
    "category": "채용",
    "audiences": [
     "가족·다문화"
@@ -2705,6 +2739,23 @@
    "summary": "",
    "ai": false,
    "deadline": "2026-12-10",
+   "dl": null
+  },
+  {
+   "source": "nowon-gu",
+   "sourceName": "노원구청",
+   "title": "2026.11.23. 공동주택 품질점검단 점검 결과",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261203140123678",
+   "date": "2026-12-03",
+   "region": "노원",
+   "firstSeen": "2026-12-06T22:44:15.718Z",
+   "category": "운영안내",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
    "dl": null
   },
   {
@@ -3870,7 +3921,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45422",
    "date": "2026-12-02",
    "region": "성북",
-   "firstSeen": "2026-12-06T07:04:00.183Z",
+   "firstSeen": "2026-12-06T22:44:15.718Z",
    "category": "채용",
    "audiences": [
     "중장년·어르신"
@@ -3878,6 +3929,23 @@
    "summary": "",
    "ai": false,
    "deadline": "2026-12-10",
+   "dl": null
+  },
+  {
+   "source": "nowon-gu",
+   "sourceName": "노원구청",
+   "title": "노원구 겨울방학 서울아이 든든한끼 운영 안내",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261202144318904",
+   "date": "2026-12-02",
+   "region": "노원",
+   "firstSeen": "2026-12-06T22:44:15.718Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
    "dl": null
   },
   {
@@ -5605,7 +5673,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45403",
    "date": "2026-12-01",
    "region": "성북",
-   "firstSeen": "2026-12-06T07:04:00.183Z",
+   "firstSeen": "2026-12-06T22:44:15.718Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
