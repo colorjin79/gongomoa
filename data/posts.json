@@ -1,6 +1,24 @@
 {
- "updatedAt": "2026-12-05T22:43:19.308Z",
+ "updatedAt": "2026-12-06T07:04:00.183Z",
  "posts": [
+  {
+   "source": "nowon-gu",
+   "sourceName": "노원구청",
+   "title": "2027년 소상공인 민간아이돌봄서비스 이용가구 1차 모집",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261206141440391",
+   "date": "2026-12-06",
+   "region": "노원",
+   "firstSeen": "2026-12-06T07:04:00.183Z",
+   "category": "기타",
+   "audiences": [
+    "가족·다문화",
+    "소상공인·사회적기업"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
   {
    "source": "gcn-gu",
    "sourceName": "금천구청",
@@ -1330,74 +1348,6 @@
    "dl": null
   },
   {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "서울 매력일자리 아나운서 및 소셜미디어(유튜브) 제작 전문가 최종합격자 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45462",
-   "date": "2026-12-04",
-   "region": "성북",
-   "firstSeen": "2026-12-05T22:43:19.308Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "성북구 도로굴착복구업무보조원(기간제) 채용 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45458",
-   "date": "2026-12-04",
-   "region": "성북",
-   "firstSeen": "2026-12-05T22:43:19.308Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": "2026-12-17",
-   "dl": null
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "2027년 공동주택 커뮤니티 플래너 채용 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45453",
-   "date": "2026-12-04",
-   "region": "성북",
-   "firstSeen": "2026-12-05T22:43:19.308Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": "2026-12-15",
-   "dl": null
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "2027년 통합사례관리사(기간제근로자) 채용 면접심사 결과 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45437",
-   "date": "2026-12-04",
-   "region": "성북",
-   "firstSeen": "2026-12-05T22:43:19.308Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
    "source": "gangdong-gu",
    "sourceName": "강동구청",
    "title": "[모집] 2026 강동구 사회적경제 아카데미 설립기초교육 교육생 모집 (~12.10.)",
@@ -1447,6 +1397,74 @@
    "ai": false,
    "deadline": null,
    "dl": null
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "서울 매력일자리 아나운서 및 소셜미디어(유튜브) 제작 전문가 최종합격자 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45462",
+   "date": "2026-12-04",
+   "region": "성북",
+   "firstSeen": "2026-12-06T07:04:00.183Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "성북구 도로굴착복구업무보조원(기간제) 채용 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45458",
+   "date": "2026-12-04",
+   "region": "성북",
+   "firstSeen": "2026-12-06T07:04:00.183Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": "2026-12-17",
+   "dl": null
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "2027년 공동주택 커뮤니티 플래너 채용 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45453",
+   "date": "2026-12-04",
+   "region": "성북",
+   "firstSeen": "2026-12-06T07:04:00.183Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": "2026-12-15",
+   "dl": null
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "2027년 통합사례관리사(기간제근로자) 채용 면접심사 결과 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45437",
+   "date": "2026-12-04",
+   "region": "성북",
+   "firstSeen": "2026-12-06T07:04:00.183Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
   },
   {
    "source": "sb-gu",
@@ -2503,74 +2521,6 @@
    "dl": "closed"
   },
   {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "2027년 상반기 모아센터(마을관리사무소) 동행일자리 사업 참여자 모집 재공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45443",
-   "date": "2026-12-03",
-   "region": "성북",
-   "firstSeen": "2026-12-05T22:43:19.308Z",
-   "category": "프로그램",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": "2026-12-08",
-   "dl": null
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "성북건강관리센터 운영사업 기간제 근로자(간호사) 서류전형 합격자 및 면접 시험 안내",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45417",
-   "date": "2026-12-03",
-   "region": "성북",
-   "firstSeen": "2026-12-05T22:43:19.308Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "2027년 성북구 기간제근로자(도로보수원) 채용 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45404",
-   "date": "2026-12-03",
-   "region": "성북",
-   "firstSeen": "2026-12-05T22:43:19.308Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": "2026-12-11",
-   "dl": null
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "건강돌봄센터 기간제 근로자 채용 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45400",
-   "date": "2026-12-03",
-   "region": "성북",
-   "firstSeen": "2026-12-05T22:43:19.308Z",
-   "category": "채용",
-   "audiences": [
-    "가족·다문화"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": "2026-12-10",
-   "dl": null
-  },
-  {
    "source": "gangdong-gu",
    "sourceName": "강동구청",
    "title": "위반건축물 양성화 안내",
@@ -2687,6 +2637,74 @@
    "summary": "강동장애인자립생활센터에서 2027년 장애인일자리사업(시간제) 참여자를 모집하오니 많은 지원 바랍니다. 자세한 사항은 붙임 자료를 참고하여 주시기 바랍니다. 붙임 1. 모집 홍보물 및 공고문 각…",
    "ai": false,
    "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "2027년 상반기 모아센터(마을관리사무소) 동행일자리 사업 참여자 모집 재공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45443",
+   "date": "2026-12-03",
+   "region": "성북",
+   "firstSeen": "2026-12-06T07:04:00.183Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": "2026-12-08",
+   "dl": null
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "성북건강관리센터 운영사업 기간제 근로자(간호사) 서류전형 합격자 및 면접 시험 안내",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45417",
+   "date": "2026-12-03",
+   "region": "성북",
+   "firstSeen": "2026-12-06T07:04:00.183Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "2027년 성북구 기간제근로자(도로보수원) 채용 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45404",
+   "date": "2026-12-03",
+   "region": "성북",
+   "firstSeen": "2026-12-06T07:04:00.183Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": "2026-12-11",
+   "dl": null
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "건강돌봄센터 기간제 근로자 채용 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45400",
+   "date": "2026-12-03",
+   "region": "성북",
+   "firstSeen": "2026-12-06T07:04:00.183Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": "2026-12-10",
    "dl": null
   },
   {
@@ -3852,7 +3870,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45422",
    "date": "2026-12-02",
    "region": "성북",
-   "firstSeen": "2026-12-05T22:43:19.308Z",
+   "firstSeen": "2026-12-06T07:04:00.183Z",
    "category": "채용",
    "audiences": [
     "중장년·어르신"
@@ -5587,7 +5605,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45403",
    "date": "2026-12-01",
    "region": "성북",
-   "firstSeen": "2026-12-05T22:43:19.308Z",
+   "firstSeen": "2026-12-06T07:04:00.183Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
