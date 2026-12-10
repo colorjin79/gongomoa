@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T23:09:25.595Z",
+ "updatedAt": "2026-12-10T07:52:30.624Z",
  "posts": [
   {
    "source": "sb-gu",
@@ -16,6 +16,807 @@
    "summary": "- 2027년 겨울방학 자기주도학습·토론 프로그램 수강생 모집 -◀성북청소년미래지원센터 홈페이지 바로가기* 상세…",
    "ai": false,
    "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sb-gu",
+   "sourceName": "성북구청",
+   "title": "[집합교육] 2027년 1월 구민 정보화교육 신청(12.21.~12.22.)",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586308&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "date": "2026-12-10",
+   "region": "성북",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": "2026-12-22",
+   "dl": null
+  },
+  {
+   "source": "gb-lib",
+   "sourceName": "강북구립도서관",
+   "title": "[청소년] 성인 독서동아리, PAGE TO PEN(글쓰기 동아리) 회원모집",
+   "url": "https://www.gblib.or.kr/gangbuk/board/notice_view.do?idx=53381&gidx=0001",
+   "date": "2026-12-10",
+   "region": "강북",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "기타",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "seoul-youth",
+   "sourceName": "서울청년센터",
+   "title": "서울청년센터 성동 [성동, 용산] 12월 2주 동네정보퐁퐁",
+   "url": "https://youth.seoul.go.kr/orang/bbs/view.do?key=2309210007&pstSn=2612100015",
+   "date": "2026-12-10",
+   "region": "성동",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "프로그램",
+   "audiences": [
+    "청년"
+   ],
+   "summary": "▣ 12월 2주차 동네정보퐁퐁 도착 ┏ 생활 | 식품꾸러미 제공 나눔냉장고 캠페인 ┠ 진로 | 삼성전자, KT클라우드 현직자 특강 ┠ 건강 | 대사증후군 무료 검진 ┠ 결혼 | 결혼식 대관료 무료…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "seoul-youth",
+   "sourceName": "서울청년센터",
+   "title": "서울청년센터 동대문 [동대문] 12월 2주 동네정보퐁퐁",
+   "url": "https://youth.seoul.go.kr/orang/bbs/view.do?key=2309210007&pstSn=2612100014",
+   "date": "2026-12-10",
+   "region": "동대문",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "프로그램",
+   "audiences": [
+    "청년"
+   ],
+   "summary": "안녕하세요 서울청년센터 동대문입니다. 따뜻한 겨울이 이어지고 있는 12월 2주차가 되었습니다. 웃음 없는 하루는 허비된 하루다. (A day without laughter is a day…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "seoul-youth",
+   "sourceName": "서울청년센터",
+   "title": "서울청년센터 중구 [중구] 12월 2주 동네정보퐁퐁",
+   "url": "https://youth.seoul.go.kr/orang/bbs/view.do?key=2309210007&pstSn=2612100013",
+   "date": "2026-12-10",
+   "region": "중구",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "프로그램",
+   "audiences": [
+    "청년"
+   ],
+   "summary": "안녕하세요. 서울청년센터 중구입니다😊 어느덧 한 해도 마무리를 향해 가고 있네요. 여러분의 2026년 한 해는 어떠셨나요? 한 해를 마무리하며 오늘은 특별히 시 한 구절을 읽어드릴게요. 올 한…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "seoul-youth",
+   "sourceName": "서울청년센터",
+   "title": "서울청년센터 도봉 [도봉] 12월 2주 동네정보퐁퐁",
+   "url": "https://youth.seoul.go.kr/orang/bbs/view.do?key=2309210007&pstSn=2612100011",
+   "date": "2026-12-10",
+   "region": "도봉",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "프로그램",
+   "audiences": [
+    "청년"
+   ],
+   "summary": "안녕하세요, 데이지 매니저입니다! 곧 다가올 크리스마스 덕분에 길거리에 따뜻한 불빛이 가득한 요즘이에요. 거창한 계획이 아니어도 좋으니, 우리 청년 여러분 모두 소소하게 많이 웃는 연말 보내시길…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "seoul-youth",
+   "sourceName": "서울청년센터",
+   "title": "서울청년센터 마포 [마포, 서대문구] 12월 2주 동네정보퐁퐁",
+   "url": "https://youth.seoul.go.kr/orang/bbs/view.do?key=2309210007&pstSn=2612100010",
+   "date": "2026-12-10",
+   "region": "마포",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "프로그램",
+   "audiences": [
+    "청년"
+   ],
+   "summary": "12월 2주 차 동네정보퐁퐁💌 안녕하세요! 서울청년센터 마포입니다. 어느덧 한 해를 마무리하는 12월이에요. ☃️ 이번 동네정보퐁퐁에는 마포구·서대문구 동네 소식부터 서울시 청년정책, 겨울에…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "seoul-youth",
+   "sourceName": "서울청년센터",
+   "title": "서울청년센터 강동 [강동, 송파] 12월 2주 동네정보퐁퐁",
+   "url": "https://youth.seoul.go.kr/orang/bbs/view.do?key=2309210007&pstSn=2612100009",
+   "date": "2026-12-10",
+   "region": "강동",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "프로그램",
+   "audiences": [
+    "청년"
+   ],
+   "summary": "안녕하세요, 서울청년센터 강동입니다 :) 점심은 든든하게 드셨나요? 어느덧 올해도 딱 21일 남았네요. 연말이라 괜히 마음만 분주해지는 요즘, 거창한 계획 대신 오늘부터 ‘하루 20쪽 독서 +…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "seoul-youth",
+   "sourceName": "서울청년센터",
+   "title": "서울청년센터 관악 [관악, 동작] 12월 2주 동네정보퐁퐁",
+   "url": "https://youth.seoul.go.kr/orang/bbs/view.do?key=2309210007&pstSn=2612100008",
+   "date": "2026-12-10",
+   "region": "관악",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "프로그램",
+   "audiences": [
+    "청년"
+   ],
+   "summary": "안녕하세요 서울청년센터 관악 청년문화공간 신림동쓰리룸 청년지원매니저 부니입니다 :) 어느덧 12월도 중순을 향해가며 올해가 얼마 남지 않았습니다. 연말이 다가오며 조급한 마음이 들기도 하지만,…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "seoul-youth",
+   "sourceName": "서울청년센터",
+   "title": "서울청년센터 광진 [광진 중랑] 12월 2주 동네정보퐁퐁",
+   "url": "https://youth.seoul.go.kr/orang/bbs/view.do?key=2309210007&pstSn=2612100006",
+   "date": "2026-12-10",
+   "region": "광진",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "프로그램",
+   "audiences": [
+    "청년"
+   ],
+   "summary": "2026년 12월 2주 동네정보퐁퐁 2026년 12월 2주 광진·중랑 청년정보를 모아온 <동네정보퐁퐁>을 확인하세요!…",
+   "ai": false,
+   "deadline": "2026-12-14",
+   "dl": null
+  },
+  {
+   "source": "seoul-youth",
+   "sourceName": "서울청년센터",
+   "title": "서울청년센터 강북 [강북] 12월 2주 동네정보퐁퐁",
+   "url": "https://youth.seoul.go.kr/orang/bbs/view.do?key=2309210007&pstSn=2612100002",
+   "date": "2026-12-10",
+   "region": "강북",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "프로그램",
+   "audiences": [
+    "청년"
+   ],
+   "summary": "2026년 12월 2주차 서울청년센터 강북 동네정보퐁퐁 <동네정보퐁퐁 12월 2주차 바로가기> https://www.gbmaru.com/youth/local-info/21327 서울청년센터…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "seoul-youth",
+   "sourceName": "서울청년센터",
+   "title": "서울청년센터 은평 [은평,종로] 12월 2주 동네정보퐁퐁",
+   "url": "https://youth.seoul.go.kr/orang/bbs/view.do?key=2309210007&pstSn=2612100001",
+   "date": "2026-12-10",
+   "region": "은평",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "프로그램",
+   "audiences": [
+    "청년"
+   ],
+   "summary": "띵-동! 서울청년센터 은평의 12월 2주차 동네정보퐁퐁 도착📩 📍은평구 소식 #청년도전지원사업 #나눔냉장고 #미니멀라이프 #여행작가강연 #집사진콘테스트 #정책아이디어 #영상홍보활동가 📍종로구…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "p50-nwc",
+   "sourceName": "노원50플러스센터",
+   "title": "(공개) 노원50플러스센터 2026년 11월 업무추진비",
+   "url": "https://www.50plus.or.kr/nwc/detail.do?id=79086838",
+   "date": "2026-12-10",
+   "region": "노원",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "기타",
+   "audiences": [
+    "중장년·어르신"
+   ],
+   "summary": "노원50플러스센터 2026년 11월 업무추진비 사용내역을 첨부와 같이 공개합니다. 게시기간: 2026. 12. 10.~ 2027. 6.…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "nowon-gu",
+   "sourceName": "노원구청",
+   "title": "하계청솔아파트 재건축사업 공공지원 추진위원회 구성 정비사업전문관리용역 제안서평가 결과 안내",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261210165116752",
+   "date": "2026-12-10",
+   "region": "노원",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "입찰·대관",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "nowon-gu",
+   "sourceName": "노원구청",
+   "title": "2027년도 수락산역 복합문화공간 갤러리 대관 신청 안내",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261210135048703",
+   "date": "2026-12-10",
+   "region": "노원",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "입찰·대관",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "nowon-gu",
+   "sourceName": "노원구청",
+   "title": "2027년 밥상돌봄아동식당 영양사 1차 서류심사 합격자 및 2차 면접심사 안내공고(2026-12-10~2026-12-15)",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1003&q_bbscttSn=20261210165028722",
+   "date": "2026-12-10",
+   "region": "노원",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "채용",
+   "audiences": [
+    "아동·청소년",
+    "가족·다문화"
+   ],
+   "summary": "2027년 밥상돌봄아동식당 영양사 1차 서류심사 합격자 및 2차 면접심사 안내공고…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "nowon-gu",
+   "sourceName": "노원구청",
+   "title": "서울노원지역자활센터 종사자(자활사례관리사) 채용 공고(2026-12-10~2026-12-24)",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1003&q_bbscttSn=20261210131228795",
+   "date": "2026-12-10",
+   "region": "노원",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "서울노원지역자활센터 종사자(자활사례관리사) 채용 공고…",
+   "ai": false,
+   "deadline": "2026-12-24",
+   "dl": null
+  },
+  {
+   "source": "nowon-gu",
+   "sourceName": "노원구청",
+   "title": "노점 및 노상적치물 단속분야 서울특별시 노원구 시간선택제임기제공무원 임용 면접심사 합격자 및 신규임용 후보자 등록안내 공고(2026-12-10~2026-12-11)",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1003&q_bbscttSn=20261210113759947",
+   "date": "2026-12-10",
+   "region": "노원",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "노점 및 노상적치물 단속분야 서울특별시 노원구 시간선택제임기제공무원 임용 면접심사 합격자 및 신규임용 후보자 등록안내 공고…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "seocho-gu",
+   "sourceName": "서초구청",
+   "title": "2027년 겨울방학 행정인턴(대학생·청년) 추첨결과 선발 명단공개 및 근무확정 등록 안내",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413185",
+   "date": "2026-12-10",
+   "region": "서초",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "기타",
+   "audiences": [
+    "청년",
+    "아동·청소년"
+   ],
+   "summary": "2027년 겨울방학 행정인턴(대학생·청년) 선발명단 공개 2027년 겨울방학 행정인턴(대학생·청년) 추첨결과 선발자 명단을 붙임과 같이 공지합니다. ​아울러 붙임의 선발자는 근무확정 등 확인을…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gangdong-gu",
+   "sourceName": "강동구청",
+   "title": "2026년 제20차 건축전문위원회(해체) 심의 결과 안내",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158725",
+   "date": "2026-12-10",
+   "region": "강동",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "□ 2025년 제20차 건축전문위원회(해체) 심의 결과 안내 가. 개최일자: ‘26. 12. 08.(화) 나. 개최장소: 강동구청 제2청사 고정형 회의실(대면) 다. 심의안건: 총 4건 라.…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sdm-gu",
+   "sourceName": "서대문구청",
+   "title": "북아현3재정비촉진구역 조합운영 정상화를 위한 추진 설명회 개최 안내",
+   "url": "https://www.sdm.go.kr/news/news/notice.do?mode=view&sdmBoardSeq=318651",
+   "date": "2026-12-10",
+   "region": "서대문",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "행사·공연",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "<북아현3재정비촉진구역 조합운영 정상화를 위한 추진 설명회 개최 안내> 우리 구에서는 북아현3재정비촉진구역의 조합운영 공백을 해소하고 정비사업의 조속한 정상화를 도모하고자 선거관리위원회 구성 및…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sdm-gu",
+   "sourceName": "서대문구청",
+   "title": "2027년 장애인 이동기기 수리비 지원사업 지정 심의결과 알림",
+   "url": "https://www.sdm.go.kr/news/news/notice.do?mode=view&sdmBoardSeq=318646",
+   "date": "2026-12-10",
+   "region": "서대문",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "​우리 구에서 수행하는 서대문구 장애인 이동기기 수리비 지원사업의 지정기관 심의 결과를 아래와 같이 알려드립니다.□ 사업내용 : 장애인의 이동을 보조하는 이동기기(수동·전동휠체어, 전동스쿠터)의…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sdm-gu",
+   "sourceName": "서대문구청",
+   "title": "제3기 서대문 구정홍보단 합격자 발표",
+   "url": "https://www.sdm.go.kr/news/news/notice.do?mode=view&sdmBoardSeq=318640",
+   "date": "2026-12-10",
+   "region": "서대문",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "제3기 서대문 구정홍보단 최종 합격자 명단을 붙임과 같이 알려드립니다. 최종 합격자에게는 개별 문자로 안내해 드릴 예정입니다. ※ 개인정보 보호를 위해 성명 일부와 휴대폰번호 뒷자리만 공개합니다.…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sdm-gu",
+   "sourceName": "서대문구청",
+   "title": "가재울청소년센터 2026년 2차 직원 긴급 채용 재공고",
+   "url": "https://www.sdm.go.kr/genre/economic/jobinfo/jobs.do?mode=view&sdmBoardSeq=318635",
+   "date": "2026-12-10",
+   "region": "서대문",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "채용",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "가재울청소년센터는 청소년관련법에 근거하여 서대문구에서 건립하고, 한국청소년재단(대표 김병후, 황인국)에서 위탁 운영하는 청소년문화의집입니다. 본 센터에서 함께 할 인재를 모집하고자 하오니 전문성과…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sdm-gu",
+   "sourceName": "서대문구청",
+   "title": "서대문구 시간선택제임기제공무원(마급, 방역소독분야) 채용 공고",
+   "url": "https://www.sdm.go.kr/genre/economic/jobinfo/jobs.do?mode=view&sdmBoardSeq=318632",
+   "date": "2026-12-10",
+   "region": "서대문",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "서대문구 인사위원회 공고 제2026-192호 서대문구 시간선택제임기제공무원 채용 계획 공고 서대문구 시간선택제임기제공무원을 다음과 같이 공개모집하오니 유능한 분들의 많은 응모 바랍니다. 2026년…",
+   "ai": false,
+   "deadline": "2026-12-23",
+   "dl": null
+  },
+  {
+   "source": "sdm-gu",
+   "sourceName": "서대문구청",
+   "title": "서대문자연사박물관 시설관리 기간제근로자 채용 공고",
+   "url": "https://www.sdm.go.kr/genre/economic/jobinfo/jobs.do?mode=view&sdmBoardSeq=318626",
+   "date": "2026-12-10",
+   "region": "서대문",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "서대문자연사박물관 시설관리 분야 기간제근로자 채용을 다음과 같이 공고하오니 많은 관심 바랍니다. 2026년 12월 7일 서울특별시 서대문구청장 1. 채용분야 : 자연사박물관 시설관리 2. 채용직급…",
+   "ai": false,
+   "deadline": "2026-12-14",
+   "dl": null
+  },
+  {
+   "source": "guro-gu",
+   "sourceName": "구로구청",
+   "title": "항동 국민체육센터 건립공사 감독권한대행 등 건설사업관리용역 참여기술인 면접평가 결과 공개",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?key=1790&bbsNo=662&nttNo=242833",
+   "date": "2026-12-10",
+   "region": "구로",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "입찰·대관",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "항동 국민체육센터 건립공사 감독권한대행 등 건설사업관리용역과 관련,면접결과(위원별 평가표)를 붙임과 같이…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "guro-gu",
+   "sourceName": "구로구청",
+   "title": "서울특별시 구로구 일반임기제7급(보건관리) 최종합격자 공고",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?key=1792&bbsNo=664&nttNo=242838",
+   "date": "2026-12-10",
+   "region": "구로",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "서울특별시 구로구 일반임기제7급 공무원 (보건관리 분야) 최종합격자를 붙임과 같이…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "gcn-gu",
+   "sourceName": "금천구청",
+   "title": "2026년 11월 시흥4동 주민자치회 재정(수입·지출)현황 공개",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&bbsNo=4&nttNo=272185",
+   "date": "2026-12-10",
+   "region": "금천",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "담당부서 시흥4동 연락처 02-2104-5462 작성일 2026.12.10 「서울특별시 금천구 주민자치회 실시 및 자치회관 설치·운영에 관한 조례」제3조제5항 및 같은 조례 시행규칙 제4조의2…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gcn-gu",
+   "sourceName": "금천구청",
+   "title": "2026년 12월 시흥4동 주민자치회 정기회의 개최 안내",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&bbsNo=4&nttNo=272182",
+   "date": "2026-12-10",
+   "region": "금천",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "행사·공연",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "담당부서 시흥4동 연락처 02-2104-5462 작성일 2026.12.10 「서울특별시 금천구 주민자치회 실시 및 자치회관 설치·운영에 관한 조례」제21조 제2항에 따라 2026년 12월 시흥4동…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gcn-gu",
+   "sourceName": "금천구청",
+   "title": "2026년 11월 시흥2동 주민자치회 재정(수입·지출)현황 공개",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&bbsNo=4&nttNo=272177",
+   "date": "2026-12-10",
+   "region": "금천",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "담당부서 시흥2동 연락처 02-2104-5652 작성일 2026.12.10 『서울특별시 금천구 주민자치회 실시 및 자치회관 설치·운영에 관한 조례』제3조제5호에 따라 2026년 11월 시흥2동…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gcn-gu",
+   "sourceName": "금천구청",
+   "title": "「2026 금천 분리배출 능력고사」 3차 결과발표",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&bbsNo=4&nttNo=272173",
+   "date": "2026-12-10",
+   "region": "금천",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "담당부서 청소행정과 연락처 02-2627-1482 작성일 2026.12.10 「2026 금천 분리배출 능력고사」 3차에 참여해 주신 모든 분들께 감사드립니다. 분리배출 퀴즈와 자원순환 실천 미션을…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gn-yeoksam",
+   "sourceName": "역삼청소년센터",
+   "title": "스포츠문화팀 수영장 토요일 오전 안전근무자 채용 공고",
+   "url": "https://www.gangnam.go.kr/office/gyyc/board/gyyc_35/225/view.do?mid=gyyc_recruit",
+   "date": "2026-12-10",
+   "region": "강남",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 독일 디지털헬스케어 전시회(DMEA 2027) 수출컨소시엄 한국관 참가기업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128339",
+   "date": "2026-12-10",
+   "region": "서울",
+   "deadline": "2026-12-22",
+   "dl": null,
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "기업마당 지원사업. 소관 중소벤처기업부 · 수행기관 대구경북첨단의료산업진흥재단 · 지원분야 수출. 신청기간 2026-12-10 ~…",
+   "ai": false
+  },
+  {
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 희망리턴패키지 재기사업화(재창업) 홈플러스 피해 소상공인 지원 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128336",
+   "date": "2026-12-10",
+   "region": "서울",
+   "deadline": "2026-12-23",
+   "dl": null,
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "기업마당 지원사업. 소관 중소벤처기업부 · 수행기관 소상공인시장진흥공단 · 지원분야 창업. 신청기간 2026-12-09 ~…",
+   "ai": false
+  },
+  {
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2026년 3차 생산단계 축산물(집유장ㆍ도축장) 스마트 HACCP 현장구축 사업대상자 선정 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128335",
+   "date": "2026-12-10",
+   "region": "서울",
+   "deadline": "2026-12-31",
+   "dl": null,
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "기업마당 지원사업. 소관 농림축산식품부 · 수행기관 한국식품안전관리인증원 · 지원분야 경영. 신청기간 2026-12-09 ~…",
+   "ai": false
+  },
+  {
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 칸 시리즈 연계 방송콘텐츠 해외유통 지원 사업 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128333",
+   "date": "2026-12-10",
+   "region": "서울",
+   "deadline": "2026-12-28",
+   "dl": null,
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "기업마당 지원사업. 소관 방송미디어통신위원회 · 수행기관 한국방송통신전파진흥원 · 지원분야 수출. 신청기간 2026-12-09 ~…",
+   "ai": false
+  },
+  {
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 중국 광저우 세라믹 공급망 체인 수출컨소시엄 참여기업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128332",
+   "date": "2026-12-10",
+   "region": "서울",
+   "deadline": "2027-02-26",
+   "dl": null,
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "기업마당 지원사업. 소관 중소벤처기업부 · 수행기관 대한도자기타일공업협동조합 · 지원분야 수출. 신청기간 2027-01-04 ~…",
+   "ai": false
+  },
+  {
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 일본 도쿄 K-ITㆍAI DX시장 전략진출 수출컨소시엄 일본 도쿄 춘계 IT 전시회 (IT Week Spring) 한국관 참가기업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128331",
+   "date": "2026-12-10",
+   "region": "서울",
+   "deadline": "2026-12-31",
+   "dl": null,
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "기업마당 지원사업. 소관 중소벤처기업부 · 수행기관 한국디지털컨버전스협회 · 지원분야 수출. 신청기간 2026-12-09 ~…",
+   "ai": false
+  },
+  {
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 튀르키예 이스탄불 자동차부품 전시회 (Automechanika Istanbul 2027) 한국관 참가기업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128330",
+   "date": "2026-12-10",
+   "region": "서울",
+   "deadline": "2026-12-29",
+   "dl": null,
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "기업마당 지원사업. 소관 산업통상부 · 수행기관 대한무역투자진흥공사 · 지원분야 수출. 신청기간 2026-12-09 ~…",
+   "ai": false
+  },
+  {
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "[서울] 2027년 마을기업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128329",
+   "date": "2026-12-10",
+   "region": "서울",
+   "deadline": "2026-12-23",
+   "dl": null,
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "기업마당 지원사업. 소관 서울특별시 · 수행기관 서울특별시사회적경제지원센터 · 지원분야 경영. 신청기간 2026-12-17 ~…",
+   "ai": false
+  },
+  {
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 상반기 우수 상용품 시범사용 제안제품 신청 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128328",
+   "date": "2026-12-10",
+   "region": "서울",
+   "deadline": "2027-01-22",
+   "dl": null,
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "기업마당 지원사업. 소관 국방부 · 수행기관 한국조달연구원 · 지원분야 경영. 신청기간 2026-12-07 ~…",
+   "ai": false
+  },
+  {
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2026년 울산 남구 지역산업위기대응 맞춤형 지원사업(기술지도) 수혜기업 모집 상시 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128324",
+   "date": "2026-12-10",
+   "region": "서울",
+   "deadline": "2026-12-16",
+   "dl": null,
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "기업마당 지원사업. 소관 산업통상부 · 수행기관 울산테크노파크 · 지원분야 기술. 신청기간 2026-12-09 ~…",
+   "ai": false
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "[Lcompany&엄청난친구들] [L Company & 엄청난친구들] 프리랜서 무대감독 모집",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96046",
+   "date": "2026-12-10",
+   "region": "노원",
+   "deadline": null,
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "Lcompany&엄청난친구들 채용. 근무지 서울 노원구 한글비석로24길 14 (상계동). 경력 1년. 월급 0원 ~ 0원. 마감 원문…",
+   "ai": false,
+   "dl": null
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "[UNAW Gallery] UNAW GALLERY 유나갤러리 경력직 채용 공고",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96044",
+   "date": "2026-12-10",
+   "region": "서초",
+   "deadline": null,
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "UNAW Gallery 채용. 근무지 서울 서초구 서초대로74길 11 (서초동). 경력 3년. 월급 0원 ~ 0원. 마감 원문…",
+   "ai": false,
+   "dl": null
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "2026-10차 서초문화재단 직원 채용 공고",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96042",
+   "date": "2026-12-10",
+   "region": "서초",
+   "deadline": "2026-12-21",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "(재)서초문화재단 채용. 근무지 서울 서초구 고무래로 34 (반포동). 경력무관. 월급 2,666,220원 ~ 2,666,220원. 마감…",
+   "ai": false,
+   "dl": null
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "2027년 제1차 국립오페라단 직원 채용 공고",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96040",
+   "date": "2026-12-10",
+   "region": "서초",
+   "deadline": "2026-12-23",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "(재)국립오페라단 채용. 근무지 서울 서초구 남부순환로 2406 (서초동). 경력 1년. 연봉 26,363,559원 ~ 35,025,096원. 마감…",
+   "ai": false,
    "dl": null
   },
   {
@@ -971,40 +1772,6 @@
    "dl": null
   },
   {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "성북구 주민커뮤니티공간 기간제근로자 서류심사 합격자 발표 및 면접 시헙 일정 안내",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45502",
-   "date": "2026-12-09",
-   "region": "성북",
-   "firstSeen": "2026-12-09T23:09:25.595Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "2027년 성북구청 당직전담요원 기간제근로자 채용공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45420",
-   "date": "2026-12-09",
-   "region": "성북",
-   "firstSeen": "2026-12-09T23:09:25.595Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": "2026-12-16",
-   "dl": null
-  },
-  {
    "source": "p50-gnc",
    "sourceName": "관악50플러스센터",
    "title": "2027년 관악50플러스센터 상반기 정규강사 공모사업 강사 모집공고",
@@ -1240,6 +2007,57 @@
    ],
    "summary": "에스씨케이(주) 채용. 근무지 서울특별시 성동구 아차산로11길 18. 경력. 시급 10,700원 ~ 10,700원. 마감…",
    "ai": false,
+   "dl": null
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "성북구 주민커뮤니티공간 기간제근로자 서류심사 합격자 발표 및 면접 시헙 일정 안내",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45502",
+   "date": "2026-12-09",
+   "region": "성북",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "2027년 성북구청 당직전담요원 기간제근로자 채용공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45420",
+   "date": "2026-12-09",
+   "region": "성북",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": "2026-12-16",
+   "dl": null
+  },
+  {
+   "source": "gangdong-gu",
+   "sourceName": "강동구청",
+   "title": "「강동구 미래교육혁신센터 겨울방학 프로그램」 수강생 모집 안내🎉",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158698",
+   "date": "2026-12-09",
+   "region": "강동",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "❄️ 겨울방학, 배우고 만들며 미래역량을 키워요! 강동구 초·중학생을 위한 2027년 겨울방학 글로벌 미래인재육성 프로그램 💝 AI 앱과 숏폼 제작, 로봇 체험으로 디지털 역량을 키우는…",
+   "ai": false,
+   "deadline": "2026-12-16",
    "dl": null
   },
   {
@@ -2150,7 +2968,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45474",
    "date": "2026-12-08",
    "region": "성북",
-   "firstSeen": "2026-12-09T23:09:25.595Z",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -3459,7 +4277,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45490",
    "date": "2026-12-07",
    "region": "성북",
-   "firstSeen": "2026-12-09T23:09:25.595Z",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -3476,7 +4294,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45459",
    "date": "2026-12-07",
    "region": "성북",
-   "firstSeen": "2026-12-09T23:09:25.595Z",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -4924,7 +5742,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45462",
    "date": "2026-12-04",
    "region": "성북",
-   "firstSeen": "2026-12-09T23:09:25.595Z",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -4941,7 +5759,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45458",
    "date": "2026-12-04",
    "region": "성북",
-   "firstSeen": "2026-12-09T23:09:25.595Z",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -4958,7 +5776,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45453",
    "date": "2026-12-04",
    "region": "성북",
-   "firstSeen": "2026-12-09T23:09:25.595Z",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -4975,7 +5793,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45437",
    "date": "2026-12-04",
    "region": "성북",
-   "firstSeen": "2026-12-09T23:09:25.595Z",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -6199,7 +7017,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45443",
    "date": "2026-12-03",
    "region": "성북",
-   "firstSeen": "2026-12-09T23:09:25.595Z",
+   "firstSeen": "2026-12-10T07:52:30.624Z",
    "category": "프로그램",
    "audiences": [
     "시민 일반"
