@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T07:26:29.246Z",
+ "updatedAt": "2026-12-12T22:59:15.431Z",
  "posts": [
   {
    "source": "ddm-gu",
@@ -49,6 +49,40 @@
     "시민 일반"
    ],
    "summary": "주식회사 우손갤러리 채용. 근무지 서울 성북구 선잠로2나길 9 (성북동). 경력무관. 월급 0원 ~ 0원. 마감 원문…",
+   "ai": false,
+   "dl": null
+  },
+  {
+   "source": "seoul-youth",
+   "sourceName": "서울청년센터",
+   "title": "서울청년센터 양천 [양천, 구로] 12월 2주 동네정보퐁퐁",
+   "url": "https://youth.seoul.go.kr/orang/bbs/view.do?key=2309210007&pstSn=2612120001",
+   "date": "2026-12-12",
+   "region": "양천",
+   "firstSeen": "2026-12-12T22:59:15.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "청년"
+   ],
+   "summary": "안녕하세요! 서울청년센터 양천 매니저 또아입니다. 연말 분위기가 조금씩 짙어지는 12월 둘째 주입니다. 한 해를 마무리하느라 바쁜 요즘, 소소한 즐거움과 따뜻한 여유가 함께하셨으면 좋겠습니다.…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "아뜰리에 아키",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96076",
+   "date": "2026-12-12",
+   "region": "성동",
+   "deadline": null,
+   "firstSeen": "2026-12-12T22:59:15.431Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "채용. 근무지 서울 성동구 서울숲2길 32-14 (성수동1가, 갤러리아 포레). 경력무관. 연봉 0원 ~ 0원. 마감 원문…",
    "ai": false,
    "dl": null
   },
@@ -1555,7 +1589,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45576",
    "date": "2026-12-11",
    "region": "성북",
-   "firstSeen": "2026-12-12T07:26:29.246Z",
+   "firstSeen": "2026-12-12T22:59:15.431Z",
    "category": "프로그램",
    "audiences": [
     "시민 일반"
@@ -1572,7 +1606,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45566",
    "date": "2026-12-11",
    "region": "성북",
-   "firstSeen": "2026-12-12T07:26:29.246Z",
+   "firstSeen": "2026-12-12T22:59:15.431Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -1589,7 +1623,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45539",
    "date": "2026-12-11",
    "region": "성북",
-   "firstSeen": "2026-12-12T07:26:29.246Z",
+   "firstSeen": "2026-12-12T22:59:15.431Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -1606,7 +1640,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45536",
    "date": "2026-12-11",
    "region": "성북",
-   "firstSeen": "2026-12-12T07:26:29.246Z",
+   "firstSeen": "2026-12-12T22:59:15.431Z",
    "category": "채용",
    "audiences": [
     "아동·청소년"
@@ -1623,7 +1657,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45513",
    "date": "2026-12-11",
    "region": "성북",
-   "firstSeen": "2026-12-12T07:26:29.246Z",
+   "firstSeen": "2026-12-12T22:59:15.431Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -2781,7 +2815,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45543",
    "date": "2026-12-10",
    "region": "성북",
-   "firstSeen": "2026-12-12T07:26:29.246Z",
+   "firstSeen": "2026-12-12T22:59:15.431Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -4022,7 +4056,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45502",
    "date": "2026-12-09",
    "region": "성북",
-   "firstSeen": "2026-12-12T07:26:29.246Z",
+   "firstSeen": "2026-12-12T22:59:15.431Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -4039,7 +4073,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45420",
    "date": "2026-12-09",
    "region": "성북",
-   "firstSeen": "2026-12-12T07:26:29.246Z",
+   "firstSeen": "2026-12-12T22:59:15.431Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -4957,7 +4991,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45474",
    "date": "2026-12-08",
    "region": "성북",
-   "firstSeen": "2026-12-12T07:26:29.246Z",
+   "firstSeen": "2026-12-12T22:59:15.431Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -6266,7 +6300,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45490",
    "date": "2026-12-07",
    "region": "성북",
-   "firstSeen": "2026-12-12T07:26:29.246Z",
+   "firstSeen": "2026-12-12T22:59:15.431Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
