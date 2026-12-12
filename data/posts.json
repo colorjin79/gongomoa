@@ -1,6 +1,57 @@
 {
- "updatedAt": "2026-12-11T23:04:28.062Z",
+ "updatedAt": "2026-12-12T07:26:29.246Z",
  "posts": [
+  {
+   "source": "ddm-gu",
+   "sourceName": "동대문구청",
+   "title": "제8차 미세먼지 계절관리제 난방에너지 절감 시민 실천 안내",
+   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198111",
+   "date": "2026-12-12",
+   "region": "동대문",
+   "firstSeen": "2026-12-12T07:26:29.246Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "사진 확대보기 사진 확대보기 난방에너지 절감 시민 실천 ○ 실천 기간: 2026년 12월 ~ 2027년 3월 ○ 상품: 추첨을 통해 서울 시민 1,000명에게 1,000 에코마일리지 지급 ○…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "ddm-gu",
+   "sourceName": "동대문구청",
+   "title": "<DDM 청년창업센터 유니콘> 2026년 제12차 DDM 벤처스타트업 아카데미",
+   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198110",
+   "date": "2026-12-12",
+   "region": "동대문",
+   "firstSeen": "2026-12-12T07:26:29.246Z",
+   "category": "프로그램",
+   "audiences": [
+    "청년"
+   ],
+   "summary": "사진 확대보기 1. 강의 개요 ○ 강 의 명 : 실패하지 않는 사업계획서 작성 전략 ○ 일 시 : 2026. 12. 23.(수) 10:30 ○ 장 소 : 동대문구 망우로 46, 회기역 하트리움…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "[주식회사 우손갤러리] [우손갤러리 서울점 인턴 모집]",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96075",
+   "date": "2026-12-12",
+   "region": "성북",
+   "deadline": null,
+   "firstSeen": "2026-12-12T07:26:29.246Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "주식회사 우손갤러리 채용. 근무지 서울 성북구 선잠로2나길 9 (성북동). 경력무관. 월급 0원 ~ 0원. 마감 원문…",
+   "ai": false,
+   "dl": null
+  },
   {
    "source": "gn-job",
    "sourceName": "강남구일자리통합지원센터",
@@ -988,91 +1039,6 @@
    "dl": null
   },
   {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "성북구 축구 및 풋살교실 지도자 공개모집",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45576",
-   "date": "2026-12-11",
-   "region": "성북",
-   "firstSeen": "2026-12-11T23:04:28.062Z",
-   "category": "프로그램",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": "2026-12-21",
-   "dl": null
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "건강주치의사업 기간제근로자(간호사) 서류전형 합격자 발표 및 면접시험 안내",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45566",
-   "date": "2026-12-11",
-   "region": "성북",
-   "firstSeen": "2026-12-11T23:04:28.062Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "성북건강관리센터 운영사업 기간제 근로자(간호사) 면접시험 최종합격자 발표",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45539",
-   "date": "2026-12-11",
-   "region": "성북",
-   "firstSeen": "2026-12-11T23:04:28.062Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "2027년 성북구 아동복지교사 최종 합격자 발표",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45536",
-   "date": "2026-12-11",
-   "region": "성북",
-   "firstSeen": "2026-12-11T23:04:28.062Z",
-   "category": "채용",
-   "audiences": [
-    "아동·청소년"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "2027년도 성북구 공원녹지분야 공무직(시설관리원) 채용 최종합격자 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45513",
-   "date": "2026-12-11",
-   "region": "성북",
-   "firstSeen": "2026-12-11T23:04:28.062Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
    "source": "gb-lib",
    "sourceName": "강북구립도서관",
    "title": "강북문화교실 강사 공개모집 최종합격자 발표 안내",
@@ -1581,6 +1547,91 @@
    "summary": "미디어아이씨티 주식회사 채용. 근무지 서울특별시 강동구 고덕비즈밸리로6길 90. 신입. 연봉 30,000,000원 ~ 31,000,000원. 마감…",
    "ai": false,
    "dl": null
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "성북구 축구 및 풋살교실 지도자 공개모집",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45576",
+   "date": "2026-12-11",
+   "region": "성북",
+   "firstSeen": "2026-12-12T07:26:29.246Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": "2026-12-21",
+   "dl": null
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "건강주치의사업 기간제근로자(간호사) 서류전형 합격자 발표 및 면접시험 안내",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45566",
+   "date": "2026-12-11",
+   "region": "성북",
+   "firstSeen": "2026-12-12T07:26:29.246Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "성북건강관리센터 운영사업 기간제 근로자(간호사) 면접시험 최종합격자 발표",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45539",
+   "date": "2026-12-11",
+   "region": "성북",
+   "firstSeen": "2026-12-12T07:26:29.246Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "2027년 성북구 아동복지교사 최종 합격자 발표",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45536",
+   "date": "2026-12-11",
+   "region": "성북",
+   "firstSeen": "2026-12-12T07:26:29.246Z",
+   "category": "채용",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "2027년도 성북구 공원녹지분야 공무직(시설관리원) 채용 최종합격자 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45513",
+   "date": "2026-12-11",
+   "region": "성북",
+   "firstSeen": "2026-12-12T07:26:29.246Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
   },
   {
    "source": "sb-gu",
@@ -2730,7 +2781,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45543",
    "date": "2026-12-10",
    "region": "성북",
-   "firstSeen": "2026-12-11T23:04:28.062Z",
+   "firstSeen": "2026-12-12T07:26:29.246Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -3971,7 +4022,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45502",
    "date": "2026-12-09",
    "region": "성북",
-   "firstSeen": "2026-12-11T23:04:28.062Z",
+   "firstSeen": "2026-12-12T07:26:29.246Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -3988,7 +4039,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45420",
    "date": "2026-12-09",
    "region": "성북",
-   "firstSeen": "2026-12-11T23:04:28.062Z",
+   "firstSeen": "2026-12-12T07:26:29.246Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -4906,7 +4957,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45474",
    "date": "2026-12-08",
    "region": "성북",
-   "firstSeen": "2026-12-11T23:04:28.062Z",
+   "firstSeen": "2026-12-12T07:26:29.246Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -6215,7 +6266,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45490",
    "date": "2026-12-07",
    "region": "성북",
-   "firstSeen": "2026-12-11T23:04:28.062Z",
+   "firstSeen": "2026-12-12T07:26:29.246Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
