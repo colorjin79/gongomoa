@@ -1,6 +1,23 @@
 {
- "updatedAt": "2026-12-12T22:59:15.431Z",
+ "updatedAt": "2026-12-13T07:53:38.643Z",
  "posts": [
+  {
+   "source": "gb-lib",
+   "sourceName": "강북구립도서관",
+   "title": "[강북] 초등자료실 동절기 단축 운영 안내",
+   "url": "https://www.gblib.or.kr/gangbuk/board/notice_view.do?idx=53441&gidx=0001",
+   "date": "2026-12-13",
+   "region": "강북",
+   "firstSeen": "2026-12-13T07:53:38.643Z",
+   "category": "기타",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "메인메뉴 바로가기 본문 바로가기 하단메뉴 바로가기 강북구립도서관 강북문화정보도서관 강북청소년문화정보도서관 솔샘문화정보도서관 수유문화정보도서관 미아문화정보도서관 삼각산어린이도서관 전자책도서관…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
   {
    "source": "ddm-gu",
    "sourceName": "동대문구청",
@@ -1589,7 +1606,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45576",
    "date": "2026-12-11",
    "region": "성북",
-   "firstSeen": "2026-12-12T22:59:15.431Z",
+   "firstSeen": "2026-12-13T07:53:38.643Z",
    "category": "프로그램",
    "audiences": [
     "시민 일반"
@@ -1606,7 +1623,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45566",
    "date": "2026-12-11",
    "region": "성북",
-   "firstSeen": "2026-12-12T22:59:15.431Z",
+   "firstSeen": "2026-12-13T07:53:38.643Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -1623,7 +1640,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45539",
    "date": "2026-12-11",
    "region": "성북",
-   "firstSeen": "2026-12-12T22:59:15.431Z",
+   "firstSeen": "2026-12-13T07:53:38.643Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -1640,7 +1657,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45536",
    "date": "2026-12-11",
    "region": "성북",
-   "firstSeen": "2026-12-12T22:59:15.431Z",
+   "firstSeen": "2026-12-13T07:53:38.643Z",
    "category": "채용",
    "audiences": [
     "아동·청소년"
@@ -1657,7 +1674,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45513",
    "date": "2026-12-11",
    "region": "성북",
-   "firstSeen": "2026-12-12T22:59:15.431Z",
+   "firstSeen": "2026-12-13T07:53:38.643Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -2815,7 +2832,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45543",
    "date": "2026-12-10",
    "region": "성북",
-   "firstSeen": "2026-12-12T22:59:15.431Z",
+   "firstSeen": "2026-12-13T07:53:38.643Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -4056,7 +4073,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45502",
    "date": "2026-12-09",
    "region": "성북",
-   "firstSeen": "2026-12-12T22:59:15.431Z",
+   "firstSeen": "2026-12-13T07:53:38.643Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -4073,7 +4090,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45420",
    "date": "2026-12-09",
    "region": "성북",
-   "firstSeen": "2026-12-12T22:59:15.431Z",
+   "firstSeen": "2026-12-13T07:53:38.643Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -4991,7 +5008,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45474",
    "date": "2026-12-08",
    "region": "성북",
-   "firstSeen": "2026-12-12T22:59:15.431Z",
+   "firstSeen": "2026-12-13T07:53:38.643Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -6300,7 +6317,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45490",
    "date": "2026-12-07",
    "region": "성북",
-   "firstSeen": "2026-12-12T22:59:15.431Z",
+   "firstSeen": "2026-12-13T07:53:38.643Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
