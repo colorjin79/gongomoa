@@ -1,6 +1,40 @@
 {
- "updatedAt": "2026-12-16T06:50:30.554Z",
+ "updatedAt": "2026-12-16T22:31:05.678Z",
  "posts": [
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "2027년도 성북구 공원녹지관리 분야 기간제근로자 2차 심사 합격자 발표 및 공개추첨 시행 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45629",
+   "date": "2026-12-17",
+   "region": "성북",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "gn-job",
+   "sourceName": "강남구일자리통합지원센터",
+   "title": "서울특별시 강남구 시간선택제임기제공무원(마급, 구직상담・취업알선) 채용 서류전형 합격자 및 면접시험 일정 공고",
+   "url": "https://www.gangnam.go.kr/office/giesc/recruit/notice/view.do?not_ancmt_mgt_no=66449&mid=giesc_recruit_notice",
+   "date": "2026-12-17",
+   "region": "강남",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "(채용공고)서울특별시 강남구 공고 제2026-2904호 2026-12-17 | 일자리정책과 서울특별시 강남구 시간선택제임기제공무원(마급, 구직상담・취업알선) 채용 서류전형 합격자 및 면접시험…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
   {
    "source": "gn-job",
    "sourceName": "강남구일자리통합지원센터",
@@ -50,57 +84,6 @@
    "summary": "",
    "ai": false,
    "deadline": null,
-   "dl": null
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "2027년 전기차 충전시설 계도 및 단속 지원 기간제근로자 채용공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45617",
-   "date": "2026-12-16",
-   "region": "성북",
-   "firstSeen": "2026-12-16T06:50:30.554Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": "2026-12-23",
-   "dl": null
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "성북구 주민커뮤니티공간 기간제근로자 채용 최종합격자 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45610",
-   "date": "2026-12-16",
-   "region": "성북",
-   "firstSeen": "2026-12-16T06:50:30.554Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "시간선택제임기제 공무원 라급(응급구조사) 채용 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45553",
-   "date": "2026-12-16",
-   "region": "성북",
-   "firstSeen": "2026-12-16T06:50:30.554Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": "2026-12-30",
    "dl": null
   },
   {
@@ -935,6 +918,380 @@
     "아동·청소년"
    ],
    "summary": "서울공예박물관 채용. 근무지 서울 종로구 율곡로3길 4 (안국동). 경력무관. 일급 0원 ~ 0원. 마감…",
+   "ai": false,
+   "dl": null
+  },
+  {
+   "source": "sb-gu",
+   "sourceName": "성북구청",
+   "title": "2026년 정기 제5차 안전성조사 리콜제품 목록 안내",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586403&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "date": "2026-12-16",
+   "region": "성북",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "2027년 전기차 충전시설 계도 및 단속 지원 기간제근로자 채용공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45617",
+   "date": "2026-12-16",
+   "region": "성북",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": "2026-12-23",
+   "dl": null
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "성북구 주민커뮤니티공간 기간제근로자 채용 최종합격자 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45610",
+   "date": "2026-12-16",
+   "region": "성북",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "시간선택제임기제 공무원 라급(응급구조사) 채용 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45553",
+   "date": "2026-12-16",
+   "region": "성북",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": "2026-12-30",
+   "dl": null
+  },
+  {
+   "source": "seoul-youth",
+   "sourceName": "서울청년센터",
+   "title": "[서울청년센터 중구] 2026년 제3차 청년지원매니저 서류전형 합격자 발표",
+   "url": "https://youth.seoul.go.kr/orang/bbs/view.do?key=2309200009&pstSn=2612160004",
+   "date": "2026-12-16",
+   "region": "중구",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "채용",
+   "audiences": [
+    "청년"
+   ],
+   "summary": "2026년 제 3차 청년지원매니저 채용 전형에 관심을 가져주시고, 응시해 주신 모든 지원자분들께 깊은 감사의 말씀드립니다. 지원해 주신 모든 분들과 함께하지 못하는 아쉬움과 안타까운 마음을…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "nowon-gu",
+   "sourceName": "노원구청",
+   "title": "불암산아트포레 갤러리 도자공예전 「Berry Happy」 전시 개최 안내",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261216215854970",
+   "date": "2026-12-16",
+   "region": "노원",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "행사·공연",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "nowon-gu",
+   "sourceName": "노원구청",
+   "title": "2026년 카페 기차가 있는 풍경 주25시간 기간제 근로자 채용 공고(2026-12-10~2026-12-17)",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1003&q_bbscttSn=20261216191915011",
+   "date": "2026-12-16",
+   "region": "노원",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "2026년 카페 기차가 있는 풍경 주25시간 기간제 근로자 채용 공고…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "nowon-gu",
+   "sourceName": "노원구청",
+   "title": "노원구 시간선택제 임기제 마급 공무원(아동보호전담요원) 면접 심사 합격자 및 등록 안내 공고(2026-12-16~2026-12-21)",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1003&q_bbscttSn=20261216180310482",
+   "date": "2026-12-16",
+   "region": "노원",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "채용",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "노원구 시간선택제 임기제 마급 공무원(아동보호전담요원) 면접 심사 합격자 및 등록 안내 공고…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "nowon-gu",
+   "sourceName": "노원구청",
+   "title": "불암산·수락산 목공예체험장 목공지도사(기간제근로자) 채용 서류합격자 발표 및 면접 대상자 공고(2026-12-16~2026-12-23)",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1003&q_bbscttSn=20261216172328322",
+   "date": "2026-12-16",
+   "region": "노원",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "불암산·수락산 목공예체험장 목공지도사(기간제근로자) 채용 서류합격자 발표 및 면접 대상자 공고…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "nowon-gu",
+   "sourceName": "노원구청",
+   "title": "2027년 노원구 푸른도시과 기간제근로자 채용 공고(2차) 서류심사 합격자 발표 및 면접·실기심사 공고(2026-12-16~2026-12-22)",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1003&q_bbscttSn=20261216170207145",
+   "date": "2026-12-16",
+   "region": "노원",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "2027년 노원구 푸른도시과 기간제근로자 채용 공고(2차) 서류심사 합격자 발표 및 면접·실기심사 공고…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "nowon-gu",
+   "sourceName": "노원구청",
+   "title": "2027년 노원구 푸른도시과·정원도시과 기간제근로자 최종합격자 및 예비합격자 발표 공고(2026-12-16~2026-12-18)",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1003&q_bbscttSn=20261216170017908",
+   "date": "2026-12-16",
+   "region": "노원",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "2027년 노원구 푸른도시과·정원도시과 기간제근로자 최종합격자 및 예비합격자 발표 공고…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "ddm-gu",
+   "sourceName": "동대문구청",
+   "title": "2027년 \"농식품 바우처 사업\" 신청하세요!",
+   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=198&bbsNo=38&nttNo=198179",
+   "date": "2026-12-16",
+   "region": "동대문",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "사진 확대보기 사진 확대보기 2027년 농식품바우처 사업 신청이 2026년 12월 21일(월)부터 시작됩니다! <지원대상> 생계급여(기준중위소득 32%이하)수급 가구 중 임산부·영유아·아동 및…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "ddm-gu",
+   "sourceName": "동대문구청",
+   "title": "2027년 동대문구 직원후생시설 기간제근로자 합격자 발표 및 등록 안내",
+   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=208&bbsNo=42&nttNo=198182",
+   "date": "2026-12-16",
+   "region": "동대문",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "2027년 동대문구 직원후생시설 기간제근로자 합격자 발표 및 채용 등록 절차를 아래와 같이 안내합니다. 1. 합격자 명단 : 5명(구내식당 조리원 4, 구내카페 바리스타 1, 붙임 참고) 2.…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "ddm-gu",
+   "sourceName": "동대문구청",
+   "title": "임기제공무원(안전관리자) 서류전형 합격자발표 및 면접일정 안내",
+   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=208&bbsNo=42&nttNo=198164",
+   "date": "2026-12-16",
+   "region": "동대문",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "사진 확대보기 임기제공무원(안전관리자) 서류전형 합격자발표 및 면접일정…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "ddm-gu",
+   "sourceName": "동대문구청",
+   "title": "2027년도 어르신전용문화센터(경로당) 프로그램 강사모집 공고",
+   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=208&bbsNo=42&nttNo=198163",
+   "date": "2026-12-16",
+   "region": "동대문",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "강사모집",
+   "audiences": [
+    "중장년·어르신"
+   ],
+   "summary": "(사)대한노인회 동대문구지회 산하 경로당에서 활동할 전문성과 역량을 갖춘 프로그램 강사 모집을 다음과 같이 공고합니다. 1. 모집인원 : 프로그램강사 00명 2. 모집분야 : 실버체조, 실버요가,…",
+   "ai": false,
+   "deadline": "2026-12-23",
+   "dl": null
+  },
+  {
+   "source": "gcn-gu",
+   "sourceName": "금천구청",
+   "title": "제6기 금천구 고령친화도시 모니터단 모집",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&bbsNo=4&nttNo=272272",
+   "date": "2026-12-16",
+   "region": "금천",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "담당부서 어르신장애인과 연락처 02-2627-1385 작성일 2026.12.16 금천구는 어르신을 비롯한 모든 세대가 살기 좋은 도시환경 조성을 위하여 정책의 방향성과 다양한 개선 의견을 제안하는…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "2026년도 5차 예술의전당 직원 블라인드 채용 (13개 분야, 28명 채용)",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96127",
+   "date": "2026-12-16",
+   "region": "서초",
+   "deadline": "2026-12-29",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "예술의전당 채용. 근무지 서울 서초구 남부순환로 2406 (서초동). 경력무관. 월급 2,700,000원 ~ 2,753,800원. 마감…",
+   "ai": false,
+   "dl": null
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "리만머핀 서울 | Registrar & Exhibition Associate (레지스트라 및 전시 담당자) 채용",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96124",
+   "date": "2026-12-16",
+   "region": "용산",
+   "deadline": "2026-12-24",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "리만머핀 채용. 근무지 서울 용산구 이태원로 213 (한남동). 경력 3년. 월급 0원 ~ 0원. 마감…",
+   "ai": false,
+   "dl": null
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "[오픈갤러리] 미술 작품 물류팀 채용",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96122",
+   "date": "2026-12-16",
+   "region": "송파",
+   "deadline": "2026-12-18",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "(주)오픈갤러리 채용. 근무지 서울 송파구 문정동 628. 신입. 연봉 0원 ~ 0원. 마감…",
+   "ai": false,
+   "dl": null
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "[오픈갤러리] 고객관리팀 신입 채용",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96120",
+   "date": "2026-12-16",
+   "region": "성동",
+   "deadline": "2026-12-18",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "(주)오픈갤러리 채용. 근무지 서울 성동구 성수동1가 656-75. 신입. 연봉 0원 ~ 0원. 마감…",
+   "ai": false,
+   "dl": null
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "2027년도 반포잠원교육지원센터 문화예술 강사 공개 모집",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96119",
+   "date": "2026-12-16",
+   "region": "서초",
+   "deadline": "2027-01-19",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "채용",
+   "audiences": [
+    "예술인·단체"
+   ],
+   "summary": "반포잠원교육지원센터 채용. 근무지 서울 서초구 사평대로 273 (반포동). 경력 1년. 시급 0원 ~ 0원. 마감…",
+   "ai": false,
+   "dl": null
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "[사이영판] 2027년 장애인 복지일자리 참여자 모집공고",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96133",
+   "date": "2026-12-16",
+   "region": "성북",
+   "deadline": "2026-12-27",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "사이영판 채용. 근무지 서울특별시 성북구 보문로34길 15. 경력무관. 월급 714,400원 ~ 714,400원. 마감…",
    "ai": false,
    "dl": null
   },
@@ -2067,7 +2424,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45613",
    "date": "2026-12-15",
    "region": "성북",
-   "firstSeen": "2026-12-16T06:50:30.554Z",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
    "category": "채용",
    "audiences": [
     "가족·다문화"
@@ -2084,7 +2441,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45588",
    "date": "2026-12-15",
    "region": "성북",
-   "firstSeen": "2026-12-16T06:50:30.554Z",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -2101,7 +2458,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45549",
    "date": "2026-12-15",
    "region": "성북",
-   "firstSeen": "2026-12-16T06:50:30.554Z",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
    "category": "채용",
    "audiences": [
     "여성"
@@ -2110,6 +2467,40 @@
    "ai": false,
    "deadline": "2026-12-24",
    "dl": null
+  },
+  {
+   "source": "ddm-gu",
+   "sourceName": "동대문구청",
+   "title": "2027년 심뇌혈관질환 예방관리사업 기간제근로자(간호사) 채용 최종합격자 공고",
+   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=208&bbsNo=42&nttNo=198153",
+   "date": "2026-12-15",
+   "region": "동대문",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "2027년 심뇌혈관질환 예방관리사업 기간제근로자 채용 면접시험 결과 합격자를 다음과 같이 공고합니다. 가. 채용분야 및 인원 : 1명(간호사) 나. 채용직급 : 기간제근로자 다. 채 용 일 :…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "ddm-gu",
+   "sourceName": "동대문구청",
+   "title": "2027년 전농2동 자치회관 프로그램 강사 선정 결과 공고",
+   "url": "https://www.ddm.go.kr/www/selectBbsNttView.do?key=587&bbsNo=164&nttNo=198154",
+   "date": "2026-12-15",
+   "region": "동대문",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
+   "category": "강사모집",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "2027년 전농2동 자치회관 프로그램 강사 선정 결과를 다음과 같이…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
   },
   {
    "source": "sb-gu",
@@ -3308,7 +3699,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45599",
    "date": "2026-12-14",
    "region": "성북",
-   "firstSeen": "2026-12-16T06:50:30.554Z",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -3325,7 +3716,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45592",
    "date": "2026-12-14",
    "region": "성북",
-   "firstSeen": "2026-12-16T06:50:30.554Z",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -3342,24 +3733,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45578",
    "date": "2026-12-14",
    "region": "성북",
-   "firstSeen": "2026-12-16T06:50:30.554Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "2027년 성북구 환경공무관 신규 채용 서류심사 합격자 발표 및 면접심사 시행 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45571",
-   "date": "2026-12-14",
-   "region": "성북",
-   "firstSeen": "2026-12-16T06:50:30.554Z",
+   "firstSeen": "2026-12-16T22:31:05.678Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
