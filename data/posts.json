@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T14:23:27.915Z",
+ "updatedAt": "2026-12-18T22:30:19.132Z",
  "posts": [
   {
    "source": "gn-job",
@@ -802,74 +802,6 @@
    "dl": null
   },
   {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "성북구보건소 건강돌봄센터 기간제 근로자 최종합격자 안내 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45668",
-   "date": "2026-12-18",
-   "region": "성북",
-   "firstSeen": "2026-12-18T14:23:27.915Z",
-   "category": "채용",
-   "audiences": [
-    "가족·다문화"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "농식품바우처사업 기간제근로자(영양사) 1차 서류심사 합격자 명단 및 2차 면접안내",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45663",
-   "date": "2026-12-18",
-   "region": "성북",
-   "firstSeen": "2026-12-18T14:23:27.915Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "2027년 기간제근로자(당직전담요원) 서류전형 합격자 발표 및 면접시험 일정 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45662",
-   "date": "2026-12-18",
-   "region": "성북",
-   "firstSeen": "2026-12-18T14:23:27.915Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "성북구보건소 기간제근로자(금연상담사) 최종합격자 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45658",
-   "date": "2026-12-18",
-   "region": "성북",
-   "firstSeen": "2026-12-18T14:23:27.915Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
    "source": "gb-lib",
    "sourceName": "강북구립도서관",
    "title": "[강북] 일반열람실 좌석발급기 교체로 인한 자율 입실 안내",
@@ -1412,6 +1344,74 @@
    "summary": "사단법인 한국사립미술관협회 채용. 근무지 서울특별시 종로구 삼일대로 457. 경력. 월급 2,442,000원 ~ 2,442,000원. 마감…",
    "ai": false,
    "dl": null
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "성북구보건소 건강돌봄센터 기간제 근로자 최종합격자 안내 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45668",
+   "date": "2026-12-18",
+   "region": "성북",
+   "firstSeen": "2026-12-18T22:30:19.132Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "농식품바우처사업 기간제근로자(영양사) 1차 서류심사 합격자 명단 및 2차 면접안내",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45663",
+   "date": "2026-12-18",
+   "region": "성북",
+   "firstSeen": "2026-12-18T22:30:19.132Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "2027년 기간제근로자(당직전담요원) 서류전형 합격자 발표 및 면접시험 일정 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45662",
+   "date": "2026-12-18",
+   "region": "성북",
+   "firstSeen": "2026-12-18T22:30:19.132Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "성북구보건소 기간제근로자(금연상담사) 최종합격자 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45658",
+   "date": "2026-12-18",
+   "region": "성북",
+   "firstSeen": "2026-12-18T22:30:19.132Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
   },
   {
    "source": "gn-job",
@@ -2593,7 +2593,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45648",
    "date": "2026-12-17",
    "region": "성북",
-   "firstSeen": "2026-12-18T14:23:27.915Z",
+   "firstSeen": "2026-12-18T22:30:19.132Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -2610,7 +2610,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45641",
    "date": "2026-12-17",
    "region": "성북",
-   "firstSeen": "2026-12-18T14:23:27.915Z",
+   "firstSeen": "2026-12-18T22:30:19.132Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -2627,7 +2627,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45640",
    "date": "2026-12-17",
    "region": "성북",
-   "firstSeen": "2026-12-18T14:23:27.915Z",
+   "firstSeen": "2026-12-18T22:30:19.132Z",
    "category": "채용",
    "audiences": [
     "중장년·어르신"
@@ -2644,7 +2644,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45634",
    "date": "2026-12-17",
    "region": "성북",
-   "firstSeen": "2026-12-18T14:23:27.915Z",
+   "firstSeen": "2026-12-18T22:30:19.132Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -2661,7 +2661,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45629",
    "date": "2026-12-17",
    "region": "성북",
-   "firstSeen": "2026-12-18T14:23:27.915Z",
+   "firstSeen": "2026-12-18T22:30:19.132Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -3921,7 +3921,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45617",
    "date": "2026-12-16",
    "region": "성북",
-   "firstSeen": "2026-12-18T14:23:27.915Z",
+   "firstSeen": "2026-12-18T22:30:19.132Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
