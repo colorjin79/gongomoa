@@ -164,6 +164,55 @@ export function makeSeoulSources({ cheerio, parseDate, clean, GU }) {
     gangnamBoard({ id: 'gn-yeoksam', name: '역삼청소년센터', boards: [o('gyyc', 'gyyc_18', 'gyyc_notice'), o('gyyc', 'gyyc_35', 'gyyc_recruit')] }),
     gangnamBoard({ id: 'gn-welfare', name: '강남복지재단', boards: [o('welfare', 'welfare_board', 'welfare_notice')] }),
 
+    // 자치구 진로직업체험지원센터(교육부 지정, 구 단위 운영) 공지 게시판. 센터마다 사이트·게시판 엔진이 달라 목록 해석만 따로 둔다.
+    // 서버가 HTML로 그려 주는 곳만 담았다. 체험처·직업인 멘토·대학생 멘토·강사 모집과 학생 프로그램 안내가 올라온다.
+    ...[
+      { id: 'jinro-jongno', region: '종로', name: '종로구진로직업체험센터', list: ['https://lle.jongno.go.kr/site/main/archive/post/category/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD'],
+        rows: ($) => $('tbody tr').filter((_, tr) => $(tr).find('td.subCategory .CAREER').length).map((_, tr) => ({ a: $(tr).find('td.title a').first(), row: $(tr) })).get() },
+      { id: 'jinro-yongsan', region: '용산', name: '용산구진로직업체험지원센터 미래야', list: ['https://www.miraeya.or.kr/community/board.do?bcate=notice'],
+        rows: ($) => $('tbody tr').map((_, tr) => ({ a: $(tr).find('a[href*="cmd=view"]').first(), row: $(tr) })).get() },
+      { id: 'jinro-dobong', region: '도봉', name: '도봉진로직업체험지원센터 꿈여울', encoding: 'euc-kr', list: ['http://www.dobongdream.or.kr/sub04/sub04_01.html'],
+        rows: ($) => $('tr').map((_, tr) => ({ a: $(tr).find('a[href*="ptype=view"]').first(), row: $(tr) })).get() },
+      { id: 'jinro-eunpyeong', region: '은평', name: '은평구진로직업체험지원센터 드림아지트', encoding: 'euc-kr', list: ['https://www.dreamazit.or.kr/sub02/sub01.php'],
+        rows: ($) => $('tr').map((_, tr) => ({ a: $(tr).find('td.subject a[href*="ptype=view"]').first(), row: $(tr) })).get() },
+      { id: 'jinro-seodaemun', region: '서대문', name: '서대문진로직업체험지원센터 바람', list: ['https://www.myway1318.or.kr/bbs/board.php?bo_table=notice'],
+        rows: ($) => $('.list-row').map((_, r) => ({ a: $(r).find('a[href*="wr_id="]').first(), row: $(r) })).get() },
+      { id: 'jinro-mapo', region: '마포', name: '마포진로직업체험지원센터 희망나래', list: ['https://www.mhmnr.or.kr/bbs/board.php?bo_table=notice'],
+        rows: ($) => $('.bo_tit a[href*="wr_id="]').map((_, a) => ({ a: $(a), row: $(a).closest('li, tr') })).get() },
+      { id: 'jinro-yangcheon', region: '양천', name: '양천구진로직업체험지원센터', list: ['https://www.yangcheon.go.kr/site/jinrodream/ex/bbs/List.do?cbIdx=753'],
+        rows: ($) => $('tbody tr').map((_, tr) => {
+          const a = $(tr).find('a[onclick*="doBbsFView"]').first();
+          const m = (a.attr('onclick') || '').match(/doBbsFView\('(\d+)','(\d+)'/);
+          const t = ($.html(a).match(/wdigm_title\('([^']*)'\)/) || [])[1];
+          return m && t ? { a, row: $(tr), url: `https://www.yangcheon.go.kr/site/jinrodream/ex/bbs/View.do?cbIdx=${m[1]}&bcIdx=${m[2]}`, title: t } : null;
+        }).get().filter(Boolean) },
+      { id: 'jinro-guro', region: '구로', name: '구로진로직업체험지원센터', list: ['https://www.guro.go.kr/edu/gurojinro/sub/sub05_02.php'],
+        rows: ($) => $('td.subject a[href*="mode=view"]').map((_, a) => ({ a: $(a), row: $(a).closest('tr'), title: $(a).attr('title') })).get() },
+      { id: 'jinro-dongjak', region: '동작', name: '동작구진로직업체험지원센터', list: ['http://www.youthdream.kr/bbs/notice'],
+        rows: ($) => $('td.subject a[href*="read.htm"]').map((_, a) => ({ a: $(a), row: $(a).closest('tr') })).get() },
+      { id: 'jinro-gangnam', region: '강남', name: '강남구진로직업체험지원센터 나래꿈터', list: ['https://wingdream.imweb.me/33'],
+        rows: ($) => $('ul.li_body').map((_, ul) => ({ a: $(ul).find('a[href*="bmode=view"]').first(), row: $(ul), title: clean($(ul).find('.tit').first().text()) })).get() },
+    ].map((s) => ({
+      id: s.id, region: s.region, name: s.name, list: s.list, delayMs: 1500, encoding: s.encoding, noDetail: true,
+      content: ['.view_content', '.board_view', '.bbs-view', '#bo_v_con', '.read_content', '.view-content', '.board-view', '.bbs_view', '.view_cont', '#contents'],
+      parse(html, base) {
+        const $ = cheerio.load(html);
+        const out = [];
+        const seen = new Set();
+        for (const r of s.rows($)) {
+          let href = r.url || r.a.attr('href') || '';
+          if (!href || href.startsWith('#') || href.startsWith('javascript')) continue;
+          const url = new URL(href, base).href.replace(r.strip || /$^/, '');
+          const title = clean(r.title || r.a.text()).replace(/\s*(새글|NEW|N)$/i, '');
+          if (!title || seen.has(url)) continue;
+          seen.add(url);
+          const m = r.row.text().match(/(\d{4})[.\-](\d{1,2})[.\-](\d{1,2})/);
+          out.push({ title, url, date: m ? parseDate(`${m[1]}-${m[2]}-${m[3]}`) : null, body: `${s.name} 공지. ${title}` });
+        }
+        return out;
+      },
+    })),
+
     // 기업마당(중소벤처기업부 지원사업 통합 사이트). 전국 사업이 올라오므로 서울특별시와 중앙부처 사업만 담는다.
     // 목록 표에 신청기간·소관 기관이 있어 상세 페이지는 읽지 않고 표 내용으로 마감일을 정한다. schEndAt=N 은 마감 안 된 사업만.
     {
