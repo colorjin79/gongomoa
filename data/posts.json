@@ -1,6 +1,57 @@
 {
- "updatedAt": "2026-12-18T22:30:19.132Z",
+ "updatedAt": "2026-12-19T11:46:09.341Z",
  "posts": [
+  {
+   "source": "sb-gu",
+   "sourceName": "성북구청",
+   "title": "성탄절 프로그램 「성북 작가 동화 읽기」",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586440&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "date": "2026-12-19",
+   "region": "성북",
+   "firstSeen": "2026-12-19T11:46:09.341Z",
+   "category": "프로그램",
+   "audiences": [
+    "예술인·단체"
+   ],
+   "summary": "이미지 확대보기 성북근현대문학관 성탄절 연휴 프로그램 「성북 작가 동화 읽기」 안녕하세요, 성북근현대문학관입니다.성탄절 연휴를 맞아 박완서·신경림 작가의 그림책을 함께 읽고 나만의 북아트로 표현해…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-lib",
+   "sourceName": "강북구립도서관",
+   "title": "[청소년] 강북청소년문화정보도서관 개관25주년 크리스마스 키캡 증정 이벤트",
+   "url": "https://www.gblib.or.kr/gangbuk/board/notice_view.do?idx=53581&gidx=0001",
+   "date": "2026-12-19",
+   "region": "강북",
+   "firstSeen": "2026-12-19T11:46:09.341Z",
+   "category": "행사·공연",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "[주식회사 에피파니모먼츠] [에피파니모먼츠] 2027 국립심포니오케스트라 교육파트 채용(기획/무대)",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96184",
+   "date": "2026-12-19",
+   "region": "서초",
+   "deadline": "2027-01-03",
+   "firstSeen": "2026-12-19T11:46:09.341Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "주식회사 에피파니모먼츠 채용. 근무지 서울 서초구 남부순환로335길 15 (서초동). 경력무관. 월급 2,600,000원 ~ 0원. 마감…",
+   "ai": false,
+   "dl": null
+  },
   {
    "source": "gn-job",
    "sourceName": "강남구일자리통합지원센터",
@@ -1352,7 +1403,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45668",
    "date": "2026-12-18",
    "region": "성북",
-   "firstSeen": "2026-12-18T22:30:19.132Z",
+   "firstSeen": "2026-12-19T11:46:09.341Z",
    "category": "채용",
    "audiences": [
     "가족·다문화"
@@ -1369,7 +1420,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45663",
    "date": "2026-12-18",
    "region": "성북",
-   "firstSeen": "2026-12-18T22:30:19.132Z",
+   "firstSeen": "2026-12-19T11:46:09.341Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -1386,7 +1437,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45662",
    "date": "2026-12-18",
    "region": "성북",
-   "firstSeen": "2026-12-18T22:30:19.132Z",
+   "firstSeen": "2026-12-19T11:46:09.341Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -1403,7 +1454,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45658",
    "date": "2026-12-18",
    "region": "성북",
-   "firstSeen": "2026-12-18T22:30:19.132Z",
+   "firstSeen": "2026-12-19T11:46:09.341Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -2593,7 +2644,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45648",
    "date": "2026-12-17",
    "region": "성북",
-   "firstSeen": "2026-12-18T22:30:19.132Z",
+   "firstSeen": "2026-12-19T11:46:09.341Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -2610,7 +2661,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45641",
    "date": "2026-12-17",
    "region": "성북",
-   "firstSeen": "2026-12-18T22:30:19.132Z",
+   "firstSeen": "2026-12-19T11:46:09.341Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -2627,7 +2678,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45640",
    "date": "2026-12-17",
    "region": "성북",
-   "firstSeen": "2026-12-18T22:30:19.132Z",
+   "firstSeen": "2026-12-19T11:46:09.341Z",
    "category": "채용",
    "audiences": [
     "중장년·어르신"
@@ -2644,7 +2695,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45634",
    "date": "2026-12-17",
    "region": "성북",
-   "firstSeen": "2026-12-18T22:30:19.132Z",
+   "firstSeen": "2026-12-19T11:46:09.341Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -2661,7 +2712,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45629",
    "date": "2026-12-17",
    "region": "성북",
-   "firstSeen": "2026-12-18T22:30:19.132Z",
+   "firstSeen": "2026-12-19T11:46:09.341Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -3921,7 +3972,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45617",
    "date": "2026-12-16",
    "region": "성북",
-   "firstSeen": "2026-12-18T22:30:19.132Z",
+   "firstSeen": "2026-12-19T11:46:09.341Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
