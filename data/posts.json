@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T07:39:41.146Z",
+ "updatedAt": "2026-12-23T08:03:20.976Z",
  "posts": [
   {
    "source": "sb-gu",
@@ -530,91 +530,6 @@
    "dl": null
   },
   {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "성북구 기간제근로자(2027년 성북구청 당직전담요원) 최종합격자 발표 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45713",
-   "date": "2026-12-23",
-   "region": "성북",
-   "firstSeen": "2026-12-23T07:39:41.146Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "성북탄소중립배움터 기간제근로자 채용 최종합격자 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45712",
-   "date": "2026-12-23",
-   "region": "성북",
-   "firstSeen": "2026-12-23T07:39:41.146Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "성북구 시간선택제임기제공무원(금연・금주 단속원) 면접심사 합격자 발표 및 임용등록 안내",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45705",
-   "date": "2026-12-23",
-   "region": "성북",
-   "firstSeen": "2026-12-23T07:39:41.146Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "2026년 놀이큐레이터(기간제근로자) 5차 채용 서류심사 합격자 발표",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45704",
-   "date": "2026-12-23",
-   "region": "성북",
-   "firstSeen": "2026-12-23T07:39:41.146Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "2027년도 성북구 공원녹지관리 분야 기간제근로자 채용 최종합격자 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45692",
-   "date": "2026-12-23",
-   "region": "성북",
-   "firstSeen": "2026-12-23T07:39:41.146Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
    "source": "seoul-youth",
    "sourceName": "서울청년센터",
    "title": "서울청년센터 강서 [강서] 12월 4주 동네정보퐁퐁",
@@ -1090,6 +1005,176 @@
    "summary": "주식회사 목프로덕션 채용. 근무지 서울 서초구 서초대로42길 19 (서초동). 신입,경력 1년. 연봉 0원 ~ 0원. 마감…",
    "ai": false,
    "dl": null
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "성북구 기간제근로자(2027년 성북구청 당직전담요원) 최종합격자 발표 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45713",
+   "date": "2026-12-23",
+   "region": "성북",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "성북탄소중립배움터 기간제근로자 채용 최종합격자 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45712",
+   "date": "2026-12-23",
+   "region": "성북",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "성북구 시간선택제임기제공무원(금연・금주 단속원) 면접심사 합격자 발표 및 임용등록 안내",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45705",
+   "date": "2026-12-23",
+   "region": "성북",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "2026년 놀이큐레이터(기간제근로자) 5차 채용 서류심사 합격자 발표",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45704",
+   "date": "2026-12-23",
+   "region": "성북",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "2027년도 성북구 공원녹지관리 분야 기간제근로자 채용 최종합격자 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45692",
+   "date": "2026-12-23",
+   "region": "성북",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "seocho-gu",
+   "sourceName": "서초구청",
+   "title": "아·태 사법정의 허브 서초역 라운지 - 1월 생활세무상담 신청 안내",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413376",
+   "date": "2026-12-23",
+   "region": "서초",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "<아·태 사법정의 허브 서초역 라운지 - 1월 생활세무상담 신청 안내 > - 일 시 : 1차 - 2027. 1. 12.(화) 14:00~16:00, 2차 - 1. 14.(목)…",
+   "ai": false,
+   "deadline": "2027-01-10",
+   "dl": null
+  },
+  {
+   "source": "seocho-gu",
+   "sourceName": "서초구청",
+   "title": "강남역 집회 관련 버스 정류소 무정차 운행 안내",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413375",
+   "date": "2026-12-23",
+   "region": "서초",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "강남역 집회·행진 관련 버스정류소 무정차 운행 안내 □ 자유고교연합 집회·행진 (100명) ○ 일 시 : ’26. 12. 26.(토) 14:10~15:30 ○ 행 진 : 신논현역 7번 출구…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "guro-gu",
+   "sourceName": "구로구청",
+   "title": "제안서 평가결과 공개(2027~2028년 정보보호시스템 유지보수 및 보안관리 용역)",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?key=1790&bbsNo=662&nttNo=243144",
+   "date": "2026-12-23",
+   "region": "구로",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "『서울특별시 구로구 제안서평가위원회 설치 및 운영에 관한 규정』 제11조 및 『지방자치단체 입찰시 낙찰자 결정기준』 제5장에 따라 「2027~2028년 정보보호시스템 유지보수 및 보안관리 용역」…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "guro-gu",
+   "sourceName": "구로구청",
+   "title": "2027년 장애인치과진료사업 기간제근로자(치과위생사) 서류합격자 공고 및 면접 안내",
+   "url": "https://www.guro.go.kr/www/selectBbsNttView.do?key=1792&bbsNo=664&nttNo=243145",
+   "date": "2026-12-23",
+   "region": "구로",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "서울특별시 구로구보건소 장애인치과진료사업(치과위생사) 기간제근로자 서류심사 합격자 및 면접심사 계획을 붙임과 같이 공고합니다. 가. 서류심사 합격자 : 8명 나. 면접심사 - 일 시 : 2027.…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "gn-job",
+   "sourceName": "강남구일자리통합지원센터",
+   "title": "2027년 강남구보건소 정신건강사업 기간제근로자 채용 최종 합격자 공고",
+   "url": "https://www.gangnam.go.kr/office/giesc/recruit/notice/view.do?not_ancmt_mgt_no=66542&mid=giesc_recruit_notice",
+   "date": "2026-12-23",
+   "region": "강남",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "강사모집",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "(채용공고)서울특별시 강남구 공고 제2026-2955호 2026-12-23 | 건강관리과 2027년 강남구보건소 기간제근로자(정신건강사업) 채용시험 최종 합격자를 다음과 같이 공고합니다.1.…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
   },
   {
    "source": "sb-gu",
@@ -2250,13 +2335,30 @@
    "dl": null
   },
   {
+   "source": "lll-seodaemun",
+   "sourceName": "서대문구 평생학습포털",
+   "title": "2027년 서대문구 평생학습관 강사 모집 공고",
+   "url": "https://www.sdm.go.kr/lll/user/board/boardDefaultView.do?menuCode=mn010501&boardId=5342&rnum=1",
+   "date": "2026-12-22",
+   "region": "서대문",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "강사모집",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "자세한 안내 및 접수 하러 가기: 2027 서대문구평생학습관 강사 공개모집문의 답변 정리 : 서대문구평생학습포털+ AI 비서 또는 자동화 시스템을 통한 문의는 지양해 주시기 바랍니다. * 원활한…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-gu-gosi",
    "sourceName": "성북구청",
    "title": "성북구 보건소 농식품바우처사업 기간제근로자(영양사) 최종 합격자 발표",
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45701",
    "date": "2026-12-22",
    "region": "성북",
-   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -2273,7 +2375,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45686",
    "date": "2026-12-22",
    "region": "성북",
-   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -2282,23 +2384,6 @@
    "ai": false,
    "deadline": null,
    "dl": "closed"
-  },
-  {
-   "source": "lll-seodaemun",
-   "sourceName": "서대문구 평생학습포털",
-   "title": "2027년 서대문구 평생학습관 강사 모집 공고",
-   "url": "https://www.sdm.go.kr/lll/user/board/boardDefaultView.do?menuCode=mn010501&boardId=5342&rnum=1",
-   "date": "2026-12-22",
-   "region": "서대문",
-   "firstSeen": "2026-12-23T07:39:41.146Z",
-   "category": "강사모집",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "자세한 안내 및 접수 하러 가기: 2027 서대문구평생학습관 강사 공개모집문의 답변 정리 : 서대문구평생학습포털+ AI 비서 또는 자동화 시스템을 통한 문의는 지양해 주시기 바랍니다. * 원활한…",
-   "ai": false,
-   "deadline": null,
-   "dl": null
   },
   {
    "source": "p50-gdc",
@@ -3627,57 +3712,6 @@
    "dl": "closed"
   },
   {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "성북구 시간선택제임기제 공무원(금연・금주 단속원) 채용시험 최종합격자 발표",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45685",
-   "date": "2026-12-21",
-   "region": "성북",
-   "firstSeen": "2026-12-23T07:39:41.146Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "서울특별시 성북구 임기제공무원(7급, 디자인) 채용 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45676",
-   "date": "2026-12-21",
-   "region": "성북",
-   "firstSeen": "2026-12-23T07:39:41.146Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": "2026-12-31",
-   "dl": null
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "2027년 성북구 환경공무관 신규채용 최종합격자 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45654",
-   "date": "2026-12-21",
-   "region": "성북",
-   "firstSeen": "2026-12-23T07:39:41.146Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
    "source": "lll-dongjak",
    "sourceName": "동작구청 교육 새소식",
    "title": "동작구민대학 겨울방학 틈새강좌 수강생 모집",
@@ -3710,6 +3744,57 @@
    "ai": false,
    "deadline": null,
    "dl": null
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "성북구 시간선택제임기제 공무원(금연・금주 단속원) 채용시험 최종합격자 발표",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45685",
+   "date": "2026-12-21",
+   "region": "성북",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "서울특별시 성북구 임기제공무원(7급, 디자인) 채용 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45676",
+   "date": "2026-12-21",
+   "region": "성북",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": "2026-12-31",
+   "dl": null
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "2027년 성북구 환경공무관 신규채용 최종합격자 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45654",
+   "date": "2026-12-21",
+   "region": "성북",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
   },
   {
    "source": "artmore-job",
@@ -20635,6 +20720,23 @@
    "dl": null
   },
   {
+   "source": "lll-dongdaemun",
+   "sourceName": "동대문구 평생학습관",
+   "title": "2027년 동대문구 동부학당 1기 수강생 모집",
+   "url": "https://www.ddm.go.kr/lll/selectBbsNttView.do?key=1570&bbsNo=254&nttNo=197732&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+   "date": "2026-12-02",
+   "region": "동대문",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gn-job",
    "sourceName": "강남구일자리통합지원센터",
    "title": "서울특별시 강남구 시간선택제임기제공무원(마급) 채용 공고",
@@ -32924,6 +33026,23 @@
    "dl": null
   },
   {
+   "source": "lll-dongdaemun",
+   "sourceName": "동대문구 평생학습관",
+   "title": "2026년 12월 동네배움터 프로그램 수강생 모집",
+   "url": "https://www.ddm.go.kr/lll/selectBbsNttView.do?key=1570&bbsNo=254&nttNo=197040&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+   "date": "2026-11-20",
+   "region": "동대문",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "동대문구 평생학습관 공지. 2026년 12월 동네배움터 프로그램 수강생…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-gu",
    "sourceName": "성북구청",
    "title": "2026년 11월 하천 수질검사 결과",
@@ -36069,6 +36188,23 @@
     "아동·청소년"
    ],
    "summary": "송파런 평생학습 공지. 공지 송파구 원어민 영어캠프 2026학년도 겨울방학 초등학생 원어민 영어캠프 수강생 모집 안내 홍지연 2026-11-16…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-dongdaemun",
+   "sourceName": "동대문구 평생학습관",
+   "title": "2026년 동네배움터 \"내 손안의 똑똑한 AI 생활비서\" 프로그램 수강생을 모집",
+   "url": "https://www.ddm.go.kr/lll/selectBbsNttView.do?key=1570&bbsNo=254&nttNo=196668&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+   "date": "2026-11-16",
+   "region": "동대문",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "동대문구 평생학습관 공지. 2026년 동네배움터 \"내 손안의 똑똑한 AI 생활비서\" 프로그램 수강생을…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -40160,6 +40296,23 @@
    "dl": null
   },
   {
+   "source": "lll-dongdaemun",
+   "sourceName": "동대문구 평생학습관",
+   "title": "청각장애인 캘리그라피 특강 수강생 모집",
+   "url": "https://www.ddm.go.kr/lll/selectBbsNttView.do?key=1569&bbsNo=253&nttNo=195864&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+   "date": "2026-10-27",
+   "region": "동대문",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gb-women",
    "sourceName": "강북여성인력개발센터",
    "title": "[모집] 토요일 과정 교육생 모집 - 산모신생아(경력자), 실버인지1급, GhatGPT Work",
@@ -42406,6 +42559,23 @@
    "dl": null
   },
   {
+   "source": "lll-dongdaemun",
+   "sourceName": "동대문구 평생학습관",
+   "title": "2026년 11월 동네배움터 프로그램 수강생 모집",
+   "url": "https://www.ddm.go.kr/lll/selectBbsNttView.do?key=1570&bbsNo=254&nttNo=195490&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+   "date": "2026-10-12",
+   "region": "동대문",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "동대문구 평생학습관 공지. 2026년 11월 동네배움터 프로그램 수강생…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "lll-guro",
    "sourceName": "구로평생학습관",
    "title": "[서울디지털대학교] 2026년 2학기 AI & Digital Program 강좌 안내",
@@ -43900,6 +44070,23 @@
    "summary": "동대문50플러스센터는 중·장년층의 경험과 역량을 활용한 행복한 인생이모작 실현을 위한 생애설계, 직업교육 등을 지원하는 사회복지시설입니다. 열정과 화합으로 함께 근무할 직원을 다음과 같이 공개모집…",
    "ai": false,
    "deadline": "2026-10-05",
+   "dl": null
+  },
+  {
+   "source": "lll-dongdaemun",
+   "sourceName": "동대문구 평생학습관",
+   "title": "2026년 10월 동네배움터 프로그램 수강생 모집",
+   "url": "https://www.ddm.go.kr/lll/selectBbsNttView.do?key=1570&bbsNo=254&nttNo=194727&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+   "date": "2026-09-18",
+   "region": "동대문",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "동대문구 평생학습관 공지. 2026년 10월 동네배움터 프로그램 수강생…",
+   "ai": false,
+   "deadline": null,
    "dl": null
   },
   {
@@ -45929,6 +46116,23 @@
    "dl": null
   },
   {
+   "source": "lll-dongdaemun",
+   "sourceName": "동대문구 평생학습관",
+   "title": "2026년 9월 동네배움터 프로그램 수강생 모집",
+   "url": "https://www.ddm.go.kr/lll/selectBbsNttView.do?key=1570&bbsNo=254&nttNo=192470&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+   "date": "2026-08-10",
+   "region": "동대문",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "동대문구 평생학습관 공지. 2026년 9월 동네배움터 프로그램 수강생…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "lll-nowon",
    "sourceName": "노원평생교육포털",
    "title": "[전체공지] ★ 노원 반려동물문화센터「힐링하시개!댕댕하우스」9월 교육신청 안내 ★",
@@ -46933,6 +47137,40 @@
    "dl": null
   },
   {
+   "source": "lll-dongdaemun",
+   "sourceName": "동대문구 평생학습관",
+   "title": "2026년 7월 동네배움터 프로그램 수강생 모집",
+   "url": "https://www.ddm.go.kr/lll/selectBbsNttView.do?key=1570&bbsNo=254&nttNo=190238&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+   "date": "2026-06-19",
+   "region": "동대문",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "동대문구 평생학습관 공지. 2026년 7월 동네배움터 프로그램 수강생…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-dongdaemun",
+   "sourceName": "동대문구 평생학습관",
+   "title": "[한국인성교육협회] 평생교육이용권 사용 가능 온라인 자격과정 안내입니다.",
+   "url": "https://www.ddm.go.kr/lll/selectBbsNttView.do?key=1569&bbsNo=253&nttNo=190247&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+   "date": "2026-06-19",
+   "region": "동대문",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "동대문구 평생학습관 공지. 평생교육이용권 사용 가능 온라인 자격과정…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gn-jahwal",
    "sourceName": "강남지역자활센터",
    "title": "강남지역자활센터 직원 채용(실장) 최종 합격자 결과 공고",
@@ -47324,6 +47562,23 @@
    "dl": null
   },
   {
+   "source": "lll-dongdaemun",
+   "sourceName": "동대문구 평생학습관",
+   "title": "2026년 6월 동네배움터 프로그램 수강생 모집",
+   "url": "https://www.ddm.go.kr/lll/selectBbsNttView.do?key=1570&bbsNo=254&nttNo=189520&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+   "date": "2026-05-08",
+   "region": "동대문",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "동대문구 평생학습관 공지. 2026년 6월 동네배움터 프로그램 수강생…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gn-family",
    "sourceName": "강남구가족센터",
    "title": "[안내] 프로그램 연계 관련 문의 접수 안내",
@@ -47557,6 +47812,23 @@
     "아동·청소년"
    ],
    "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-dongdaemun",
+   "sourceName": "동대문구 평생학습관",
+   "title": "2026년 5월 동네배움터 프로그램 수강생 모집",
+   "url": "https://www.ddm.go.kr/lll/selectBbsNttView.do?key=1570&bbsNo=254&nttNo=189055&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+   "date": "2026-04-16",
+   "region": "동대문",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "동대문구 평생학습관 공지. 2026년 5월 동네배움터 프로그램 수강생…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -47863,6 +48135,23 @@
     "시민 일반"
    ],
    "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-dongdaemun",
+   "sourceName": "동대문구 평생학습관",
+   "title": "2026년 4월 동네배움터 프로그램 수강생 모집",
+   "url": "https://www.ddm.go.kr/lll/selectBbsNttView.do?key=1570&bbsNo=254&nttNo=182757&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+   "date": "2026-03-16",
+   "region": "동대문",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "동대문구 평생학습관 공지. 2026년 4월 동네배움터 프로그램 수강생…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -48978,6 +49267,23 @@
    "dl": null
   },
   {
+   "source": "lll-dongdaemun",
+   "sourceName": "동대문구 평생학습관",
+   "title": "동대문구 평생학습관 프로그램 북(2025년 상반기)",
+   "url": "https://www.ddm.go.kr/lll/selectBbsNttView.do?key=1569&bbsNo=253&nttNo=174585&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+   "date": "2025-07-31",
+   "region": "동대문",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "동대문구 평생학습관 공지. 동대문구 평생학습관 프로그램 북(2025년…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "jinro-dongjak",
    "sourceName": "동작구진로직업체험지원센터",
    "title": "[2025 서울진로직업체험지원센터 포럼] '10년의 발 photo",
@@ -49059,6 +49365,40 @@
     "여성"
    ],
    "summary": "강북여성인력개발센터는평생교육이용권으로 교육을 들을 수 있는 기관입니다. 평생교육이용권을 가지고 계신분은 수강신청시 반드시 평생교육이용권 사용자임을 알려주셔야 합니다. 강좌명수강료 (단위 :…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-dongdaemun",
+   "sourceName": "동대문구 평생학습관",
+   "title": "동대문구 평생학습 성과집(2024년) 및 프로그램 북(2019년~2023년)",
+   "url": "https://www.ddm.go.kr/lll/selectBbsNttView.do?key=1569&bbsNo=253&nttNo=168699&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+   "date": "2025-06-20",
+   "region": "동대문",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "동대문구 평생학습관 공지. 동대문구 평생학습 성과집(2024년) 및 프로그램…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-dongdaemun",
+   "sourceName": "동대문구 평생학습관",
+   "title": "동대문구 평생학습관 e열린배움터 수강생 모집",
+   "url": "https://www.ddm.go.kr/lll/selectBbsNttView.do?key=1569&bbsNo=253&nttNo=168693&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+   "date": "2025-06-20",
+   "region": "동대문",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -49740,6 +50080,23 @@
     "시민 일반"
    ],
    "summary": "출강확인서 발급 신청 안내 원활한 출강확인서 발급을 위해 매주 토요일에서 목요일까지 신청 접수 받고, 매주 금요일에 일괄 처리하니 양해 부탁드립니다. 출강확인서 발급은 각 강좌 담당자에게…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-dongdaemun",
+   "sourceName": "동대문구 평생학습관",
+   "title": "동대문구 평생학습관 네이버 밴드 QR코드 안내",
+   "url": "https://www.ddm.go.kr/lll/selectBbsNttView.do?key=1569&bbsNo=253&nttNo=112571&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=1",
+   "date": "2022-03-23",
+   "region": "동대문",
+   "firstSeen": "2026-12-23T08:03:20.976Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
    "ai": false,
    "deadline": null,
    "dl": null
