@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T02:03:16.579Z",
+ "updatedAt": "2026-12-23T07:39:41.146Z",
  "posts": [
   {
    "source": "sb-gu",
@@ -51,57 +51,6 @@
    "ai": false,
    "deadline": null,
    "dl": null
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "성북탄소중립배움터 기간제근로자 채용 최종합격자 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45712",
-   "date": "2026-12-23",
-   "region": "성북",
-   "firstSeen": "2026-12-23T02:03:16.579Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "성북구 시간선택제임기제공무원(금연・금주 단속원) 면접심사 합격자 발표 및 임용등록 안내",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45705",
-   "date": "2026-12-23",
-   "region": "성북",
-   "firstSeen": "2026-12-23T02:03:16.579Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "2027년도 성북구 공원녹지관리 분야 기간제근로자 채용 최종합격자 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45692",
-   "date": "2026-12-23",
-   "region": "성북",
-   "firstSeen": "2026-12-23T02:03:16.579Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
   },
   {
    "source": "sb-lll",
@@ -543,6 +492,602 @@
     "예술인·단체"
    ],
    "summary": "한국장애인문화예술원 채용. 근무지 서울 종로구 대학로 112 (동숭동). 경력 4년. 연봉 28,500,000원 ~ 36,850,000원. 마감…",
+   "ai": false,
+   "dl": null
+  },
+  {
+   "source": "sb-gu",
+   "sourceName": "성북구청",
+   "title": "2026년 12월 하천 수질검사 결과",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586478&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "date": "2026-12-23",
+   "region": "성북",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "2026년 12월 성북천 수질검사 결과를 다음과 같이 공개합니다.(※ 원하시는 측정지점이 있을 시 성북구청 환경과(☎02-2241-3046)로 연락주시면 참고하여 반영하도록 하겠습니다.) □…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sb-gu",
+   "sourceName": "성북구청",
+   "title": "2026 성북구 겨울 눈놀이터 운영",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586475&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "date": "2026-12-23",
+   "region": "성북",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "성북구 기간제근로자(2027년 성북구청 당직전담요원) 최종합격자 발표 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45713",
+   "date": "2026-12-23",
+   "region": "성북",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "성북탄소중립배움터 기간제근로자 채용 최종합격자 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45712",
+   "date": "2026-12-23",
+   "region": "성북",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "성북구 시간선택제임기제공무원(금연・금주 단속원) 면접심사 합격자 발표 및 임용등록 안내",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45705",
+   "date": "2026-12-23",
+   "region": "성북",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "2026년 놀이큐레이터(기간제근로자) 5차 채용 서류심사 합격자 발표",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45704",
+   "date": "2026-12-23",
+   "region": "성북",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "2027년도 성북구 공원녹지관리 분야 기간제근로자 채용 최종합격자 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45692",
+   "date": "2026-12-23",
+   "region": "성북",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "seoul-youth",
+   "sourceName": "서울청년센터",
+   "title": "서울청년센터 강서 [강서] 12월 4주 동네정보퐁퐁",
+   "url": "https://youth.seoul.go.kr/orang/bbs/view.do?key=2309210007&pstSn=2612230001",
+   "date": "2026-12-23",
+   "region": "강서",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "청년"
+   ],
+   "summary": "안녕하세요! 서울청년센터 강서입니다. 😊 크리스마스와 함께 찾아온 12월 넷째 주입니다. 바쁘게 달려오느라 미처 챙기지 못했던 마음들, 이번 주는 수고한 나에게 쉼표를 선물해 보는 건 어떨까요?…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "p50-sdc",
+   "sourceName": "성동50플러스센터",
+   "title": "[발표] 성동50플러스센터 운영지원팀 직원(PM) 서류전형 합격자 및 면접심사 일정 공고",
+   "url": "https://www.50plus.or.kr/sdc/detail.do?id=79255778",
+   "date": "2026-12-23",
+   "region": "성동",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "채용",
+   "audiences": [
+    "중장년·어르신"
+   ],
+   "summary": "공고 제2026–048호 성동50플러스센터 <운영지원팀> 직원(PM) 서류전형 합격자 및 면접심사 일정 공고 성동50플러스센터 <운영지원팀> 직원(PM) 채용을 위한 서류전형 합격자 발표 및 면접…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "nowon-gu",
+   "sourceName": "노원구청",
+   "title": "서울특별시 노원구보건소 민원실 기간제 근로자 최종합격자 공고(2026-12-23~2026-12-28)",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1003&q_bbscttSn=20261223160024165",
+   "date": "2026-12-23",
+   "region": "노원",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "서울특별시 노원구보건소 민원실 기간제 근로자 최종합격자 공고…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "nowon-gu",
+   "sourceName": "노원구청",
+   "title": "노원구육아종합지원센터 대체조리원 채용 공고(2026-12-23~2026-12-29)",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1003&q_bbscttSn=20261223135250726",
+   "date": "2026-12-23",
+   "region": "노원",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "노원구육아종합지원센터 대체조리원 채용 공고…",
+   "ai": false,
+   "deadline": "2026-12-29",
+   "dl": null
+  },
+  {
+   "source": "nowon-gu",
+   "sourceName": "노원구청",
+   "title": "서울특별시 노원구 공공디자인 분야 일반임기제공무원 7급 최종합격자 발표 공고(2026-12-23~2026-12-28)",
+   "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1003&q_bbscttSn=20261223111220716",
+   "date": "2026-12-23",
+   "region": "노원",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "서울특별시 노원구 공공디자인 분야 일반임기제공무원 7급 최종합격자 발표 공고…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "seocho-gu",
+   "sourceName": "서초구청",
+   "title": "(재공지) 2026년 12월 공휴일(성탄절, 신정) 관련 생활폐기물 배출 금지 일정 안내",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413370",
+   "date": "2026-12-23",
+   "region": "서초",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "운영안내",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "※ 주민 편의를 위한 재공지사항으로, 기존 공지사항(2026. 12. 4.字)에서 변동사항은 없습니다.○ 토요일 및 공휴일 전날은 모든 생활폐기물 배출이 금지됩니다. ※ 폐기물 소각장 및…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gwanak-gu",
+   "sourceName": "관악구청",
+   "title": "제안서 평가결과 공개(2027년 스마트 통합관제시스템 유지보수 용역)",
+   "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=218968",
+   "date": "2026-12-23",
+   "region": "관악",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "입찰·대관",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sdm-gu",
+   "sourceName": "서대문구청",
+   "title": "서대문진로진학지원센터 직원채용 공고",
+   "url": "https://www.sdm.go.kr/genre/economic/jobinfo/jobs.do?mode=view&sdmBoardSeq=319074",
+   "date": "2026-12-23",
+   "region": "서대문",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "서대문진로진학지원센터에서 함께 근무할 직원을 다음과 같이 모집하오니 많은 관심과 지원 부탁드립니다. ○ 모집인원 : 1명(정규직) ○ 모집분야 : 진로진학 지원사업 운영 및 행정 - 각종 설명회,…",
+   "ai": false,
+   "deadline": "2026-12-30",
+   "dl": null
+  },
+  {
+   "source": "lll-gwanak",
+   "sourceName": "관악 교육 공지",
+   "title": "2027년 1월 구민정보화교육 안내",
+   "url": "https://www.gwanak.go.kr/site/edu/ex/bbs/View.do?cbIdx=279&bcIdx=218948",
+   "date": "2026-12-23",
+   "region": "관악",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gangnam",
+   "sourceName": "강남구평생학습",
+   "title": "2027년 1차 강남구 평생학습센터(4개소) 학습자 모집 안내",
+   "url": "https://www.gangnam.go.kr/office/longlearn/board/longlearn_1/665/view.do?mid=longlearn_notice",
+   "date": "2026-12-23",
+   "region": "강남",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "강남구평생학습 공지. 2027년 1차 강남구 평생학습센터(4개소) 학습자 모집…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gwangjin-gu",
+   "sourceName": "광진구청",
+   "title": "26/27년 행정안전부 협약 광진구 한파쉼터 안내",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639732&menuNo=200",
+   "date": "2026-12-23",
+   "region": "광진",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gwangjin-gu",
+   "sourceName": "광진구청",
+   "title": "2027. 광진 SNS 서포터스 모집",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639731&menuNo=200",
+   "date": "2026-12-23",
+   "region": "광진",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "geumcheon-arts",
+   "sourceName": "금천문화재단",
+   "title": "2026 '꿈의 오케스트라 금천' 단원 연장 평가 결과 공고",
+   "url": "https://gcfac.or.kr/board/noticeDetail?board_seq=9421&gcfac_menu_cd=U0139",
+   "date": "2026-12-23",
+   "region": "금천",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gn-job",
+   "sourceName": "강남구일자리통합지원센터",
+   "title": "2027년 지역건강증진센터 기간제근로자 채용 최종 합격자 공고",
+   "url": "https://www.gangnam.go.kr/office/giesc/recruit/notice/view.do?not_ancmt_mgt_no=66558&mid=giesc_recruit_notice",
+   "date": "2026-12-23",
+   "region": "강남",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "(채용공고)서울특별시 강남구 보건소 공고 제2026-10호 2026-12-23 | 질병관리과 아래의 고시공고를 에 게재 하고자 합니다.서울특별시 강남구보건소 질병관리과 지역건강증진센터 업무를 위한…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "gn-yeoksam",
+   "sourceName": "역삼청소년센터",
+   "title": "청소년사업팀 단기 아르바이트 채용 계획 및 공고",
+   "url": "https://www.gangnam.go.kr/office/gyyc/board/gyyc_35/227/view.do?mid=gyyc_recruit",
+   "date": "2026-12-23",
+   "region": "강남",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "채용",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 중소기업 인재 키움 플러스 훈련 참여기업 모집 공고(헬로월드랩스)",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128522",
+   "date": "2026-12-23",
+   "region": "서울",
+   "deadline": "2026-12-28",
+   "dl": null,
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "기업마당 지원사업. 소관 고용노동부 · 수행기관 한국산업인력공단 · 지원분야 인력. 신청기간 2026-12-23 ~…",
+   "ai": false
+  },
+  {
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 현장실습 훈련 지원사업(시니어 인턴십) 참여기업 모집 공고(경기경영자총협회)",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128521",
+   "date": "2026-12-23",
+   "region": "서울",
+   "deadline": null,
+   "dl": "rolling",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "중장년·어르신",
+    "소상공인·사회적기업"
+   ],
+   "summary": "기업마당 지원사업. 소관 보건복지부 · 수행기관 한국노인인력개발원 · 지원분야 인력. 신청기간 예산…",
+   "ai": false
+  },
+  {
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 정보통신 및 정보문화 유공 정부포상 계획 연장 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128518",
+   "date": "2026-12-23",
+   "region": "서울",
+   "deadline": "2027-01-22",
+   "dl": null,
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "기업마당 지원사업. 소관 과학기술정보통신부 · 수행기관 한국정보방송통신대연합 · 지원분야 경영. 신청기간 2026-11-17 ~…",
+   "ai": false
+  },
+  {
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 중소기업 기술개발 지원사업 통합 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128517",
+   "date": "2026-12-23",
+   "region": "서울",
+   "deadline": null,
+   "dl": null,
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "기업마당 지원사업. 소관 중소벤처기업부 · 수행기관 중소기업기술정보진흥원 · 지원분야 기술. 신청기간 추후…",
+   "ai": false
+  },
+  {
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 1차 한국도로공사 중소기업 기술개발 지원사업 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128516",
+   "date": "2026-12-23",
+   "region": "서울",
+   "deadline": "2027-01-11",
+   "dl": null,
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "기업마당 지원사업. 소관 국토교통부 · 수행기관 한국도로공사 · 지원분야 기술. 신청기간 2026-12-22 ~…",
+   "ai": false
+  },
+  {
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 산업기술혁신사업 통합 시행계획 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128515",
+   "date": "2026-12-23",
+   "region": "서울",
+   "deadline": null,
+   "dl": null,
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "기업마당 지원사업. 소관 산업통상부 · 수행기관 한국산업기술기획평가원 · 지원분야 기술. 신청기간 추후…",
+   "ai": false
+  },
+  {
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 공예청년 인턴십 지원사업 참여기관 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128514",
+   "date": "2026-12-23",
+   "region": "서울",
+   "deadline": "2027-01-22",
+   "dl": null,
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "청년"
+   ],
+   "summary": "기업마당 지원사업. 소관 문화체육관광부 · 수행기관 한국공예디자인문화진흥원 · 지원분야 인력. 신청기간 2026-12-22 ~…",
+   "ai": false
+  },
+  {
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 중소기업 정책자금 융자계획 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128512",
+   "date": "2026-12-23",
+   "region": "서울",
+   "deadline": null,
+   "dl": "rolling",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "기업마당 지원사업. 소관 중소벤처기업부 · 수행기관 중소벤처기업진흥공단 · 지원분야 금융. 신청기간 예산…",
+   "ai": false
+  },
+  {
+   "source": "bizinfo",
+   "sourceName": "기업마당",
+   "title": "2027년 현장실습 훈련(시니어 인턴십) 지원사업 참여 기업 모집 공고(차오름)",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128511",
+   "date": "2026-12-23",
+   "region": "서울",
+   "deadline": null,
+   "dl": "rolling",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "중장년·어르신"
+   ],
+   "summary": "기업마당 지원사업. 소관 보건복지부 · 수행기관 한국노인인력개발원 · 지원분야 인력. 신청기간 예산…",
+   "ai": false
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "[주식회사에드에그] [서울문화재단] 문화예술지원사업 사무보조",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96235",
+   "date": "2026-12-23",
+   "region": "서대문",
+   "deadline": "2026-12-27",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "채용",
+   "audiences": [
+    "예술인·단체"
+   ],
+   "summary": "주식회사에드에그 채용. 근무지 서울 서대문구 명지2길 14 (홍은동). 경력무관,신입. 월급 2,360,000원 ~ 2,360,000원. 마감…",
+   "ai": false,
+   "dl": null
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "리만머핀 서울 | Registrar & Exhibition Associate (레지스트라 및 전시 담당자) 채용",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96234",
+   "date": "2026-12-23",
+   "region": "용산",
+   "deadline": "2026-12-24",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "리만머핀 채용. 근무지 서울 용산구 이태원로 213 (한남동). 경력 3년. 월급 0원 ~ 0원. 마감…",
+   "ai": false,
+   "dl": null
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "[s갤러리] S 갤러리 큐레이터 모집",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96232",
+   "date": "2026-12-23",
+   "region": "강동",
+   "deadline": null,
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "s갤러리 채용. 근무지 서울 강동구 올림픽로78길 60 (천호동, 강동 중흥S-클래스). 신입,경력 1년. 시급 11,000원 ~ 11,000원. 마감 원문…",
+   "ai": false,
+   "dl": null
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "[주식회사 목프로덕션] ㈜목프로덕션 2027 상반기 정기채용 공고",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96231",
+   "date": "2026-12-23",
+   "region": "서초",
+   "deadline": "2027-01-03",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "주식회사 목프로덕션 채용. 근무지 서울 서초구 서초대로42길 19 (서초동). 신입,경력 1년. 연봉 0원 ~ 0원. 마감…",
    "ai": false,
    "dl": null
   },
@@ -1688,13 +2233,30 @@
    "dl": null
   },
   {
+   "source": "sb-lll",
+   "sourceName": "성북구평생학습관",
+   "title": "[추가접수] 2027년 1월 구민 정보화교육 신청(12.23.~12.24.)",
+   "url": "https://www.sb.go.kr/yeyak/selectBbsNttView.do?key=6530&bbsNo=75&nttNo=9586468&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "date": "2026-12-22",
+   "region": "성북",
+   "firstSeen": "2026-12-23T02:03:16.579Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": "2026-12-24",
+   "dl": null
+  },
+  {
    "source": "sb-gu-gosi",
    "sourceName": "성북구청",
    "title": "성북구 보건소 농식품바우처사업 기간제근로자(영양사) 최종 합격자 발표",
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45701",
    "date": "2026-12-22",
    "region": "성북",
-   "firstSeen": "2026-12-23T02:03:16.579Z",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -1711,7 +2273,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45686",
    "date": "2026-12-22",
    "region": "성북",
-   "firstSeen": "2026-12-23T02:03:16.579Z",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -1722,20 +2284,20 @@
    "dl": "closed"
   },
   {
-   "source": "sb-lll",
-   "sourceName": "성북구평생학습관",
-   "title": "[추가접수] 2027년 1월 구민 정보화교육 신청(12.23.~12.24.)",
-   "url": "https://www.sb.go.kr/yeyak/selectBbsNttView.do?key=6530&bbsNo=75&nttNo=9586468&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "source": "lll-seodaemun",
+   "sourceName": "서대문구 평생학습포털",
+   "title": "2027년 서대문구 평생학습관 강사 모집 공고",
+   "url": "https://www.sdm.go.kr/lll/user/board/boardDefaultView.do?menuCode=mn010501&boardId=5342&rnum=1",
    "date": "2026-12-22",
-   "region": "성북",
-   "firstSeen": "2026-12-23T02:03:16.579Z",
-   "category": "프로그램",
+   "region": "서대문",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "강사모집",
    "audiences": [
     "시민 일반"
    ],
-   "summary": "",
+   "summary": "자세한 안내 및 접수 하러 가기: 2027 서대문구평생학습관 강사 공개모집문의 답변 정리 : 서대문구평생학습포털+ AI 비서 또는 자동화 시스템을 통한 문의는 지양해 주시기 바랍니다. * 원활한…",
    "ai": false,
-   "deadline": "2026-12-24",
+   "deadline": null,
    "dl": null
   },
   {
@@ -3071,7 +3633,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45685",
    "date": "2026-12-21",
    "region": "성북",
-   "firstSeen": "2026-12-23T02:03:16.579Z",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -3088,7 +3650,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45676",
    "date": "2026-12-21",
    "region": "성북",
-   "firstSeen": "2026-12-23T02:03:16.579Z",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -3105,7 +3667,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45654",
    "date": "2026-12-21",
    "region": "성북",
-   "firstSeen": "2026-12-23T02:03:16.579Z",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -3116,20 +3678,37 @@
    "dl": "closed"
   },
   {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "성북구 정신건강복지센터 시간선택제임기제공무원 채용 공고(라,마급)",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45637",
+   "source": "lll-dongjak",
+   "sourceName": "동작구청 교육 새소식",
+   "title": "동작구민대학 겨울방학 틈새강좌 수강생 모집",
+   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10759120&menuNo=200641&pageIndex=1",
    "date": "2026-12-21",
-   "region": "성북",
-   "firstSeen": "2026-12-23T02:03:16.579Z",
-   "category": "채용",
+   "region": "동작",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
    "audiences": [
     "시민 일반"
    ],
    "summary": "",
    "ai": false,
-   "deadline": "2027-01-08",
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-songpa",
+   "sourceName": "송파런 평생학습",
+   "title": "공지 송파구 진학학습지원센터 [송파런 진학학습지원센터] 2027년 1~2월 프로그램 안내 권정현 2026-12-21 1,080",
+   "url": "https://www.songpa.go.kr/learn/youth/learn/notice_view.do?bbs_detail_idx=639",
+   "date": "2026-12-21",
+   "region": "송파",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "송파런 평생학습 공지. 공지 송파구 진학학습지원센터 2027년 1~2월 프로그램 안내 권정현 2026-12-21…",
+   "ai": false,
+   "deadline": null,
    "dl": null
   },
   {
@@ -3201,6 +3780,23 @@
    "dl": null
   },
   {
+   "source": "lll-gwangjin",
+   "sourceName": "광진구 교육포털",
+   "title": "광진구가 준비한 AI스마트 라이프아카데미 오픈",
+   "url": "https://www.gwangjin.go.kr/edu/bbs/B0000193/view.do?nttId=6639592&menuNo=400035&pageIndex=1",
+   "date": "2026-12-20",
+   "region": "광진",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-gu",
    "sourceName": "성북구청",
    "title": "성탄절 프로그램 「성북 작가 동화 읽기」",
@@ -3249,6 +3845,57 @@
    ],
    "summary": "주식회사 에피파니모먼츠 채용. 근무지 서울 서초구 남부순환로335길 15 (서초동). 경력무관. 월급 2,600,000원 ~ 0원. 마감…",
    "ai": false,
+   "dl": null
+  },
+  {
+   "source": "lll-eunpyeong",
+   "sourceName": "은평구평생학습관",
+   "title": "[어린이영어도서관] 은영이네 Iris 동아리 선생님과 함께하는'Jump into English' 운영 안내",
+   "url": "https://edu.eunpyeong.go.kr/board/read.php?M2_IDX=15006&PAGE=1&B_IDX=193156",
+   "date": "2026-12-19",
+   "region": "은평",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구평생학습관 공지. 은영이네 Iris 동아리 선생님과 함께하는'Jump into English' 운영…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-eunpyeong",
+   "sourceName": "은평구평생학습관",
+   "title": "[어린이영어도서관] 대학생 교육나눔 특별프로그램 \"Read, Make, Play with English\"",
+   "url": "https://edu.eunpyeong.go.kr/board/read.php?M2_IDX=15006&PAGE=1&B_IDX=193155",
+   "date": "2026-12-19",
+   "region": "은평",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구평생학습관 공지. 대학생 교육나눔 특별프로그램 \"Read, Make, Play with…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-eunpyeong",
+   "sourceName": "은평구평생학습관",
+   "title": "[어린이영어도서관] 1월 종합프로그램 안내",
+   "url": "https://edu.eunpyeong.go.kr/board/read.php?M2_IDX=15006&PAGE=1&B_IDX=193154",
+   "date": "2026-12-19",
+   "region": "은평",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
    "dl": null
   },
   {
@@ -4681,21 +5328,55 @@
    "dl": "closed"
   },
   {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "성북구보건소 건강돌봄센터 기간제 근로자 최종합격자 안내 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45668",
+   "source": "lll-gwangjin",
+   "sourceName": "광진구 교육포털",
+   "title": "서울특별시 평생교육이용권 사용기간 마감 안내",
+   "url": "https://www.gwangjin.go.kr/edu/bbs/B0000193/view.do?nttId=6639511&menuNo=400035&pageIndex=1",
    "date": "2026-12-18",
-   "region": "성북",
-   "firstSeen": "2026-12-23T02:03:16.579Z",
-   "category": "채용",
+   "region": "광진",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
    "audiences": [
-    "가족·다문화"
+    "시민 일반"
    ],
    "summary": "",
    "ai": false,
    "deadline": null,
-   "dl": "closed"
+   "dl": null
+  },
+  {
+   "source": "lll-yangcheon",
+   "sourceName": "양천 평생학습포털",
+   "title": "2027년 1월~3월 신월평생학습센터 수강생 모집",
+   "url": "https://lifestudy.yangcheon.go.kr/lifeStudy/bbs/B0000001/view.do?nttId=344&menuNo=200009&pageIndex=1",
+   "date": "2026-12-18",
+   "region": "양천",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "양천 평생학습포털 공지. 2027년 1월~3월 신월평생학습센터 수강생…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-yangcheon",
+   "sourceName": "양천 평생학습포털",
+   "title": "2027년 1월 양천교육지원센터 임시 휴관 및 비대면 상담 안내(2층 목동미래교육센터 포함)",
+   "url": "https://lifestudy.yangcheon.go.kr/lifeStudy/bbs/B0000001/view.do?nttId=343&menuNo=200009&pageIndex=1",
+   "date": "2026-12-18",
+   "region": "양천",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "운영안내",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "양천 평생학습포털 공지. 2027년 1월 양천교육지원센터 임시 휴관 및 비대면 상담 안내(2층 목동미래교육센터…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
   },
   {
    "source": "gn-job",
@@ -5886,6 +6567,23 @@
    "ai": false,
    "deadline": "2026-12-31",
    "dl": null
+  },
+  {
+   "source": "lll-guro",
+   "sourceName": "구로평생학습관",
+   "title": "구로월드카페 톡톡 강사채용 최종합격자 공고",
+   "url": "https://www.guro.go.kr/edu/lll/board/noticeDetail.do?ntt_id=1708",
+   "date": "2026-12-17",
+   "region": "구로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "강사모집",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
   },
   {
    "source": "gn-job",
@@ -7131,6 +7829,23 @@
    "ai": false
   },
   {
+   "source": "lll-yangcheon",
+   "sourceName": "양천 평생학습포털",
+   "title": "2027년 1-2월 4차산업혁명 프로그램 수강생 모집",
+   "url": "https://lifestudy.yangcheon.go.kr/lifeStudy/bbs/B0000001/view.do?nttId=342&menuNo=200009&pageIndex=1",
+   "date": "2026-12-16",
+   "region": "양천",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "양천 평생학습포털 공지. 2027년 1-2월 4차산업혁명 프로그램 수강생…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-gu",
    "sourceName": "성북구청",
    "title": "2027년 성북구 청년도전지원사업 운영인력 채용",
@@ -8321,6 +9036,23 @@
    "dl": null
   },
   {
+   "source": "lll-songpa",
+   "sourceName": "송파런 평생학습",
+   "title": "공지 자치행정과 2027년 1분기(1~3월) 자치회관 수강생 모집 안내 한혜지 2026-12-15 1,111",
+   "url": "https://www.songpa.go.kr/learn/youth/learn/notice_view.do?bbs_detail_idx=637",
+   "date": "2026-12-15",
+   "region": "송파",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "송파런 평생학습 공지. 공지 자치행정과 2027년 1분기(1~3월) 자치회관 수강생 모집 안내 한혜지 2026-12-15…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-gu",
    "sourceName": "성북구청",
    "title": "길음2동주민센터 신청사 개청식 개최 알림",
@@ -9506,6 +10238,57 @@
     "시민 일반"
    ],
    "summary": "공군 제15비행단 야간비행훈련 계획에 따른 협조사항을 다음과 같이 안내드립니다. - 훈련일시: 2026년 12월14일(월), 12월16일(수) / 22시 이전까지 - 비행이유: 대한민국 영공방위…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-nowon",
+   "sourceName": "노원평생교육포털",
+   "title": "[전체공지] [노원문화원] 무료 공개 강의 참여자 모집",
+   "url": "https://www.nowon.kr/nwll/web/board/notice/detail?nttId=1530",
+   "date": "2026-12-14",
+   "region": "노원",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-guro",
+   "sourceName": "구로평생학습관",
+   "title": "구로구민에게 주어지는 혜택~ 수업료 50% 감면 ! 서두르세요",
+   "url": "https://www.guro.go.kr/edu/lll/board/noticeDetail.do?ntt_id=1707",
+   "date": "2026-12-14",
+   "region": "구로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "구로평생학습관 공지. 구로구민에게 주어지는 혜택~ 수업료 50% 감면 !…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-songpa",
+   "sourceName": "송파런 평생학습",
+   "title": "공지 송파구 원어민 영어캠프 2026학년도 초등학생 원어민 영어캠프 풍납센터 중급반 대기자 추가 모집 안내 홍지연 2026-12-14 1,134",
+   "url": "https://www.songpa.go.kr/learn/youth/learn/notice_view.do?bbs_detail_idx=634",
+   "date": "2026-12-14",
+   "region": "송파",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "송파런 평생학습 공지. 공지 송파구 원어민 영어캠프 2026학년도 초등학생 원어민 영어캠프 풍납센터 중급반 대기자 추가 모집 안내 홍지연 2026-12-14…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -11177,6 +11960,57 @@
    "dl": null
   },
   {
+   "source": "lll-yangcheon",
+   "sourceName": "양천 평생학습포털",
+   "title": "2027년 1분기 신월평생학습센터 별관 수강생 모집",
+   "url": "https://lifestudy.yangcheon.go.kr/lifeStudy/bbs/B0000001/view.do?nttId=340&menuNo=200009&pageIndex=1",
+   "date": "2026-12-11",
+   "region": "양천",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "양천 평생학습포털 공지. 2027년 1분기 신월평생학습센터 별관 수강생…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-yangcheon",
+   "sourceName": "양천 평생학습포털",
+   "title": "2027년 1분기 한걸음 학습장 프로그램 안내",
+   "url": "https://lifestudy.yangcheon.go.kr/lifeStudy/bbs/B0000001/view.do?nttId=339&menuNo=200009&pageIndex=1",
+   "date": "2026-12-11",
+   "region": "양천",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-guro",
+   "sourceName": "구로평생학습관",
+   "title": "2027년 구로문화누리 평생학습관 동아리방 대관 신청 안내_1분기(2027년 1월~3월)",
+   "url": "https://www.guro.go.kr/edu/lll/board/noticeDetail.do?ntt_id=1705",
+   "date": "2026-12-11",
+   "region": "구로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "입찰·대관",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "구로평생학습관 공지. 2027년 구로문화누리 평생학습관 동아리방 대관 신청 안내_1분기(2027년…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-gu",
    "sourceName": "성북구청",
    "title": "2027년 겨울방학 자기주도학습·토론 프로그램 수강생 모집 [12.10.(목)10시~선착순]",
@@ -12362,6 +13196,40 @@
    "category": "지원사업·공모",
    "audiences": [
     "아동·청소년"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gwangjin",
+   "sourceName": "광진구 교육포털",
+   "title": "2026 겨울방학 초등학생 영어캠프 모집",
+   "url": "https://www.gwangjin.go.kr/edu/bbs/B0000193/view.do?nttId=6634909&menuNo=400035&pageIndex=1",
+   "date": "2026-12-10",
+   "region": "광진",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-yangcheon",
+   "sourceName": "양천 평생학습포털",
+   "title": "평생학습관 수강료 입금계좌 변경 안내",
+   "url": "https://lifestudy.yangcheon.go.kr/lifeStudy/bbs/B0000001/view.do?nttId=338&menuNo=200009&pageIndex=1",
+   "date": "2026-12-10",
+   "region": "양천",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
    ],
    "summary": "",
    "ai": false,
@@ -13593,6 +14461,23 @@
    "dl": null
   },
   {
+   "source": "lll-gangnam",
+   "sourceName": "강남구평생학습",
+   "title": "강남 월간 AI 러닝맵(2026년 12월)",
+   "url": "https://www.gangnam.go.kr/office/longlearn/board/longlearn_1/664/view.do?mid=longlearn_notice",
+   "date": "2026-12-09",
+   "region": "강남",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "guro-gu",
    "sourceName": "구로구청",
    "title": "구로월드카페 톡톡 서류심사 합격자 발표 및 면접심사 계획 공고",
@@ -14509,6 +15394,57 @@
    "ai": false,
    "deadline": null,
    "dl": null
+  },
+  {
+   "source": "lll-nowon",
+   "sourceName": "노원평생교육포털",
+   "title": "[전체공지] [노원문화원] 2027년 1분기(1~3월) <노원문화원 문화대학> 수강생 모집",
+   "url": "https://www.nowon.kr/nwll/web/board/notice/detail?nttId=1526",
+   "date": "2026-12-08",
+   "region": "노원",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "노원평생교육포털 공지. 2027년 1분기(1~3월) <노원문화원 문화대학> 수강생…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-yangcheon",
+   "sourceName": "양천 평생학습포털",
+   "title": "2027년 평생학습관 전시실 운영 안내",
+   "url": "https://lifestudy.yangcheon.go.kr/lifeStudy/bbs/B0000001/view.do?nttId=333&menuNo=200009&pageIndex=1",
+   "date": "2026-12-08",
+   "region": "양천",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "행사·공연",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-guro",
+   "sourceName": "구로평생학습관",
+   "title": "구로월드카페 서류심사 합격자발표 및 면접심사 계획 공고",
+   "url": "https://www.guro.go.kr/edu/lll/board/noticeDetail.do?ntt_id=1704",
+   "date": "2026-12-08",
+   "region": "구로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "구로평생학습관 공지. 구로월드카페 서류심사 합격자발표 및 면접심사 계획…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
   },
   {
    "source": "gn-job",
@@ -15800,6 +16736,23 @@
    ],
    "summary": "(주)오픈갤러리 채용. 근무지 서울 성동구 성수동1가 656-75. 신입. 연봉 0원 ~ 0원. 마감…",
    "ai": false,
+   "dl": null
+  },
+  {
+   "source": "lll-yangcheon",
+   "sourceName": "양천 평생학습포털",
+   "title": "2027년 1분기 평생학습 프로그램 모집",
+   "url": "https://lifestudy.yangcheon.go.kr/lifeStudy/bbs/B0000001/view.do?nttId=332&menuNo=200009&pageIndex=1",
+   "date": "2026-12-07",
+   "region": "양천",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
    "dl": null
   },
   {
@@ -17246,6 +18199,23 @@
     "아동·청소년"
    ],
    "summary": "도봉진로직업체험지원센터 꿈여울 공지. KIST X 사이언스 스테이션 과학 진로…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gwanak",
+   "sourceName": "관악 교육 공지",
+   "title": "2027년 초등학생 겨울방학 특강 「어린이 up 프로젝트」 모집",
+   "url": "https://www.gwanak.go.kr/site/edu/ex/bbs/View.do?cbIdx=279&bcIdx=216264",
+   "date": "2026-12-04",
+   "region": "관악",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "관악 교육 공지 공지. 2027년 초등학생 겨울방학 특강 「어린이 up 프로젝트」…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -19631,6 +20601,40 @@
    "dl": null
   },
   {
+   "source": "lll-seodaemun",
+   "sourceName": "서대문구 평생학습포털",
+   "title": "서대문구평생학습관·융복합인재교육센터 2027년 1분기 학습자 모집",
+   "url": "https://www.sdm.go.kr/lll/user/board/boardDefaultView.do?menuCode=mn010501&boardId=5338&rnum=1",
+   "date": "2026-12-02",
+   "region": "서대문",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "접수기간 : 2026. 12. 15.(화) 오전 9시부터 선착순 마감※ 핸드드립 바리스타 과정은 경계선지능인 우선접수 과정으로, 접수일 이전 전화연락주세요. 운영기간 : 2027. 1. 4.(월)…",
+   "ai": false,
+   "deadline": "2027-03-22",
+   "dl": null
+  },
+  {
+   "source": "lll-geumcheon",
+   "sourceName": "금천 교육포털",
+   "title": "◈ 2027년 금천평생학습관 외국어 아카데미 겨울방학특강 프로그램 강좌신청 안내 ◈",
+   "url": "https://www.geumcheon.go.kr/edu/selectBbsNttView.do?key=3066&id=&bbsNo=268&nttNo=272012&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "date": "2026-12-02",
+   "region": "금천",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "금천 교육포털 공지. ◈ 2027년 금천평생학습관 외국어 아카데미 겨울방학특강 프로그램 강좌신청 안내…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gn-job",
    "sourceName": "강남구일자리통합지원센터",
    "title": "서울특별시 강남구 시간선택제임기제공무원(마급) 채용 공고",
@@ -21378,6 +22382,23 @@
     "중장년·어르신"
    ],
    "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-seodaemun",
+   "sourceName": "서대문구 평생학습포털",
+   "title": "2027년 1분기 서대문구인생케어평생학습관 프로그램 안내",
+   "url": "https://www.sdm.go.kr/lll/user/board/boardDefaultView.do?menuCode=mn010501&boardId=5337&rnum=1",
+   "date": "2026-12-01",
+   "region": "서대문",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "접수 방법 상세 안내 : 서대문구평생학습포털평생학습포털 사용법: 서대문구평생학습포털접수 하러 가기:…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -23155,6 +24176,74 @@
    "dl": null
   },
   {
+   "source": "lll-seodaemun",
+   "sourceName": "서대문구 평생학습포털",
+   "title": "2026년「평생교육 참여 주민 종합 만족도 조사」참여 안내",
+   "url": "https://www.sdm.go.kr/lll/user/board/boardDefaultView.do?menuCode=mn010501&boardId=5336&rnum=1",
+   "date": "2026-11-30",
+   "region": "서대문",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "서대문구 평생교육 프로그램에 참여해 주신 주민 여러분의 소중한 의견을 듣고, 향후 평생교육 사업 운영 및 서비스 개선을 위한 기초자료로 활용하고자 만족도 조사를 실시하오니 많은 참여 바랍니다.○…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-dobong",
+   "sourceName": "도봉배움e",
+   "title": "2026년 12월 도봉구 구민정보화교육 선정자 명단 안내",
+   "url": "https://edu.dobong.go.kr/board/Board_Vw.asp?code=10007742&Idx=3565&BCD=37",
+   "date": "2026-11-30",
+   "region": "도봉",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "도봉배움e 공지. 2026년 12월 도봉구 구민정보화교육 선정자 명단…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-guro",
+   "sourceName": "구로평생학습관",
+   "title": "[서울디지털대학교] 2027학년도 1학기 신·편입생 모집 안내",
+   "url": "https://www.guro.go.kr/edu/lll/board/noticeDetail.do?ntt_id=1703",
+   "date": "2026-11-30",
+   "region": "구로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gwanak",
+   "sourceName": "관악 교육 공지",
+   "title": "2027년 1학기 관악구 평생학습관 교육문화강좌 수강생 모집",
+   "url": "https://www.gwanak.go.kr/site/edu/ex/bbs/View.do?cbIdx=279&bcIdx=215281",
+   "date": "2026-11-30",
+   "region": "관악",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "관악 교육 공지 공지. 2027년 1학기 관악구 평생학습관 교육문화강좌 수강생…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "artmore-job",
    "sourceName": "아트모아 채용",
    "title": "[엠(M)발레단] [M발레단] 홍보마케팅 담당자 모집",
@@ -23374,6 +24463,23 @@
    "summary": "송파문화재단 채용. 근무지 서울 송파구 백제고분로 242 (삼전동). 경력무관. 일급 50,000원 ~ 50,000원. 마감…",
    "ai": false,
    "dl": "closed"
+  },
+  {
+   "source": "lll-yangcheon",
+   "sourceName": "양천 평생학습포털",
+   "title": "[평생학습관] 겨울방학 특강 수강생 모집",
+   "url": "https://lifestudy.yangcheon.go.kr/lifeStudy/bbs/B0000001/view.do?nttId=331&menuNo=200009&pageIndex=1",
+   "date": "2026-11-28",
+   "region": "양천",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
   },
   {
    "source": "gn-job",
@@ -24960,6 +26066,23 @@
    "dl": null
   },
   {
+   "source": "lll-seodaemun",
+   "sourceName": "서대문구 평생학습포털",
+   "title": "(서대문구 수업료 감면 협약 체결)숭실사이버대학교 2027학년도 1학기 신·편입생 모집 안내",
+   "url": "https://www.sdm.go.kr/lll/user/board/boardDefaultView.do?menuCode=mn010501&boardId=5335&rnum=1",
+   "date": "2026-11-27",
+   "region": "서대문",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "서대문구와 관학협력 협약(수업료 감면 30%)이 체결된 숭실사이버대학교의 2027년 1학기 신편입생 모집 안내를 드립니다.관심있는 주민 여러분들 께서는 아래 내용과 붙임 파일을 참고해 주시기…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-gu",
    "sourceName": "성북구청",
    "title": "2027년 서울특별시 민방위 교육강사 선발 공고(접수기간 2026. 12. 10. ~ 12. 11.)",
@@ -26230,6 +27353,74 @@
     "아동·청소년"
    ],
    "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-seodaemun",
+   "sourceName": "서대문구 평생학습포털",
+   "title": "강사·보조강사·운영자·기획자·활동가를 위한 「UP CLASS(업클래스)」",
+   "url": "https://www.sdm.go.kr/lll/user/board/boardDefaultView.do?menuCode=mn010501&boardId=5334&rnum=1",
+   "date": "2026-11-26",
+   "region": "서대문",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "서대문구평생학습포털* 수업 참여 후, 요청시 수료 관련 공문 보내 드립니다.* 수업 대상자는: 서대문에 살거나, 일하거나, 공부하는 성인…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-seodaemun",
+   "sourceName": "서대문구 평생학습포털",
+   "title": "홈페이지 서버 점검 안내",
+   "url": "https://www.sdm.go.kr/lll/user/board/boardDefaultView.do?menuCode=mn010501&boardId=5333&rnum=1",
+   "date": "2026-11-26",
+   "region": "서대문",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "운영안내",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "안녕하세요. 서대문구평생학습포털입니다.더욱 안정된 서비스를 제공하기 위해 아래 일정으로서버 점검 작업을 진행하며, 해당 시간 동안 일시적 오류 또는홈페이지 이용이 제한될 수 있습니다. 홈페이지…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gangseo",
+   "sourceName": "강서 평생학습",
+   "title": "[지역기관 안내] 서울디지털대학교 신편입생 모집 안내",
+   "url": "https://www.gangseo.seoul.kr/edu/edu050134/326113?srchCtgry=&srchStdg=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+   "date": "2026-11-26",
+   "region": "강서",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-guro",
+   "sourceName": "구로평생학습관",
+   "title": "천왕동청소년문화의집_제6회 천왕마을 오케스트라 연말 연주회 안내",
+   "url": "https://www.guro.go.kr/edu/lll/board/noticeDetail.do?ntt_id=1701",
+   "date": "2026-11-26",
+   "region": "구로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "구로평생학습관 공지. 천왕동청소년문화의집_제6회 천왕마을 오케스트라 연말 연주회…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -27717,6 +28908,23 @@
    "dl": null
   },
   {
+   "source": "lll-seongdong",
+   "sourceName": "성동구평생학습관",
+   "title": "2026년 성동구 평생학습 성과공유회",
+   "url": "https://dokseodang.sd.go.kr/board/bbs41/189?page=1",
+   "date": "2026-11-25",
+   "region": "성동",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gn-job",
    "sourceName": "강남구일자리통합지원센터",
    "title": "서울특별시 강남구 시간선택제임기제공무원(라급, 동물보호업무분야) 채용 서류전형 합격자 및 면접시험 일정 공고",
@@ -29074,6 +30282,40 @@
     "아동·청소년"
    ],
    "summary": "마포진로직업체험지원센터 희망나래 공지. ❤️ 입시 SWITCH, 전부 다:ON - 고등 대상…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-seodaemun",
+   "sourceName": "서대문구 평생학습포털",
+   "title": "(서대문구 수업료 감면 협약)2027년 1학기 서울디지털대학교 신편입생 모집 안내",
+   "url": "https://www.sdm.go.kr/lll/user/board/boardDefaultView.do?menuCode=mn010501&boardId=5294&rnum=1",
+   "date": "2026-11-24",
+   "region": "서대문",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "서대문구와 관학협력 협약(수업료 감면 30%)이 체결된 서울디지털대학교의 2027년 1학기 신편입생 모집 안내를 드립니다.관심있는 주민 여러분들 께서는 아래 내용과 붙임 파일을 참고해 주시기…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-seodaemun",
+   "sourceName": "서대문구 평생학습포털",
+   "title": "(서대문구 수업료 감면 협약)경희사이버대학교 2027학년도 1학기 신·편입생 모집 안내",
+   "url": "https://www.sdm.go.kr/lll/user/board/boardDefaultView.do?menuCode=mn010501&boardId=5293&rnum=1",
+   "date": "2026-11-24",
+   "region": "서대문",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "서대문구와 관학협력 협약(학점당 30% 감면) 이 체결된 경희사이버대학교에서 2027년 1학기 신·편입생 모집을 다음과 같이 진행합니다.관심있는 주민 여러분들 께서는 붙임 첨부 파일을 참고해주시기…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -30644,6 +31886,23 @@
    "dl": null
   },
   {
+   "source": "lll-eunpyeong",
+   "sourceName": "은평구평생학습관",
+   "title": "[어린이영어도서관] 크리스마스 콘서트 \"Merry Family Concert\"",
+   "url": "https://edu.eunpyeong.go.kr/board/read.php?M2_IDX=15006&PAGE=1&B_IDX=187672",
+   "date": "2026-11-21",
+   "region": "은평",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "행사·공연",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구평생학습관 공지. 크리스마스 콘서트 \"Merry Family…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-gu",
    "sourceName": "성북구청",
    "title": "★2027 희망온돌 따뜻한 겨울나기 캠페인 안내★",
@@ -31643,6 +32902,23 @@
     "소상공인·사회적기업"
    ],
    "summary": "관악정다운의료복지사회적협동조합 총무회계 담당자(육아휴직대체) 채용 관악정다운의료복지사회적협동조합은 지역의 건강·돌봄 공백을 해소하고 어르신의 안전한 지역생활을 지원하는 사회적협동조합이자…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-yangcheon",
+   "sourceName": "양천 평생학습포털",
+   "title": "연의목공방 12월 프로그램 수강생 모집",
+   "url": "https://lifestudy.yangcheon.go.kr/lifeStudy/bbs/B0000001/view.do?nttId=328&menuNo=200009&pageIndex=1",
+   "date": "2026-11-20",
+   "region": "양천",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -32790,6 +34066,23 @@
    "dl": null
   },
   {
+   "source": "lll-guro",
+   "sourceName": "구로평생학습관",
+   "title": "2027년 구로월드카페 톡톡(talk talk) 외국어 강사 채용 공고",
+   "url": "https://www.guro.go.kr/edu/lll/board/noticeDetail.do?ntt_id=1700",
+   "date": "2026-11-19",
+   "region": "구로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "강사모집",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "구로평생학습관 공지. 2027년 구로월드카페 톡톡(talk talk) 외국어 강사 채용…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-gu",
    "sourceName": "성북구청",
    "title": "성북구 노인의집(노인공동생활주택) 지원 사업",
@@ -33590,6 +34883,40 @@
    "dl": null
   },
   {
+   "source": "lll-nowon",
+   "sourceName": "노원평생교육포털",
+   "title": "[전체공지] [참여자모집]노원역의 역사적 조명과 지역 문화유산으로서의 가치",
+   "url": "https://www.nowon.kr/nwll/web/board/notice/detail?nttId=1518",
+   "date": "2026-11-18",
+   "region": "노원",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gangnam",
+   "sourceName": "강남구평생학습",
+   "title": "수능당일 위급재난문자 발송 안내",
+   "url": "https://www.gangnam.go.kr/office/longlearn/board/longlearn_1/663/view.do?mid=longlearn_notice",
+   "date": "2026-11-18",
+   "region": "강남",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-gu",
    "sourceName": "성북구청",
    "title": "[동선보건지소] 12월 건강강좌 모집 안내(골다공증)",
@@ -34010,6 +35337,40 @@
     "시민 일반"
    ],
    "summary": "❚ 일시 : 2026. 12. 19.(토) 17:00❚ 장소 : 이화여자대학교 대강당❚ 프로그램 : 베토벤 교향곡 제9번 <합창> 및 다채로운 오페라 아리아❚ 출연자 : 함신익과 심포니 송(협 연…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-seodaemun",
+   "sourceName": "서대문구 평생학습포털",
+   "title": "(서대문구 수업료 감면 협약)디지털서울문화예술대학교 2027학년도 1학기 신,편입생 모집 안내",
+   "url": "https://www.sdm.go.kr/lll/user/board/boardDefaultView.do?menuCode=mn010501&boardId=5284&rnum=1",
+   "date": "2026-11-17",
+   "region": "서대문",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "예술인·단체"
+   ],
+   "summary": "서대문구와 수업료 감면(30%) 협약이 체결되어 있는 디지털서울문화예술대학교 2027학년도 1학기 신,편입생 모집 안내를 드립니다.관심 있는 구민 여러분께서는 아래 내용과 붙임 파일을 참고해…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-songpa",
+   "sourceName": "송파런 평생학습",
+   "title": "공지 송파구 진학학습지원센터 2027학년도 정시대비 진학전략 세우기 박민정2 2026-11-17 1,400",
+   "url": "https://www.songpa.go.kr/learn/youth/learn/notice_view.do?bbs_detail_idx=630",
+   "date": "2026-11-17",
+   "region": "송파",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "송파런 평생학습 공지. 공지 송파구 진학학습지원센터 2027학년도 정시대비 진학전략 세우기 박민정2 2026-11-17…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -34679,6 +36040,40 @@
    "dl": null
   },
   {
+   "source": "lll-gwanak",
+   "sourceName": "관악 교육 공지",
+   "title": "★2026년 재능나눔학교 명예의 전당★",
+   "url": "https://www.gwanak.go.kr/site/edu/ex/bbs/View.do?cbIdx=279&bcIdx=214270",
+   "date": "2026-11-16",
+   "region": "관악",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-songpa",
+   "sourceName": "송파런 평생학습",
+   "title": "공지 송파구 원어민 영어캠프 2026학년도 겨울방학 초등학생 원어민 영어캠프 수강생 모집 안내 홍지연 2026-11-16 3,188",
+   "url": "https://www.songpa.go.kr/learn/youth/learn/notice_view.do?bbs_detail_idx=629",
+   "date": "2026-11-16",
+   "region": "송파",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "송파런 평생학습 공지. 공지 송파구 원어민 영어캠프 2026학년도 겨울방학 초등학생 원어민 영어캠프 수강생 모집 안내 홍지연 2026-11-16…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-lib",
    "sourceName": "성북구립도서관",
    "title": "[안내] 장위행복누림도서관 희망도서(신착) 비치 안내(2026년 10월 2차)",
@@ -34742,6 +36137,40 @@
     "시민 일반"
    ],
    "summary": "2026-11-14 대 상 일 정 신 청 도서관 이용자 누구나 80명 12/5(토) 15:00~16:00 신 청 하 기 2026 문화가 있는 날…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-eunpyeong",
+   "sourceName": "은평구평생학습관",
+   "title": "[어린이영어도서관] 크리스마스 시즌 특강 \"Sing! Sing! Sing! Christmas!\"",
+   "url": "https://edu.eunpyeong.go.kr/board/read.php?M2_IDX=15006&PAGE=1&B_IDX=186923",
+   "date": "2026-11-14",
+   "region": "은평",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구평생학습관 공지. 크리스마스 시즌 특강 \"Sing! Sing! Sing!…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-eunpyeong",
+   "sourceName": "은평구평생학습관",
+   "title": "[어린이영어도서관] 12월 종합프로그램 안내",
+   "url": "https://edu.eunpyeong.go.kr/board/read.php?M2_IDX=15006&PAGE=1&B_IDX=186922",
+   "date": "2026-11-14",
+   "region": "은평",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -36210,6 +37639,57 @@
    "dl": null
   },
   {
+   "source": "lll-gwangjin",
+   "sourceName": "광진구 교육포털",
+   "title": "4050을 위한 AI를 활용한 자소서 작성 및 모의면접 교육 참여자 모집",
+   "url": "https://www.gwangjin.go.kr/edu/bbs/B0000193/view.do?nttId=6634706&menuNo=400035&pageIndex=1",
+   "date": "2026-11-11",
+   "region": "광진",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "광진구 교육포털 공지. 4050을 위한 AI를 활용한 자소서 작성 및 모의면접 교육 참여자…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-dongjak",
+   "sourceName": "동작구청 교육 새소식",
+   "title": "2026년 동작하GO 로봇, AI 교육 모집 안내",
+   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10758080&menuNo=200641&pageIndex=1",
+   "date": "2026-11-11",
+   "region": "동작",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "동작구청 교육 새소식 공지. 2026년 동작하GO 로봇, AI 교육 모집…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-songpa",
+   "sourceName": "송파런 평생학습",
+   "title": "공지 송파구청 전산교육장 12월 구민정보화교육 안내 신소희 2026-11-11 2,406",
+   "url": "https://www.songpa.go.kr/learn/youth/learn/notice_view.do?bbs_detail_idx=627",
+   "date": "2026-11-11",
+   "region": "송파",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "송파런 평생학습 공지. 공지 송파구청 전산교육장 12월 구민정보화교육 안내 신소희 2026-11-11…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-lib",
    "sourceName": "성북구립도서관",
    "title": "[모집] 성북정보도서관 「오늘 밤, 도서관」 : 지친 일상을 채우는 힐링 필라테스 안내",
@@ -36483,6 +37963,40 @@
    "dl": null
   },
   {
+   "source": "lll-eunpyeong",
+   "sourceName": "은평구평생학습관",
+   "title": "[어린이영어도서관] 도서관 이용자 만족도 및 수요 조사",
+   "url": "https://edu.eunpyeong.go.kr/board/read.php?M2_IDX=15006&PAGE=1&B_IDX=181088",
+   "date": "2026-11-10",
+   "region": "은평",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gangnam",
+   "sourceName": "강남구평생학습",
+   "title": "강남 월간 AI 러닝맵(2026년 11월)",
+   "url": "https://www.gangnam.go.kr/office/longlearn/board/longlearn_1/662/view.do?mid=longlearn_notice",
+   "date": "2026-11-10",
+   "region": "강남",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gb-50plus",
    "sourceName": "강북50플러스센터",
    "title": "[모집] 2027년 강북50플러스센터 상반기 강사 모집 공고",
@@ -36718,6 +38232,40 @@
    "summary": "",
    "ai": false,
    "deadline": "2026-11-22",
+   "dl": null
+  },
+  {
+   "source": "lll-gwangjin",
+   "sourceName": "광진구 교육포털",
+   "title": "2026년 12월 광진구 구민 정보화교육 알림",
+   "url": "https://www.gwangjin.go.kr/edu/bbs/B0000193/view.do?nttId=6632833&menuNo=400035&pageIndex=1",
+   "date": "2026-11-09",
+   "region": "광진",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-dobong",
+   "sourceName": "도봉배움e",
+   "title": "2026년 12월 구민정보화교육 수강생 모집 안내",
+   "url": "https://edu.dobong.go.kr/board/Board_Vw.asp?code=10007742&Idx=3558&BCD=37",
+   "date": "2026-11-09",
+   "region": "도봉",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
    "dl": null
   },
   {
@@ -37164,6 +38712,40 @@
    "dl": null
   },
   {
+   "source": "lll-gangseo",
+   "sourceName": "강서 평생학습",
+   "title": "2026년 강서구 장애인 평생학습도시 운영 사례집",
+   "url": "https://www.gangseo.seoul.kr/edu/edu050134/325341?srchCtgry=&srchStdg=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+   "date": "2026-11-05",
+   "region": "강서",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gwanak",
+   "sourceName": "관악 교육 공지",
+   "title": "2026년 12월 구민정보화교육 안내",
+   "url": "https://www.gwanak.go.kr/site/edu/ex/bbs/View.do?cbIdx=279&bcIdx=212874",
+   "date": "2026-11-05",
+   "region": "관악",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gb-family",
    "sourceName": "강북구가족센터",
    "title": "[홍보] 서울시 대시민특강 7차 ｀2027 핀테크 미래와 트렌드-디지털 금융의 변화´ 안내",
@@ -37346,6 +38928,23 @@
     "시민 일반"
    ],
    "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gangseo",
+   "sourceName": "강서 평생학습",
+   "title": "[2026 강서 행복한 인문학당] 명사초청특강 '뇌과학자가 바라보는 AI시대의 미래' 수강생 모집",
+   "url": "https://www.gangseo.seoul.kr/edu/edu050134/325240?srchCtgry=&srchStdg=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+   "date": "2026-11-04",
+   "region": "강서",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "강서 평생학습 공지. 명사초청특강 '뇌과학자가 바라보는 AI시대의 미래' 수강생…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -37641,6 +39240,91 @@
    "dl": null
   },
   {
+   "source": "lll-jongno",
+   "sourceName": "종로교육포털",
+   "title": "「2026년 서울특별시 평생교육이용권 사용기관 안내집」 배포 안내",
+   "url": "https://lle.jongno.go.kr/site/main/archive/post/%EC%84%9C%EC%9A%B8%EC%8B%9C-%ED%8F%89%EC%83%9D%EA%B5%90%EC%9C%A1%EC%9D%B4%EC%9A%A9%EA%B6%8C-%EC%82%AC%EC%9A%A9%EA%B8%B0%EA%B4%80-%EC%95%88%EB%82%B4%EC%A7%91-%EA%B2%8C%EC%8B%9C?cp=1&sortDirection=DESC&listType=list&catId=1",
+   "date": "2026-11-03",
+   "region": "종로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "종로교육포털 공지. 「2026년 서울특별시 평생교육이용권 사용기관 안내집」 배포…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-guro",
+   "sourceName": "구로평생학습관",
+   "title": "2026 구로평생학습 한마당 개최",
+   "url": "https://www.guro.go.kr/edu/lll/board/noticeDetail.do?ntt_id=1698",
+   "date": "2026-11-03",
+   "region": "구로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "행사·공연",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gangnam",
+   "sourceName": "강남구평생학습",
+   "title": "[건국대 연계] 2026 하반기 강남열린대학 〈AI 부동산 전문가 양성 과정〉 모집 안내",
+   "url": "https://www.gangnam.go.kr/office/longlearn/board/longlearn_1/661/view.do?mid=longlearn_notice",
+   "date": "2026-11-03",
+   "region": "강남",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "강남구평생학습 공지. 2026 하반기 강남열린대학 〈AI 부동산 전문가 양성 과정〉 모집…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gangnam",
+   "sourceName": "강남구평생학습",
+   "title": "2026 하반기 강남열린대학 〈라이브 커머스 (입문) 과정〉 모집 안내",
+   "url": "https://www.gangnam.go.kr/office/longlearn/board/longlearn_1/660/view.do?mid=longlearn_notice",
+   "date": "2026-11-03",
+   "region": "강남",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "강남구평생학습 공지. 2026 하반기 강남열린대학 〈라이브 커머스 (입문) 과정〉 모집…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gangnam",
+   "sourceName": "강남구평생학습",
+   "title": "2026년 서울특별시 평생교육이용권 3차(우수이용자) 신청·접수 안내",
+   "url": "https://www.gangnam.go.kr/office/longlearn/board/longlearn_1/659/view.do?mid=longlearn_notice",
+   "date": "2026-11-03",
+   "region": "강남",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "강남구평생학습 공지. 2026년 서울특별시 평생교육이용권 3차(우수이용자) 신청·접수…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-culture",
    "sourceName": "성북문화재단",
    "title": "어린이공연 <그것 참 좋타!!> _ 천장산우화극장 기획공연",
@@ -37824,6 +39508,23 @@
     "예술인·단체"
    ],
    "summary": "신청하기:…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-guro",
+   "sourceName": "구로평생학습관",
+   "title": "2026년 서울시 평생교육이용권 3차(우수이용자) 신청 안내",
+   "url": "https://www.guro.go.kr/edu/lll/board/noticeDetail.do?ntt_id=1697",
+   "date": "2026-11-02",
+   "region": "구로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "구로평생학습관 공지. 2026년 서울시 평생교육이용권 3차(우수이용자) 신청…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -38051,6 +39752,23 @@
    "dl": null
   },
   {
+   "source": "lll-dobong",
+   "sourceName": "도봉배움e",
+   "title": "AI 디지털 콘텐츠 공모전 수상자 발표 일정 변경 안내",
+   "url": "https://edu.dobong.go.kr/board/Board_Vw.asp?code=10007742&Idx=3557&BCD=37",
+   "date": "2026-10-30",
+   "region": "도봉",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gb-se",
    "sourceName": "강북구사회적경제지원센터",
    "title": "[수의계약] 강북구사회적경제지원센터 10주년 기념대회(성과보고회) 영상촬영 및 제작",
@@ -38097,6 +39815,23 @@
     "시민 일반"
    ],
    "summary": "2026 인문문화축제 프로그램 사전 신청 바로가기 ✅…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gangnam",
+   "sourceName": "강남구평생학습",
+   "title": "[중앙대 연계] 2026 하반기 강남열린대학 〈도슨트(작품해설사) 전문가 양성 과정〉 모집 안내",
+   "url": "https://www.gangnam.go.kr/office/longlearn/board/longlearn_1/658/view.do?mid=longlearn_notice",
+   "date": "2026-10-29",
+   "region": "강남",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "강남구평생학습 공지. 2026 하반기 강남열린대학 〈도슨트(작품해설사) 전문가 양성 과정〉 모집…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -38199,6 +39934,40 @@
     "시민 일반"
    ],
    "summary": "2026-10-28조회수 318 강남문화재단 제2026-227호 2026년 강남국악관현악단 단무장 공개채용 채용과정 공개 지방 출자‧출연기관 인사조직지침에 따라 공개채용의 투명성과 공정성을 위해…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-jongno",
+   "sourceName": "종로교육포털",
+   "title": "2027년 종로구 평생학습 주민자원활동가 모집 공고",
+   "url": "https://lle.jongno.go.kr/site/main/archive/post/2027%EB%85%84-%EC%A2%85%EB%A1%9C%EA%B5%AC-%ED%8F%89%EC%83%9D%ED%95%99%EC%8A%B5-%EC%A3%BC%EB%AF%BC%EC%9E%90%EC%9B%90%ED%99%9C%EB%8F%99%EA%B0%80-%EB%AA%A8%EC%A7%91-%EA%B3%B5%EA%B3%A0?cp=1&sortDirection=DESC&listType=list&catId=1",
+   "date": "2026-10-28",
+   "region": "종로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-dobong",
+   "sourceName": "도봉배움e",
+   "title": "2026년 11월 도봉구 구민정보화교육 선정자 명단 안내",
+   "url": "https://edu.dobong.go.kr/board/Board_Vw.asp?code=10007742&Idx=3556&BCD=37",
+   "date": "2026-10-28",
+   "region": "도봉",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "도봉배움e 공지. 2026년 11월 도봉구 구민정보화교육 선정자 명단…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -38641,6 +40410,23 @@
     "아동·청소년"
    ],
    "summary": "마포진로직업체험지원센터 희망나래 공지. ❤️2027학년도 수시면접컨설팅 \"합격에 한 걸음 더\" 선착순 참가자…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-geumcheon",
+   "sourceName": "금천 교육포털",
+   "title": "[G-숨은 달인 학교] 청소년 비보잉 클래스",
+   "url": "https://www.geumcheon.go.kr/edu/selectBbsNttView.do?key=3066&id=&bbsNo=268&nttNo=271485&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "date": "2026-10-26",
+   "region": "금천",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -39531,6 +41317,23 @@
    "dl": null
   },
   {
+   "source": "lll-eunpyeong",
+   "sourceName": "은평구평생학습관",
+   "title": "[어린이영어도서관] 'The Reading Circle with 이화외고' 운영 안내",
+   "url": "https://edu.eunpyeong.go.kr/board/read.php?M2_IDX=15006&PAGE=1&B_IDX=180642",
+   "date": "2026-10-21",
+   "region": "은평",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구평생학습관 공지. 'The Reading Circle with 이화외고' 운영…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-youth",
    "sourceName": "시립성북청소년센터",
    "title": "2027년 수영 교육 문화 프로그램 강습료 인상 안내 (2026년 12월 기존 회원 접수 ~)",
@@ -39730,6 +41533,40 @@
     "아동·청소년"
    ],
    "summary": "마포진로직업체험지원센터 희망나래 공지. ❤️2027학년도 면접설명회 \"합격을 만드는 면접의 기술\" 선착순 참가자…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-dobong",
+   "sourceName": "도봉배움e",
+   "title": "′내 손안의 똑똑한 비서, 생성형 AI 첫걸음′ 무료 특강 안내",
+   "url": "https://edu.dobong.go.kr/board/Board_Vw.asp?code=10007742&Idx=3554&BCD=37",
+   "date": "2026-10-20",
+   "region": "도봉",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "도봉배움e 공지. ′내 손안의 똑똑한 비서, 생성형 AI 첫걸음′ 무료 특강…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-dobong",
+   "sourceName": "도봉배움e",
+   "title": "시니어 금융교육 과정 안내 및 참여기관 모집",
+   "url": "https://edu.dobong.go.kr/board/Board_Vw.asp?code=10007742&Idx=3553&BCD=37",
+   "date": "2026-10-20",
+   "region": "도봉",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "중장년·어르신"
+   ],
+   "summary": "",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -40262,6 +42099,57 @@
    "dl": "closed"
   },
   {
+   "source": "lll-dobong",
+   "sourceName": "도봉배움e",
+   "title": "2026년 하반기 신중년 아카데미 ′알아두면 쓸모있는 생활 속 세금상식′ 수강생 모집",
+   "url": "https://edu.dobong.go.kr/board/Board_Vw.asp?code=10007742&Idx=3552&BCD=37",
+   "date": "2026-10-14",
+   "region": "도봉",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "도봉배움e 공지. 2026년 하반기 신중년 아카데미 ′알아두면 쓸모있는 생활 속 세금상식′ 수강생…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-nowon",
+   "sourceName": "노원평생교육포털",
+   "title": "[전체공지] ★ 노원 반려동물문화센터「힐링하시개!댕댕하우스」11월 교육신청 안내 ★",
+   "url": "https://www.nowon.kr/nwll/web/board/notice/detail?nttId=1511",
+   "date": "2026-10-14",
+   "region": "노원",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "노원평생교육포털 공지. ★ 노원 반려동물문화센터「힐링하시개!댕댕하우스」11월 교육신청 안내…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gwanak",
+   "sourceName": "관악 교육 공지",
+   "title": "2026년 11월 구민정보화교육 안내",
+   "url": "https://www.gwanak.go.kr/site/edu/ex/bbs/View.do?cbIdx=279&bcIdx=210346",
+   "date": "2026-10-14",
+   "region": "관악",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gb-family",
    "sourceName": "강북구가족센터",
    "title": "[홍보] 도봉문화재단 ‘도봉의 문화를 잇다 - 도문잇’ 안내",
@@ -40479,6 +42367,74 @@
     "아동·청소년"
    ],
    "summary": "식품의약품안전처는 안전하고 영양을 고루 갖춘 어린이 기호식품에 품질인증을 해주고 있습니다. 어린이 기호식품을 따져보고 드세요! 아래 그림 클릭하시면 영상을 보실 수…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-jongno",
+   "sourceName": "종로교육포털",
+   "title": "2026년 11월 종로동네학교 수강생모집",
+   "url": "https://lle.jongno.go.kr/site/main/archive/post/2026%EB%85%84-11%EC%9B%94-%EC%A2%85%EB%A1%9C%EB%8F%99%EB%84%A4%ED%95%99%EA%B5%90-%EC%88%98%EA%B0%95%EC%83%9D%EB%AA%A8%EC%A7%91?cp=1&sortDirection=DESC&listType=list&catId=1",
+   "date": "2026-10-12",
+   "region": "종로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gwangjin",
+   "sourceName": "광진구 교육포털",
+   "title": "2026년 11월 광진구 구민 정보화교육 알림",
+   "url": "https://www.gwangjin.go.kr/edu/bbs/B0000193/view.do?nttId=6630219&menuNo=400035&pageIndex=1",
+   "date": "2026-10-12",
+   "region": "광진",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-guro",
+   "sourceName": "구로평생학습관",
+   "title": "[서울디지털대학교] 2026년 2학기 AI & Digital Program 강좌 안내",
+   "url": "https://www.guro.go.kr/edu/lll/board/noticeDetail.do?ntt_id=1696",
+   "date": "2026-10-10",
+   "region": "구로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "구로평생학습관 공지. 2026년 2학기 AI & Digital Program 강좌…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gwangjin",
+   "sourceName": "광진구 교육포털",
+   "title": "2026년 광진구 평생학습 구민 설문조사",
+   "url": "https://www.gwangjin.go.kr/edu/bbs/B0000193/view.do?nttId=6630175&menuNo=400035&pageIndex=1",
+   "date": "2026-10-09",
+   "region": "광진",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -40824,6 +42780,57 @@
    "dl": null
   },
   {
+   "source": "lll-dobong",
+   "sourceName": "도봉배움e",
+   "title": "2026년 11월 구민정보화교육 수강생 모집 안내",
+   "url": "https://edu.dobong.go.kr/board/Board_Vw.asp?code=10007742&Idx=3551&BCD=37",
+   "date": "2026-10-08",
+   "region": "도봉",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gangseo",
+   "sourceName": "강서 평생학습",
+   "title": "서울 리[Re]테크 프로그램 수강생 모집(2026 강서구 재무상담, 경제교육 참여자 모집)",
+   "url": "https://www.gangseo.seoul.kr/edu/edu050134/324507?srchCtgry=&srchStdg=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+   "date": "2026-10-08",
+   "region": "강서",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "강서 평생학습 공지. 서울 리테크 프로그램 수강생 모집(2026 강서구 재무상담, 경제교육 참여자…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gangseo",
+   "sourceName": "강서 평생학습",
+   "title": "강서별빛우주과학관 개관 3주년 기념 행사 [생일에 만나는 별자리와 우주이야기]",
+   "url": "https://www.gangseo.seoul.kr/edu/edu050134/324494?srchCtgry=&srchStdg=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+   "date": "2026-10-08",
+   "region": "강서",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gb-family",
    "sourceName": "강북구가족센터",
    "title": "강북구가족센터 2026년 10월호 뉴스레터",
@@ -41060,6 +43067,23 @@
    "ai": false,
    "deadline": null,
    "dl": "closed"
+  },
+  {
+   "source": "lll-dongjak",
+   "sourceName": "동작구청 교육 새소식",
+   "title": "[동작구민대학 공개특강] 윤대현 교수 '지친 현대인을 위한 마음회복법'",
+   "url": "https://www.dongjak.go.kr/portal/bbs/B0000022/view.do?nttId=10757467&menuNo=200641&pageIndex=1",
+   "date": "2026-10-06",
+   "region": "동작",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "동작구청 교육 새소식 공지. 윤대현 교수 '지친 현대인을 위한…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
   },
   {
    "source": "jinro-yongsan",
@@ -41470,6 +43494,40 @@
    "dl": "closed"
   },
   {
+   "source": "lll-dobong",
+   "sourceName": "도봉배움e",
+   "title": "2026년 10월 도봉구 구민정보화교육 선정자 명단 안내",
+   "url": "https://edu.dobong.go.kr/board/Board_Vw.asp?code=10007742&Idx=3547&BCD=37",
+   "date": "2026-09-29",
+   "region": "도봉",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "도봉배움e 공지. 2026년 10월 도봉구 구민정보화교육 선정자 명단…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-geumcheon",
+   "sourceName": "금천 교육포털",
+   "title": "[G-숨은 달인 학교] 부상률 0%, 왕왕초보 러닝 코칭",
+   "url": "https://www.geumcheon.go.kr/edu/selectBbsNttView.do?key=3066&id=&bbsNo=268&nttNo=271132&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "date": "2026-09-29",
+   "region": "금천",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gb-50plus",
    "sourceName": "강북50플러스센터",
    "title": "[모집] 2026년 11월 프로그램 수강생 모집 (신청기간: 10/19 09:30 ~)",
@@ -41529,6 +43587,23 @@
    "region": "강남",
    "firstSeen": "2026-11-23T06:20:56.925Z",
    "category": "행사·공연",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-dobong",
+   "sourceName": "도봉배움e",
+   "title": "2026년 도봉구 AI 콘텐츠 공모전 개최 안내",
+   "url": "https://edu.dobong.go.kr/board/Board_Vw.asp?code=10007742&Idx=3546&BCD=37",
+   "date": "2026-09-28",
+   "region": "도봉",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "지원사업·공모",
    "audiences": [
     "시민 일반"
    ],
@@ -41759,6 +43834,23 @@
    "dl": null
   },
   {
+   "source": "lll-songpa",
+   "sourceName": "송파런 평생학습",
+   "title": "공지 송파구 진학학습지원센터 [학부모 특강] 읽었는데도, 모으는 아이 무엇이 문제일까? 전연정 2026-09-21 687",
+   "url": "https://www.songpa.go.kr/learn/youth/learn/notice_view.do?bbs_detail_idx=620",
+   "date": "2026-09-21",
+   "region": "송파",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "송파런 평생학습 공지. 공지 송파구 진학학습지원센터 읽었는데도, 모으는 아이 무엇이 문제일까? 전연정 2026-09-21…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gn-digital",
    "sourceName": "강남구신중년디지털일자리센터",
    "title": "[모집마감!!!!][선착순과정] 10월특강 [AI로 여는 나의 새로운 가능성] 참여자 모집",
@@ -41880,6 +43972,23 @@
    "dl": null
   },
   {
+   "source": "lll-gangseo",
+   "sourceName": "강서 평생학습",
+   "title": "[연계홍보] 스터디벅스 가족_가양도서관(개관 11주년 책향기 문화향기)",
+   "url": "https://www.gangseo.seoul.kr/edu/edu050134/323971?srchCtgry=&srchStdg=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+   "date": "2026-09-16",
+   "region": "강서",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "강서 평생학습 공지. 스터디벅스 가족_가양도서관(개관 11주년 책향기…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-culture",
    "sourceName": "성북문화재단",
    "title": "2026 두근두근 별길마켓 참여자 모집(~10/5)",
@@ -41946,6 +44055,23 @@
    "ai": false,
    "deadline": null,
    "dl": "closed"
+  },
+  {
+   "source": "lll-gwangjin",
+   "sourceName": "광진구 교육포털",
+   "title": "광진X세종사이버대 AI·스마트라이프 아카데미 참여자 모집",
+   "url": "https://www.gwangjin.go.kr/edu/bbs/B0000193/view.do?nttId=6625871&menuNo=400035&pageIndex=1",
+   "date": "2026-09-15",
+   "region": "광진",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "광진구 교육포털 공지. 광진X세종사이버대 AI·스마트라이프 아카데미 참여자…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
   },
   {
    "source": "gb-se",
@@ -42118,6 +44244,74 @@
    "dl": null
   },
   {
+   "source": "lll-gwangjin",
+   "sourceName": "광진구 교육포털",
+   "title": "2026년 10월 광진구 구민 정보화교육 알림",
+   "url": "https://www.gwangjin.go.kr/edu/bbs/B0000193/view.do?nttId=6625667&menuNo=400035&pageIndex=1",
+   "date": "2026-09-11",
+   "region": "광진",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gangseo",
+   "sourceName": "강서 평생학습",
+   "title": "[연계홍보] 스터디벅스 가족_강서대 평생교육원 일반과정 수강생 모집",
+   "url": "https://www.gangseo.seoul.kr/edu/edu050134/323791?srchCtgry=&srchStdg=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+   "date": "2026-09-11",
+   "region": "강서",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "강서 평생학습 공지. 스터디벅스 가족_강서대 평생교육원 일반과정 수강생…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gangseo",
+   "sourceName": "강서 평생학습",
+   "title": "[연계홍보] 스터디벅스 가족_허준박물관 특강(AI시대 어떻게 먹을까? 동의보감에서 배운다)",
+   "url": "https://www.gangseo.seoul.kr/edu/edu050134/323790?srchCtgry=&srchStdg=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+   "date": "2026-09-11",
+   "region": "강서",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "강서 평생학습 공지. 스터디벅스 가족_허준박물관 특강(AI시대 어떻게 먹을까? 동의보감에서…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gangseo",
+   "sourceName": "강서 평생학습",
+   "title": "[연계홍보] 스터디벅스 가족_허준박물관 작은 전시(허준의 한글 처방전)",
+   "url": "https://www.gangseo.seoul.kr/edu/edu050134/323789?srchCtgry=&srchStdg=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+   "date": "2026-09-11",
+   "region": "강서",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "행사·공연",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "강서 평생학습 공지. 스터디벅스 가족_허준박물관 작은 전시(허준의 한글…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "ddm-gu",
    "sourceName": "동대문구청",
    "title": "중화생활권중심 지구단위계획 전략환경영향평가서(초안) 공고",
@@ -42147,6 +44341,75 @@
     "시민 일반"
    ],
    "summary": "2026-09-10조회수 756 ★제출서류양식(지원서,경력기술서,기타제출자료 등).hwpx 미리보기 ★공고2026-05 (재)강남복지재단 임원 후보자 공개모집 재공고.pdf…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gwanak",
+   "sourceName": "관악 교육 공지",
+   "title": "2026년 10월 구민정보화교육 안내",
+   "url": "https://www.gwanak.go.kr/site/edu/ex/bbs/View.do?cbIdx=279&bcIdx=204827",
+   "date": "2026-09-10",
+   "region": "관악",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-nowon",
+   "sourceName": "노원평생교육포털",
+   "title": "[전체공지] ★ 노원 반려동물문화센터「힐링하시개!댕댕하우스」10월 교육신청 안내 ★",
+   "url": "https://www.nowon.kr/nwll/web/board/notice/detail?nttId=1506",
+   "date": "2026-09-09",
+   "region": "노원",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "노원평생교육포털 공지. ★ 노원 반려동물문화센터「힐링하시개!댕댕하우스」10월 교육신청 안내…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gangseo",
+   "sourceName": "강서 평생학습",
+   "title": "[연계홍보] 스터디벅스 가족_서울시 어울림플라자(10월~12월 문화예술 프로그램 수강생 모집)",
+   "url": "https://www.gangseo.seoul.kr/edu/edu050134/323698?srchCtgry=&srchStdg=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+   "date": "2026-09-09",
+   "region": "강서",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "가족·다문화",
+    "예술인·단체"
+   ],
+   "summary": "강서 평생학습 공지. 스터디벅스 가족_서울시 어울림플라자(10월~12월 문화예술 프로그램 수강생…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-songpa",
+   "sourceName": "송파런 평생학습",
+   "title": "공지 교육협력과 2026년 송파 청년 아카데미 교육생 모집 장현준2 2026-09-09 1,357",
+   "url": "https://www.songpa.go.kr/learn/youth/learn/notice_view.do?bbs_detail_idx=619",
+   "date": "2026-09-09",
+   "region": "송파",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "청년"
+   ],
+   "summary": "송파런 평생학습 공지. 공지 교육협력과 2026년 송파 청년 아카데미 교육생 모집 장현준2 2026-09-09…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -42527,6 +44790,23 @@
    "dl": "rolling"
   },
   {
+   "source": "lll-jongno",
+   "sourceName": "종로교육포털",
+   "title": "2026년 10,11월 종로동네학교 수강생모집",
+   "url": "https://lle.jongno.go.kr/site/main/archive/post/2026%EB%85%84-10-11%EC%9B%94-%EC%A2%85%EB%A1%9C%EB%8F%99%EB%84%A4%ED%95%99%EA%B5%90-%EC%88%98%EA%B0%95%EC%83%9D%EB%AA%A8%EC%A7%91?cp=1&sortDirection=DESC&listType=list&catId=1",
+   "date": "2026-09-01",
+   "region": "종로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gb-family",
    "sourceName": "강북구가족센터",
    "title": "[강북구가족센터] 면접교섭프로그램",
@@ -42590,6 +44870,23 @@
     "아동·청소년"
    ],
    "summary": "작성자 : 역삼유아예체능단 2026-08-31조회수 313 26년 이력서개인정보수집…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-nowon",
+   "sourceName": "노원평생교육포털",
+   "title": "[전체공지] [노원문화원] 부동산 경매 무료 공개강의",
+   "url": "https://www.nowon.kr/nwll/web/board/notice/detail?nttId=1501",
+   "date": "2026-08-31",
+   "region": "노원",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -42799,6 +45096,23 @@
    "dl": null
   },
   {
+   "source": "lll-junggu",
+   "sourceName": "중구 평생학습 공지",
+   "title": "★ 2026년 동네배움터 가을학기 프로그램 수강생 모집 안내 ★",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14377&mode=view&cid=1469756473",
+   "date": "2026-08-26",
+   "region": "중구",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "중구 평생학습 공지 공지. ★ 2026년 동네배움터 가을학기 프로그램 수강생 모집 안내…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-se",
    "sourceName": "성북구사회적경제센터",
    "title": "[2026 성사경 뽐뽐뽐] ➃ (주)한옥상점 편 참여주민 모집",
@@ -42845,6 +45159,57 @@
     "소상공인·사회적기업"
    ],
    "summary": "주민참여 확대 및 가치 확산 | 2026 성북구 사회적경제​「모두의 향연」 주민 참여 프로그램 안내 안녕하세요~성북구사회적경제센터의 귀요미 통신원 성사경입니다~!😊​2026 성북구 사회적경제…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-jongno",
+   "sourceName": "종로교육포털",
+   "title": "종로구 평생학습관 종로평생학교 2학기 수강생 추가 모집",
+   "url": "https://lle.jongno.go.kr/site/main/archive/post/%EC%A2%85%EB%A1%9C%EA%B5%AC-%ED%8F%89%EC%83%9D%ED%95%99%EC%8A%B5%EA%B4%80-%EC%A2%85%EB%A1%9C%ED%8F%89%EC%83%9D%ED%95%99%EA%B5%90-2%ED%95%99%EA%B8%B0-%EC%88%98%EA%B0%95%EC%83%9D-%EC%B6%94%EA%B0%80-%EB%AA%A8%EC%A7%91?cp=1&sortDirection=DESC&listType=list&catId=1",
+   "date": "2026-08-24",
+   "region": "종로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "종로교육포털 공지. 종로구 평생학습관 종로평생학교 2학기 수강생 추가…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-seongdong",
+   "sourceName": "성동구평생학습관",
+   "title": "성동구평생학습관 [2026년 4분기 정기강좌 수강생 모집]",
+   "url": "https://dokseodang.sd.go.kr/board/bbs41/188?page=1",
+   "date": "2026-08-24",
+   "region": "성동",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-nowon",
+   "sourceName": "노원평생교육포털",
+   "title": "[전체공지] [노원문화원] 노원을 새롭게 바라보는 4가지 인문학 이야기 신청자 모집",
+   "url": "https://www.nowon.kr/nwll/web/board/notice/detail?nttId=1499",
+   "date": "2026-08-24",
+   "region": "노원",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "노원평생교육포털 공지. 노원을 새롭게 바라보는 4가지 인문학 이야기 신청자…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -42986,6 +45351,40 @@
    "dl": null
   },
   {
+   "source": "lll-junggu",
+   "sourceName": "중구 평생학습 공지",
+   "title": "2026년 하반기 직업역량강화 프로그램 수강생 모집",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14377&mode=view&cid=1468682882",
+   "date": "2026-08-20",
+   "region": "중구",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "중구 평생학습 공지 공지. 2026년 하반기 직업역량강화 프로그램 수강생…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gwanak",
+   "sourceName": "관악 교육 공지",
+   "title": "2026년 4학기 관악구 평생학습관 교육문화강좌 수강생 모집",
+   "url": "https://www.gwanak.go.kr/site/edu/ex/bbs/View.do?cbIdx=279&bcIdx=203970",
+   "date": "2026-08-20",
+   "region": "관악",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "관악 교육 공지 공지. 2026년 4학기 관악구 평생학습관 교육문화강좌 수강생…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-se",
    "sourceName": "성북구사회적경제센터",
    "title": "2026 성북구 사회적경제 한마당 「모두의 향연」 '미디어나눔버스 쇼호스트 체험' 참여주민 모집｜성북구축제 마켓 라이브방송체험 | 주말에 아이와가볼만한 곳",
@@ -43122,6 +45521,40 @@
    "dl": null
   },
   {
+   "source": "lll-guro",
+   "sourceName": "구로평생학습관",
+   "title": "구로구, 평생학습도시 평가인증 획득!",
+   "url": "https://www.guro.go.kr/edu/lll/board/noticeDetail.do?ntt_id=1686",
+   "date": "2026-08-18",
+   "region": "구로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-geumcheon",
+   "sourceName": "금천 교육포털",
+   "title": "2026년 금마샘(금천마을선생님) 모집 및 인증심사 공고",
+   "url": "https://www.geumcheon.go.kr/edu/selectBbsNttView.do?key=3066&id=&bbsNo=268&nttNo=270574&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "date": "2026-08-18",
+   "region": "금천",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "금천 교육포털 공지. 2026년 금마샘(금천마을선생님) 모집 및 인증심사…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "seoul-youth",
    "sourceName": "서울청년센터",
    "title": "[서울청년센터 성북] 2026년 자발적 모임 지원 ⌜와글와글 성북마을⌟ 하반기 소모임형 최종 합격팀 안내",
@@ -43168,6 +45601,23 @@
     "시민 일반"
    ],
    "summary": "작성자 : 역삼청소년센터 2026-08-14조회수 465 2026년 7월 업무추진비 사용내역을 붙임과 같이 공개합니다. 붙임. 2026년 7월 업무추진비…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-seongdong",
+   "sourceName": "성동구평생학습관",
+   "title": "2026년 성동구 동네배움터 하반기 프로그램 수강생 모집",
+   "url": "https://dokseodang.sd.go.kr/board/bbs41/187?page=1",
+   "date": "2026-08-14",
+   "region": "성동",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "성동구평생학습관 공지. 2026년 성동구 동네배움터 하반기 프로그램 수강생…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -43343,6 +45793,23 @@
    "dl": null
   },
   {
+   "source": "lll-jongno",
+   "sourceName": "종로교육포털",
+   "title": "★[공공데이터 활용, 기초 입문 과정] 데이터로 세상을 읽다, 종로구 공공데이터 활용 교육",
+   "url": "https://lle.jongno.go.kr/site/main/archive/post/%EA%B3%B5%EA%B3%B5%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%99%9C%EC%9A%A9-%EA%B8%B0%EC%B4%88-%EC%9E%85%EB%AC%B8-%EA%B3%BC%EC%A0%95-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A1%9C-%EC%84%B8%EC%83%81%EC%9D%84-%EC%9D%BD%EB%8B%A4-%EC%A2%85%EB%A1%9C%EA%B5%AC-%EA%B3%B5%EA%B3%B5%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%99%9C%EC%9A%A9-%EA%B5%90%EC%9C%A1?cp=1&sortDirection=DESC&listType=list&catId=1",
+   "date": "2026-08-11",
+   "region": "종로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "종로교육포털 공지. ★ 데이터로 세상을 읽다, 종로구 공공데이터 활용…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-youth",
    "sourceName": "시립성북청소년센터",
    "title": "[기관모집] 서울시 동북권 청소년 디지털·미래기술 체험 \"동네연결 프로젝트\" 참여기관 모집",
@@ -43428,6 +45895,74 @@
    "dl": null
   },
   {
+   "source": "lll-jongno",
+   "sourceName": "종로교육포털",
+   "title": "[종로노인종합복지관] 지식나눔 아카데미 (모집중)",
+   "url": "https://lle.jongno.go.kr/site/main/archive/post/%EC%A2%85%EB%A1%9C%EB%85%B8%EC%9D%B8%EC%A2%85%ED%95%A9%EB%B3%B5%EC%A7%80%EA%B4%80-%EC%A7%80%EC%8B%9D%EB%82%98%EB%88%94-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8?cp=1&sortDirection=DESC&listType=list&catId=1",
+   "date": "2026-08-10",
+   "region": "종로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "중장년·어르신"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gwanak",
+   "sourceName": "관악 교육 공지",
+   "title": "2026년 9월 구민정보화교육 안내",
+   "url": "https://www.gwanak.go.kr/site/edu/ex/bbs/View.do?cbIdx=279&bcIdx=203542",
+   "date": "2026-08-10",
+   "region": "관악",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-nowon",
+   "sourceName": "노원평생교육포털",
+   "title": "[전체공지] ★ 노원 반려동물문화센터「힐링하시개!댕댕하우스」9월 교육신청 안내 ★",
+   "url": "https://www.nowon.kr/nwll/web/board/notice/detail?nttId=1493",
+   "date": "2026-08-09",
+   "region": "노원",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "노원평생교육포털 공지. ★ 노원 반려동물문화센터「힐링하시개!댕댕하우스」9월 교육신청 안내…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gwangjin",
+   "sourceName": "광진구 교육포털",
+   "title": "2026년 9월 광진구 구민 정보화교육 알림",
+   "url": "https://www.gwangjin.go.kr/edu/bbs/B0000193/view.do?nttId=6620267&menuNo=400035&pageIndex=1",
+   "date": "2026-08-07",
+   "region": "광진",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "p50-gsc",
    "sourceName": "강서50플러스센터",
    "title": "2026년 1차 사업 수요조사 결과",
@@ -43457,6 +45992,23 @@
     "아동·청소년"
    ],
    "summary": "도봉진로직업체험지원센터 꿈여울 공지. 2026 도봉진로직업체험지원센터 신규 직원 채용…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-jongno",
+   "sourceName": "종로교육포털",
+   "title": "2026년 종로-성균 동아시아 아카데미 2학기 수강생 모집",
+   "url": "https://lle.jongno.go.kr/site/main/archive/post/2026%EB%85%84-%EC%A2%85%EB%A1%9C-%EC%84%B1%EA%B7%A0-%EB%8F%99%EC%95%84%EC%8B%9C%EC%95%84-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8-2%ED%95%99%EA%B8%B0-%EC%88%98%EA%B0%95%EC%83%9D-%EB%AA%A8%EC%A7%91?cp=1&sortDirection=DESC&listType=list&catId=1",
+   "date": "2026-08-06",
+   "region": "종로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "종로교육포털 공지. 2026년 종로-성균 동아시아 아카데미 2학기 수강생…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -43544,6 +46096,23 @@
    "summary": "",
    "ai": false,
    "deadline": "2026-08-28",
+   "dl": null
+  },
+  {
+   "source": "lll-geumcheon",
+   "sourceName": "금천 교육포털",
+   "title": "◈ 2026년 글로벌인재학당 온•오프라인 2학기 프로그램 강좌신청 안내 ◈",
+   "url": "https://www.geumcheon.go.kr/edu/selectBbsNttView.do?key=3066&id=&bbsNo=268&nttNo=270352&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "date": "2026-08-04",
+   "region": "금천",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "금천 교육포털 공지. ◈ 2026년 글로벌인재학당 온•오프라인 2학기 프로그램 강좌신청 안내…",
+   "ai": false,
+   "deadline": null,
    "dl": null
   },
   {
@@ -43768,6 +46337,91 @@
    "dl": "closed"
   },
   {
+   "source": "lll-jongno",
+   "sourceName": "종로교육포털",
+   "title": "2026년 9월 종로동네학교 수강생모집 (구 동 평생학습센터)",
+   "url": "https://lle.jongno.go.kr/site/main/archive/post/2026%EB%85%84-9%EC%9B%94-%EC%A2%85%EB%A1%9C%EB%8F%99%EB%84%A4%ED%95%99%EA%B5%90-%EC%88%98%EA%B0%95%EC%83%9D%EB%AA%A8%EC%A7%91-%EA%B5%AC-%EB%8F%99-%ED%8F%89%EC%83%9D%ED%95%99%EC%8A%B5%EC%84%BC%ED%84%B0?cp=1&sortDirection=DESC&listType=list&catId=1",
+   "date": "2026-07-28",
+   "region": "종로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "종로교육포털 공지. 2026년 9월 종로동네학교 수강생모집 (구 동…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-seongdong",
+   "sourceName": "성동구평생학습관",
+   "title": "성동 마스터 아카데미&시민공감 특강 수강생 모집",
+   "url": "https://dokseodang.sd.go.kr/board/bbs41/186?page=1",
+   "date": "2026-07-28",
+   "region": "성동",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-nowon",
+   "sourceName": "노원평생교육포털",
+   "title": "[전체공지] [노원문화원] ★화랑대철도공원에서의 특별한 하루★ 참여자 모집",
+   "url": "https://www.nowon.kr/nwll/web/board/notice/detail?nttId=1487",
+   "date": "2026-07-27",
+   "region": "노원",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-jongno",
+   "sourceName": "종로교육포털",
+   "title": "제20회 종로구 독서경진대회 개최 안내",
+   "url": "https://lle.jongno.go.kr/site/main/archive/post/%EC%A0%9C20%ED%9A%8C-%EC%A2%85%EB%A1%9C%EA%B5%AC-%EB%8F%85%EC%84%9C%EA%B2%BD%EC%A7%84%EB%8C%80%ED%9A%8C-%EA%B0%9C%EC%B5%9C-%EC%95%88%EB%82%B4?cp=1&sortDirection=DESC&listType=list&catId=1",
+   "date": "2026-07-24",
+   "region": "종로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "행사·공연",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gangnam",
+   "sourceName": "강남구평생학습",
+   "title": "2026 강남구 장애인 평생학습도시 사업 및 수어통역 지원 강톡 영상 안내",
+   "url": "https://www.gangnam.go.kr/office/longlearn/board/longlearn_1/647/view.do?mid=longlearn_notice",
+   "date": "2026-07-24",
+   "region": "강남",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "강남구평생학습 공지. 2026 강남구 장애인 평생학습도시 사업 및 수어통역 지원 강톡 영상…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-lll",
    "sourceName": "성북구평생학습관",
    "title": "[평생학습] 온라인 무료 평생학습 플랫폼 안내",
@@ -43797,6 +46451,57 @@
     "시민 일반"
    ],
    "summary": "접수일,파일 정보 제공 제목 스마트폰으로 수강신청 하는 방법 조회수 607 담당부서 교육지원과 연락처 02-2627-2863 접수일 2026.07.21 파일 pdf 문서 스마트폰으로 교튝포털…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-jongno",
+   "sourceName": "종로교육포털",
+   "title": "[종로여가] 자개함과 비즈팔찌 만드는 원데이 클래스",
+   "url": "https://lle.jongno.go.kr/site/main/archive/post/%EC%A2%85%EB%A1%9C%EC%97%AC%EA%B0%80-%EC%9E%90%EA%B0%9C%ED%95%A8%EA%B3%BC-%EB%B9%84%EC%A6%88%ED%8C%94%EC%B0%8C-%EB%A7%8C%EB%93%9C%EB%8A%94-%EC%9B%90%EB%8D%B0%EC%9D%B4-%ED%81%B4%EB%9E%98%EC%8A%A4?cp=1&sortDirection=DESC&listType=list&catId=1",
+   "date": "2026-07-21",
+   "region": "종로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-nowon",
+   "sourceName": "노원평생교육포털",
+   "title": "[전체공지] [노원문화원 무료 어린이 특강] 세계유산 서울 태릉 알아보기",
+   "url": "https://www.nowon.kr/nwll/web/board/notice/detail?nttId=1484",
+   "date": "2026-07-21",
+   "region": "노원",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-geumcheon",
+   "sourceName": "금천 교육포털",
+   "title": "스마트폰으로 수강신청 하는 방법",
+   "url": "https://www.geumcheon.go.kr/edu/selectBbsNttView.do?key=3066&id=&bbsNo=268&nttNo=270167&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "date": "2026-07-21",
+   "region": "금천",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -43870,6 +46575,74 @@
    "dl": null
   },
   {
+   "source": "lll-junggu",
+   "sourceName": "중구 평생학습 공지",
+   "title": "2026년 서울시 평생교육이용권 2차 신청 접수 안내",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14377&mode=view&cid=1461123481",
+   "date": "2026-07-15",
+   "region": "중구",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "중구 평생학습 공지 공지. 2026년 서울시 평생교육이용권 2차 신청 접수…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-nowon",
+   "sourceName": "노원평생교육포털",
+   "title": "[전체공지] ★ 노원 반려동물문화센터「힐링하시개!댕댕하우스」8월 교육신청 안내 ★",
+   "url": "https://www.nowon.kr/nwll/web/board/notice/detail?nttId=1480",
+   "date": "2026-07-13",
+   "region": "노원",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "노원평생교육포털 공지. ★ 노원 반려동물문화센터「힐링하시개!댕댕하우스」8월 교육신청 안내…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gwanak",
+   "sourceName": "관악 교육 공지",
+   "title": "2026년 8월 구민정보화교육 안내",
+   "url": "https://www.gwanak.go.kr/site/edu/ex/bbs/View.do?cbIdx=279&bcIdx=202028",
+   "date": "2026-07-11",
+   "region": "관악",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-seongdong",
+   "sourceName": "성동구평생학습관",
+   "title": "독서당 인문아카데미센터 시설 개선 설문조사",
+   "url": "https://dokseodang.sd.go.kr/board/bbs41/185?page=1",
+   "date": "2026-07-10",
+   "region": "성동",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "jinro-yongsan",
    "sourceName": "용산구진로직업체험지원센터 미래야",
    "title": "[모집] 2026년 미래야 <진로·진학상담> 참여 청소년 모집 (선착순)",
@@ -43899,6 +46672,23 @@
     "시민 일반"
    ],
    "summary": "접수일,파일 정보 제공 제목 2026년 서울시 평생교육이용권 2차 신청안내 조회수 844 담당부서 교육지원과 연락처 02-2627-2240 접수일 2026.07.08 파일 jpg 문서 2차…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-geumcheon",
+   "sourceName": "금천 교육포털",
+   "title": "2026년 서울시 평생교육이용권 2차 신청안내",
+   "url": "https://www.geumcheon.go.kr/edu/selectBbsNttView.do?key=3066&id=&bbsNo=268&nttNo=269989&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "date": "2026-07-08",
+   "region": "금천",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -43950,6 +46740,23 @@
     "시민 일반"
    ],
    "summary": "접수일,파일 정보 제공 제목 2026년 금천시민대학 하반기 학습자 모집 조회수 769 담당부서 교육지원과 연락처 02-2627-2863 ※ 포스터를 클릭하시면 접수 화면으로 연결됩니다. 접수일…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-geumcheon",
+   "sourceName": "금천 교육포털",
+   "title": "2026년 금천시민대학 하반기 학습자 모집",
+   "url": "https://www.geumcheon.go.kr/edu/selectBbsNttView.do?key=3066&id=&bbsNo=268&nttNo=269948&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "date": "2026-07-06",
+   "region": "금천",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -44109,6 +46916,23 @@
    "dl": "closed"
   },
   {
+   "source": "lll-seongdong",
+   "sourceName": "성동구평생학습관",
+   "title": "성동 마스터 아카데미(중식과 양식, 디저트, 생성형AI) 교통안내",
+   "url": "https://dokseodang.sd.go.kr/board/bbs41/184?page=1",
+   "date": "2026-06-19",
+   "region": "성동",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "성동구평생학습관 공지. 성동 마스터 아카데미(중식과 양식, 디저트, 생성형AI)…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gn-jahwal",
    "sourceName": "강남지역자활센터",
    "title": "강남지역자활센터 직원 채용(실장) 최종 합격자 결과 공고",
@@ -44124,6 +46948,40 @@
    "ai": false,
    "deadline": null,
    "dl": "closed"
+  },
+  {
+   "source": "lll-junggu",
+   "sourceName": "중구 평생학습 공지",
+   "title": "★ 2026년 동네배움터 여름학기 프로그램 수강생 모집 안내 ★",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14377&mode=view&cid=1454708381",
+   "date": "2026-06-17",
+   "region": "중구",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "중구 평생학습 공지 공지. ★ 2026년 동네배움터 여름학기 프로그램 수강생 모집 안내…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-seongdong",
+   "sourceName": "성동구평생학습관",
+   "title": "성동구평생학습관 [2026년 3분기 정기강좌 수강생 모집]",
+   "url": "https://dokseodang.sd.go.kr/board/bbs41/183?page=1",
+   "date": "2026-06-16",
+   "region": "성동",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
   },
   {
    "source": "gn-yeoksam",
@@ -44211,6 +47069,74 @@
    "dl": null
   },
   {
+   "source": "lll-guro",
+   "sourceName": "구로평생학습관",
+   "title": "2026 구로월드카페 하반기 수강 신청 및 일정 안내드립니다",
+   "url": "https://www.guro.go.kr/edu/lll/board/noticeDetail.do?ntt_id=1671",
+   "date": "2026-06-10",
+   "region": "구로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "구로평생학습관 공지. 2026 구로월드카페 하반기 수강 신청 및 일정…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-geumcheon",
+   "sourceName": "금천 교육포털",
+   "title": "◈ 2026년 7~8월 여름방학 영어동화멘토링 프로그램 안내 ◈",
+   "url": "https://www.geumcheon.go.kr/edu/selectBbsNttView.do?key=3066&id=&bbsNo=268&nttNo=269538&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "date": "2026-06-10",
+   "region": "금천",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "금천 교육포털 공지. ◈ 2026년 7~8월 여름방학 영어동화멘토링 프로그램 안내…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-songpa",
+   "sourceName": "송파런 평생학습",
+   "title": "공지 송파구 진학학습지원센터 [송파런 진학학습지원센터] 수시대비 진학프로그램 소개 박민정2 2026-06-08 3,404",
+   "url": "https://www.songpa.go.kr/learn/youth/learn/notice_view.do?bbs_detail_idx=600",
+   "date": "2026-06-08",
+   "region": "송파",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "송파런 평생학습 공지. 공지 송파구 진학학습지원센터 수시대비 진학프로그램 소개 박민정2 2026-06-08…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-songpa",
+   "sourceName": "송파런 평생학습",
+   "title": "공지 송파구 원어민 영어캠프 2026학년도 초등학생 여름방학 원어민 영어캠프 운영 홍지연 2026-06-05 2,558",
+   "url": "https://www.songpa.go.kr/learn/youth/learn/notice_view.do?bbs_detail_idx=598",
+   "date": "2026-06-05",
+   "region": "송파",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "송파런 평생학습 공지. 공지 송파구 원어민 영어캠프 2026학년도 초등학생 여름방학 원어민 영어캠프 운영 홍지연 2026-06-05…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gcn-gu",
    "sourceName": "금천구청",
    "title": "◈ 2026년 글로벌인재학당 온•오프라인 여름특강 프로그램 강좌신청 안내 ◈",
@@ -44225,6 +47151,23 @@
    "summary": "",
    "ai": false,
    "deadline": "2026-06-30",
+   "dl": null
+  },
+  {
+   "source": "lll-geumcheon",
+   "sourceName": "금천 교육포털",
+   "title": "◈ 2026년 글로벌인재학당 온•오프라인 여름특강 프로그램 강좌신청 안내 ◈",
+   "url": "https://www.geumcheon.go.kr/edu/selectBbsNttView.do?key=3066&id=&bbsNo=268&nttNo=269450&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
+   "date": "2026-06-04",
+   "region": "금천",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "금천 교육포털 공지. ◈ 2026년 글로벌인재학당 온•오프라인 여름특강 프로그램 강좌신청 안내…",
+   "ai": false,
+   "deadline": null,
    "dl": null
   },
   {
@@ -44293,6 +47236,23 @@
    "summary": "2026-05-26조회수 743 사회복지법인 위드캔복지재단 강남지역자활센터 공고 제2026-003호 강남지역자활센터 직원 채용(실장) 공고 강남구에서 지역 내 저소득층 자활 지원을 위한…",
    "ai": false,
    "deadline": "2026-06-11",
+   "dl": null
+  },
+  {
+   "source": "lll-seongdong",
+   "sourceName": "성동구평생학습관",
+   "title": "2026년 성동 마스터 아카데미 수강생 모집",
+   "url": "https://dokseodang.sd.go.kr/board/bbs41/182?page=1",
+   "date": "2026-05-26",
+   "region": "성동",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
    "dl": null
   },
   {
@@ -44483,6 +47443,23 @@
    "dl": "closed"
   },
   {
+   "source": "lll-jongno",
+   "sourceName": "종로교육포털",
+   "title": "★ 2026 종로동네학교 리플릿",
+   "url": "https://lle.jongno.go.kr/site/main/archive/post/2026-%EC%A2%85%EB%A1%9C%EB%8F%99%EB%84%A4%ED%95%99%EA%B5%90-%EB%A6%AC%ED%94%8C%EB%A6%BF?cp=1&sortDirection=DESC&listType=list&catId=1",
+   "date": "2026-04-23",
+   "region": "종로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gb-women",
    "sourceName": "강북여성인력개발센터",
    "title": "2026년 산모 신생아 건강관리사 교육계획",
@@ -44602,6 +47579,40 @@
    "dl": null
   },
   {
+   "source": "lll-seongdong",
+   "sourceName": "성동구평생학습관",
+   "title": "2026년 성동구 동네배움터 상반기 프로그램 수강생 모집",
+   "url": "https://dokseodang.sd.go.kr/board/bbs41/181?page=1",
+   "date": "2026-04-13",
+   "region": "성동",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "성동구평생학습관 공지. 2026년 성동구 동네배움터 상반기 프로그램 수강생…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-dobong",
+   "sourceName": "도봉배움e",
+   "title": "2026년 2기 도봉형 방과후학교 강사 공개 모집 공고",
+   "url": "https://edu.dobong.go.kr/board/Board_Vw.asp?code=10007697&Idx=3493&BCD=43",
+   "date": "2026-04-10",
+   "region": "도봉",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "강사모집",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-lll",
    "sourceName": "성북구평생학습관",
    "title": "[평생학습] 2026년 성북구 평생학습 특성화 프로그램 공모사업 공고",
@@ -44648,6 +47659,23 @@
     "시민 일반"
    ],
    "summary": "공지사항 공공기관 사칭 범죄 주의 (노원문화재단 직원 사칭 등) 2026.04.08 4,789 현재 URL 복사 블로그…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-seongdong",
+   "sourceName": "성동구평생학습관",
+   "title": "성동구평생학습관 [2026년 2분기 정기강좌 수강생 모집]",
+   "url": "https://dokseodang.sd.go.kr/board/bbs41/180?page=1",
+   "date": "2026-04-07",
+   "region": "성동",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -44772,6 +47800,40 @@
    "dl": null
   },
   {
+   "source": "lll-junggu",
+   "sourceName": "중구 평생학습 공지",
+   "title": "★ 2026년 동네배움터 봄학기 프로그램 수강자 모집 안내 ★",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14377&mode=view&cid=143503543",
+   "date": "2026-03-19",
+   "region": "중구",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "중구 평생학습 공지 공지. ★ 2026년 동네배움터 봄학기 프로그램 수강자 모집 안내…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-jongno",
+   "sourceName": "종로교육포털",
+   "title": "(2026.3.26.부터) 카드결제 기능 신설 안내(프로그램 신청 가이드)",
+   "url": "https://lle.jongno.go.kr/site/main/archive/post/2026327%EB%B6%80%ED%84%B0-%EC%B9%B4%EB%93%9C%EA%B2%B0%EC%A0%9C-%EA%B8%B0%EB%8A%A5-%EC%8B%A0%EC%84%A4-%EC%95%88%EB%82%B4?cp=1&sortDirection=DESC&listType=list&catId=1",
+   "date": "2026-03-18",
+   "region": "종로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "운영안내",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "종로교육포털 공지. (2026.3.26.부터) 카드결제 기능 신설 안내(프로그램 신청…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "jinro-dongjak",
    "sourceName": "동작구진로직업체험지원센터",
    "title": "2026 동작구 진로직업체험교육사업 전담 직원 채용 재 photo file",
@@ -44835,6 +47897,23 @@
     "시민 일반"
    ],
    "summary": "접수일,파일 정보 제공 제목 2026년 서울시 평생교육이용권 신청안내 조회수 1310 담당부서 행정지원과 연락처 02-2627-2240 접수일 2026.03.13 파일 jpg 문서 1.…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-junggu",
+   "sourceName": "중구 평생학습 공지",
+   "title": "2026년 서울시 평생교육이용권 신청 접수 안내",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14377&mode=view&cid=1433491380",
+   "date": "2026-03-13",
+   "region": "중구",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "중구 평생학습 공지 공지. 2026년 서울시 평생교육이용권 신청 접수…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -45096,6 +48175,23 @@
    "dl": null
   },
   {
+   "source": "lll-junggu",
+   "sourceName": "중구 평생학습 공지",
+   "title": "[공고] 2026년 찾아가는 평생학습「우리집학교」참여 팀 모집(3.3.~3.18.)",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14377&mode=view&cid=1429125203",
+   "date": "2026-02-24",
+   "region": "중구",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "중구 평생학습 공지 공지. 2026년 찾아가는 평생학습「우리집학교」참여 팀…",
+   "ai": false,
+   "deadline": "2026-03-18",
+   "dl": null
+  },
+  {
    "source": "p50-ddc",
    "sourceName": "동대문50플러스센터",
    "title": "2026년 서울 중장년 가치동행일자리 사업 동대문구 지역복지사업단 서류합격자 및 면접 안내",
@@ -45111,6 +48207,23 @@
    "ai": false,
    "deadline": null,
    "dl": "closed"
+  },
+  {
+   "source": "lll-junggu",
+   "sourceName": "중구 평생학습 공지",
+   "title": "[공고] 2026년 중구 평생학습 강사뱅크 신규 등록 및 현행화 안내",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14377&mode=view&cid=1428839294",
+   "date": "2026-02-23",
+   "region": "중구",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "중구 평생학습 공지 공지. 2026년 중구 평생학습 강사뱅크 신규 등록 및 현행화…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
   },
   {
    "source": "jinro-yongsan",
@@ -45166,6 +48279,23 @@
    "dl": null
   },
   {
+   "source": "lll-guro",
+   "sourceName": "구로평생학습관",
+   "title": "구로평생학습관 카카오톡 친구해요~!",
+   "url": "https://www.guro.go.kr/edu/lll/board/noticeDetail.do?ntt_id=1649",
+   "date": "2026-02-20",
+   "region": "구로",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "jinro-guro",
    "sourceName": "구로진로직업체험지원센터",
    "title": "2기 학부모진로지원단 모집(임기2년, 봉사직)",
@@ -45200,6 +48330,23 @@
    "dl": "closed"
   },
   {
+   "source": "lll-junggu",
+   "sourceName": "중구 평생학습 공지",
+   "title": "2026년 평생학습 우수 프로그램 및 학습동아리 지원사업 공모 공고",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14377&mode=view&cid=1427532062",
+   "date": "2026-02-13",
+   "region": "중구",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "중구 평생학습 공지 공지. 2026년 평생학습 우수 프로그램 및 학습동아리 지원사업 공모…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "jinro-dobong",
    "sourceName": "도봉진로직업체험지원센터 꿈여울",
    "title": "[도봉진로직업체험지원센터] 꿈여울 직업인 멘토 모집 (상시)",
@@ -45229,6 +48376,23 @@
     "아동·청소년"
    ],
    "summary": "도봉진로직업체험지원센터 꿈여울 공지. 직업인·대학생 멘토 신청 방법 안내…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-junggu",
+   "sourceName": "중구 평생학습 공지",
+   "title": "2026년 상반기 직업역량강화 프로그램 수강생 모집",
+   "url": "https://www.junggu.seoul.kr/content.do?cmsid=14377&mode=view&cid=1425525234",
+   "date": "2026-02-05",
+   "region": "중구",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "중구 평생학습 공지 공지. 2026년 상반기 직업역량강화 프로그램 수강생…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -45405,6 +48569,23 @@
    "dl": null
   },
   {
+   "source": "lll-gangnam",
+   "sourceName": "강남구평생학습",
+   "title": "강남구 평생학습센터 참여 안내 [책임있는 신청, 꾸준한 출석]",
+   "url": "https://www.gangnam.go.kr/office/longlearn/board/longlearn_1/626/view.do?mid=longlearn_notice",
+   "date": "2026-01-21",
+   "region": "강남",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gn-family",
    "sourceName": "강남구가족센터",
    "title": "2026년 강남구가족센터 가족상담사(위촉직) 채용 공고(채용 시까지)",
@@ -45507,6 +48688,23 @@
    "dl": null
   },
   {
+   "source": "lll-dobong",
+   "sourceName": "도봉배움e",
+   "title": "2026년 1기 도봉형 방과후학교 강사 모집 공고",
+   "url": "https://edu.dobong.go.kr/board/Board_Vw.asp?code=10007697&Idx=3446&BCD=43",
+   "date": "2026-01-09",
+   "region": "도봉",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "강사모집",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gn-job",
    "sourceName": "강남구일자리통합지원센터",
    "title": "구인·구직 등록 안내",
@@ -45574,6 +48772,74 @@
    "ai": false,
    "deadline": null,
    "dl": "rolling"
+  },
+  {
+   "source": "lll-gangnam",
+   "sourceName": "강남구평생학습",
+   "title": "2026년 강남구 평생학습센터 운영 일정 안내",
+   "url": "https://www.gangnam.go.kr/office/longlearn/board/longlearn_1/619/view.do?mid=longlearn_notice",
+   "date": "2025-12-24",
+   "region": "강남",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-nowon",
+   "sourceName": "노원평생교육포털",
+   "title": "[자치회관] 2027년 1분기 자치회관 프로그램 접수일정 안내",
+   "url": "https://www.nowon.kr/nwll/web/board/notice/detail?nttId=1366",
+   "date": "2025-11-20",
+   "region": "노원",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-nowon",
+   "sourceName": "노원평생교육포털",
+   "title": "[전체공지] 2027년 1분기 노원평생교육원, 공릉평생교육원, 장미실습장 수강생 모집",
+   "url": "https://www.nowon.kr/nwll/web/board/notice/detail?nttId=1367",
+   "date": "2025-11-20",
+   "region": "노원",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "노원평생교육포털 공지. 2027년 1분기 노원평생교육원, 공릉평생교육원, 장미실습장 수강생…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-nowon",
+   "sourceName": "노원평생교육포털",
+   "title": "[전체공지] 중계글로벌교육원 2027년도 1기 수강생 모집 일정 안내(2027년 1월 中 예정)",
+   "url": "https://www.nowon.kr/nwll/web/board/notice/detail?nttId=1362",
+   "date": "2025-11-17",
+   "region": "노원",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "노원평생교육포털 공지. 중계글로벌교육원 2027년도 1기 수강생 모집 일정 안내(2027년 1월 中…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
   },
   {
    "source": "gb-se",
@@ -45747,6 +49013,23 @@
    "dl": null
   },
   {
+   "source": "lll-nowon",
+   "sourceName": "노원평생교육포털",
+   "title": "[전체공지] 2026년 12월 평생교육(정보화 분야) 강좌 일정표",
+   "url": "https://www.nowon.kr/nwll/web/board/notice/detail?nttId=1284",
+   "date": "2025-07-08",
+   "region": "노원",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "노원평생교육포털 공지. 2026년 12월 평생교육(정보화 분야) 강좌…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gn-yeoksam",
    "sourceName": "역삼청소년센터",
    "title": "역삼청소년센터 고정형영상정보처리기기(CCTV) 열람청구 절차",
@@ -45849,6 +49132,23 @@
    "dl": "closed"
   },
   {
+   "source": "lll-dobong",
+   "sourceName": "도봉배움e",
+   "title": "[4. 8. ~ 4. 15.] 2025년 도봉형 방과후학교 ′도봉 방(과후)긋(good)′ 2기 강사 모집 공고",
+   "url": "https://edu.dobong.go.kr/board/Board_Vw.asp?code=10007697&Idx=3350&BCD=43",
+   "date": "2025-04-07",
+   "region": "도봉",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "강사모집",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "도봉배움e 공지. 2025년 도봉형 방과후학교 ′도봉 방(과후)긋(good)′ 2기 강사 모집…",
+   "ai": false,
+   "deadline": "2025-04-15",
+   "dl": null
+  },
+  {
    "source": "jinro-yangcheon",
    "sourceName": "양천구진로직업체험지원센터",
    "title": "양천구 진로교육지원단 10기 신규 모집",
@@ -45934,6 +49234,23 @@
    "dl": null
   },
   {
+   "source": "lll-dobong",
+   "sourceName": "도봉배움e",
+   "title": "2025년 도봉형 방과후학교 1기 강사 모집 합격자 공고",
+   "url": "https://edu.dobong.go.kr/board/Board_Vw.asp?code=10007697&Idx=3304&BCD=43",
+   "date": "2025-02-10",
+   "region": "도봉",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "강사모집",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "도봉배움e 공지. 2025년 도봉형 방과후학교 1기 강사 모집 합격자…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
    "source": "jinro-dongjak",
    "sourceName": "동작구진로직업체험지원센터",
    "title": "2024년도 서울특별시 동작구진로직업체험지원센터 결산 file",
@@ -46001,6 +49318,23 @@
    "ai": false,
    "deadline": null,
    "dl": "rolling"
+  },
+  {
+   "source": "lll-dobong",
+   "sourceName": "도봉배움e",
+   "title": "[1.13.~1.17.] 2025년 도봉형 방과후학교 강사 모집 공고",
+   "url": "https://edu.dobong.go.kr/board/Board_Vw.asp?code=10007697&Idx=3286&BCD=43",
+   "date": "2025-01-12",
+   "region": "도봉",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "강사모집",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": "2025-01-17",
+   "dl": null
   },
   {
    "source": "gb-se",
@@ -46173,6 +49507,23 @@
    "dl": null
   },
   {
+   "source": "lll-dobong",
+   "sourceName": "도봉배움e",
+   "title": "2024년 도봉형 방과후학교 ′도봉 방(과후)긋(good)′ 3기 강사 공개모집 최종합격자 명단 공고",
+   "url": "https://edu.dobong.go.kr/board/Board_Vw.asp?code=10007697&Idx=3224&BCD=43",
+   "date": "2024-07-16",
+   "region": "도봉",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "강사모집",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "도봉배움e 공지. 2024년 도봉형 방과후학교 ′도봉 방(과후)긋(good)′ 3기 강사 공개모집 최종합격자 명단…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
    "source": "sb-youth",
    "sourceName": "시립성북청소년센터",
    "title": "시립성북청소년센터 온라인접수 접속",
@@ -46185,6 +49536,91 @@
     "아동·청소년"
    ],
    "summary": "2024.07.15 18:23 작성자 관리자 조회 111,382 ※인터넷 수강신청 사이트는 와 별개의 사이트이므로 별도로 회원가입 해주셔야 합니다.※ 위 내용 미확인으로 인한 책임은 회원 본인에게…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-dobong",
+   "sourceName": "도봉배움e",
+   "title": "2024년 도봉형 방과후학교 ′도봉 방(과후)긋(good)′ 3기 강사 모집 공고",
+   "url": "https://edu.dobong.go.kr/board/Board_Vw.asp?code=10007697&Idx=3222&BCD=43",
+   "date": "2024-07-08",
+   "region": "도봉",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "강사모집",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "도봉배움e 공지. 2024년 도봉형 방과후학교 ′도봉 방(과후)긋(good)′ 3기 강사 모집…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gangnam",
+   "sourceName": "강남구평생학습",
+   "title": "강남구 평생학습센터 학습비 반환 기준 변경 안내",
+   "url": "https://www.gangnam.go.kr/office/longlearn/board/longlearn_1/527/view.do?mid=longlearn_notice",
+   "date": "2024-04-24",
+   "region": "강남",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gangnam",
+   "sourceName": "강남구평생학습",
+   "title": "강남구 평생학습센터(일원·개포·수서·논현글로벌) 위치 안내",
+   "url": "https://www.gangnam.go.kr/office/longlearn/board/longlearn_1/413/view.do?mid=longlearn_notice",
+   "date": "2024-04-01",
+   "region": "강남",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "강남구평생학습 공지. 강남구 평생학습센터(일원·개포·수서·논현글로벌) 위치…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-dobong",
+   "sourceName": "도봉배움e",
+   "title": "2024년 방과후학교 ′도봉 방(과후)긋(good)′ 1기강사 합격공고",
+   "url": "https://edu.dobong.go.kr/board/Board_Vw.asp?code=10007697&Idx=3156&BCD=43",
+   "date": "2024-02-05",
+   "region": "도봉",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "도봉배움e 공지. 2024년 방과후학교 ′도봉 방(과후)긋(good)′ 1기강사…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-dobong",
+   "sourceName": "도봉배움e",
+   "title": "2024년 도봉형 방과후학교 강사 모집 공고",
+   "url": "https://edu.dobong.go.kr/board/Board_Vw.asp?code=10007697&Idx=3144&BCD=43",
+   "date": "2024-01-22",
+   "region": "도봉",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "강사모집",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -46239,6 +49675,23 @@
    "ai": false,
    "deadline": null,
    "dl": null
+  },
+  {
+   "source": "lll-dobong",
+   "sourceName": "도봉배움e",
+   "title": "2023년 도봉형 방과후학교 ′도봉 방(과후)긋(good)′ 3기 강사 공개모집 합격자 명단 공고",
+   "url": "https://edu.dobong.go.kr/board/Board_Vw.asp?code=10007697&Idx=3110&BCD=43",
+   "date": "2023-08-21",
+   "region": "도봉",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "강사모집",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "도봉배움e 공지. 2023년 도봉형 방과후학교 ′도봉 방(과후)긋(good)′ 3기 강사 공개모집 합격자 명단…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
   },
   {
    "source": "jinro-yangcheon",
@@ -46304,6 +49757,40 @@
     "아동·청소년"
    ],
    "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gangnam",
+   "sourceName": "강남구평생학습",
+   "title": "수강료 감면 신청서 양식 다운로드",
+   "url": "https://www.gangnam.go.kr/office/longlearn/board/longlearn_1/407/view.do?mid=longlearn_notice",
+   "date": "2022-01-18",
+   "region": "강남",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-gangnam",
+   "sourceName": "강남구평생학습",
+   "title": "수강신청 접수 / 수강료 결제 / 신청 강좌 확인 방법 안내",
+   "url": "https://www.gangnam.go.kr/office/longlearn/board/longlearn_1/406/view.do?mid=longlearn_notice",
+   "date": "2022-01-18",
+   "region": "강남",
+   "firstSeen": "2026-12-23T07:39:41.146Z",
+   "category": "운영안내",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "강남구평생학습 공지. 수강신청 접수 / 수강료 결제 / 신청 강좌 확인 방법…",
    "ai": false,
    "deadline": null,
    "dl": null
