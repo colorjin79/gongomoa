@@ -128,6 +128,66 @@ export function makeSeoulSources({ cheerio, parseDate, clean, GU }) {
       aSel: 'a[href^="javascript:goView"]', rowSel: 'tr',
       url: ($a, base) => { const n = ($a.attr('href') || '').match(/goView\('(\d+)'/)?.[1]; return n ? base.split('?')[0] + '?mode=view&sdmBoardSeq=' + n : null; },
     }),
+    // 자치구 평생학습포털 공지(강사·수강생 모집). 구청 게시판과 별도 사이트라 따로 담는다.
+    board({
+      id: 'lll-seodaemun', content: ['div.cont_w'], region: '서대문', name: '서대문구 평생학습포털', encoding: 'euc-kr',
+      list: ['https://www.sdm.go.kr/lll/user/board/boardDefaultList.do?menuCode=mn010501'],
+      aSel: 'td.tit a[href^="javascript:goView"]', rowSel: 'tr',
+      url: ($a) => { const n = ($a.attr('href') || '').match(/goView\('(\d+)'/)?.[1]; return n ? 'https://www.sdm.go.kr/lll/user/board/boardDefaultView.do?menuCode=mn010501&boardId=' + n + '&rnum=1' : null; },
+    }),
+    // 나머지 구의 평생학습 공지. 강북은 봇 확인 화면, 중랑은 수집 프로그램 접속 실패로 제외, 성북은 sb-lll, 서초는 seocho-gu가 이미 담는다.
+    // 구청·통합예약 공지를 쓰는 영등포·동작은 교육 관련 제목만 남긴다(only).
+    ...(() => {
+      const EDU = /강사|수강|강좌|평생|교육|학습|교실|아카데미|특강/;
+      const sdm = (code) => `https://edu.dobong.go.kr/content.asp?code=${code}`;
+      const js = (re, make) => ($a) => { const m = (($a.attr('onclick') || '') + ' ' + ($a.attr('href') || '')).match(re); return m ? make(m) : null; };
+      return [
+        ['jongno', '종로', '종로교육포털', ['https://lle.jongno.go.kr/site/main/archive/post/category/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD'], 'td.title a'],
+        ['junggu', '중구', '중구 평생학습 공지', ['https://www.junggu.seoul.kr/content.do?cmsid=14377'], 'a[href*="mode=view"]'],
+        ['yongsan', '용산', '용산구교육종합포털', ['https://yedu.yongsan.go.kr/pms/board/list.do?boardidn=1024&sitecdv=S0000500&menucdv=04010000&decorator=user27EdTotal'], 'a[href*="board/detail.do"]'],
+        ['seongdong', '성동', '성동구평생학습관', ['https://dokseodang.sd.go.kr/board/bbs41'], 'a[href*="/board/bbs41/"]'],
+        ['gwangjin', '광진', '광진구 교육포털', ['https://www.gwangjin.go.kr/edu/bbs/B0000193/list.do?menuNo=400035'], 'a[href*="/B0000193/view.do"]', { delayMs: 10500 }],
+        ['dongdaemun', '동대문', '동대문구 평생학습관', ['https://www.ddm.go.kr/lll/selectBbsNttList.do?bbsNo=254&key=1570', 'https://www.ddm.go.kr/lll/selectBbsNttList.do?bbsNo=253&key=1569'], 'a[href*="selectBbsNttView"]'],
+        ['dobong', '도봉', '도봉배움e', [sdm('10007742'), sdm('10007697')], 'a[href^="javascript:doView"]',
+          { url: ($a, base) => { const n = ($a.attr('href') || '').match(/doView\('(\d+)'/)?.[1]; const code = qs(base, 'code'); return n ? `https://edu.dobong.go.kr/board/Board_Vw.asp?code=${code}&Idx=${n}&BCD=${code === '10007697' ? 43 : 37}` : null; } }],
+        ['nowon', '노원', '노원평생교육포털', ['https://www.nowon.kr/nwll/web/board/notice/list'], 'a[href*="detail?nttId="]'],
+        ['eunpyeong', '은평', '은평구평생학습관', ['https://edu.eunpyeong.go.kr/board/list.php?M2_IDX=15006'], 'a[href*="read.php"][href*="B_IDX="]'],
+        ['mapo', '마포', '마포 평생학습포털', ['https://www.mapo.go.kr/site/mll/board/notice/list'], 'a[href*="/site/mll/board/notice/"]:not([href*="/notice/list"])'],
+        ['yangcheon', '양천', '양천 평생학습포털', ['https://lifestudy.yangcheon.go.kr/lifeStudy/bbs/B0000001/list.do?menuNo=200009'], 'a[href*="view.do?nttId="]'],
+        ['gangseo', '강서', '강서 평생학습', ['https://www.gangseo.seoul.kr/edu/edu050134'], 'a[href*="/edu/edu050134/"]'],
+        ['guro', '구로', '구로평생학습관', ['https://www.guro.go.kr/edu/lll/board/noticeList.do'], 'a[href*="goBoardView"], a[onclick*="goBoardView"]',
+          { url: js(/goBoardView\('(\d+)'/, (m) => `https://www.guro.go.kr/edu/lll/board/noticeDetail.do?ntt_id=${m[1]}`) }],
+        ['geumcheon', '금천', '금천 교육포털', ['https://www.geumcheon.go.kr/edu/selectBbsNttList.do?bbsNo=268&key=3066'], 'a[href*="selectBbsNttView"][href*="bbsNo=268"]'],
+        ['yeongdeungpo', '영등포', '영등포 통합예약 공지', ['https://www.ydp.go.kr/reserve/selectBbsNttList.do?bbsNo=377&key=4852'], 'a[href*="selectBbsNttView"][href*="bbsNo=377"]', { only: EDU }],
+        ['dongjak', '동작', '동작구청 교육 새소식', ['https://www.dongjak.go.kr/portal/bbs/B0000022/list.do?menuNo=200641&deptId=DP_040800'], 'a[href*="/B0000022/view.do"]', { only: EDU }],
+        ['gwanak', '관악', '관악 교육 공지', ['https://www.gwanak.go.kr/site/edu/ex/bbs/List.do?cbIdx=279'], 'a[onclick*="doBbsFView"]',
+          { delayMs: 3000, url: js(/doBbsFView\('(\d+)','(\d+)'/, (m) => `https://www.gwanak.go.kr/site/edu/ex/bbs/View.do?cbIdx=${m[1]}&bcIdx=${m[2]}`) }],
+        ['gangnam', '강남', '강남구평생학습', ['https://www.gangnam.go.kr/office/longlearn/board/longlearn_1/list.do?mid=longlearn_notice'], 'a[href*="/view.do?mid=longlearn_notice"]'],
+        ['songpa', '송파', '송파런 평생학습', ['https://www.songpa.go.kr/learn/youth/learn/notice_list.do'], 'a[href*="notice_view.do"]'],
+        ['gangdong', '강동', '강동구 평생학습관', ['https://lll.gangdong.go.kr/Router.do?menucode=154'], 'a[href*="fn_view"], a[onclick*="fn_view"]',
+          { url: js(/fn_view\('(\d+)'/, (m) => `https://lll.gangdong.go.kr/BoardDetail.do?pageIndex=1&menuCode=154&category_seq=&seq=${m[1]}`) }],
+      ].map(([key, region, name, list, aSel, o = {}]) => ({
+        id: 'lll-' + key, region, name, list, delayMs: o.delayMs || 1500, noDetail: true, content: [],
+        parse(html, base) {
+          const $ = cheerio.load(html);
+          const out = [];
+          const seen = new Set();
+          $(aSel).each((_, a) => {
+            const $a = $(a);
+            const href = $a.attr('href') || '';
+            const u = o.url ? o.url($a, base) : href && !href.startsWith('#') && !href.startsWith('javascript') ? new URL(href, base).href : null;
+            if (!u || seen.has(u)) return;
+            const $tit = $a.find('p.tit'); // 카드형 목록(은평)은 링크 안에 제목과 날짜가 함께 있다
+            const title = clean($tit.text() || $a.text() || $a.attr('title')).replace(/\s*(새글|NEW|N)$/, '');
+            if (!title || (o.only && !o.only.test(title))) return;
+            seen.add(u);
+            const dates = ($tit.length ? $a : $a.closest('tr, ul, li')).text().replace(title, ' ').match(/20\d{2}\s*[.\-]\s*\d{1,2}\s*[.\-]\s*\d{1,2}/g);
+            out.push({ title, url: u, date: dates ? parseDate(dates[dates.length - 1].replace(/\s/g, '')) : null, body: `${name} 공지. ${title}` });
+          });
+          return out.slice(0, 15);
+        },
+      }));
+    })(),
     board({
       dateSel: 'span.date', id: 'gwangjin-gu',noDetail: true, region: '광진', name: '광진구청', delayMs: 10500, max: 8,
       list: ['https://www.gwangjin.go.kr/portal/bbs/B0000001/list.do?menuNo=200', 'https://www.gwangjin.go.kr/portal/bbs/B0000004/list.do?menuNo=200'],

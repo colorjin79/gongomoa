@@ -43,6 +43,7 @@ const SOURCE_AUD = {
 };
 // 자치구 진로직업체험지원센터: 학생 대상 프로그램이 기본
 for (const g of ['jongno','yongsan','dobong','eunpyeong','seodaemun','mapo','yangcheon','guro','dongjak','gangnam']) SOURCE_AUD['jinro-' + g] = '아동·청소년';
+for (const g of ['seodaemun','jongno','junggu','yongsan','seongdong','gwangjin','dongdaemun','dobong','nowon','eunpyeong','mapo','yangcheon','gangseo','guro','geumcheon','yeongdeungpo','dongjak','gwanak','gangnam','songpa','gangdong']) SOURCE_AUD['lll-' + g] = '시민 일반';
 
 export function classify(p) {
   const title = p.title || '';
