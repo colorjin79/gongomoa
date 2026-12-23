@@ -189,6 +189,7 @@
 .sel-l { font-size:13px; font-weight:700; color:var(--sub); }
 .quick .sel { height:36px; font-size:14px; font-weight:600; padding:5px 10px; }
 .live { display:inline-flex; align-items:center; gap:6px; font-size:14px; font-weight:600; cursor:pointer; white-space:nowrap; }
+#liveBox { display:inline-flex; align-items:center; gap:14px; }
 .live input, .ops input { width:17px; height:17px; accent-color:var(--accent); }
 #sorts { margin-left:auto; }
 .tabs { display:flex; gap:2px; overflow-x:auto; border-bottom:1px solid var(--line); scrollbar-width:none; }

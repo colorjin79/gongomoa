@@ -43,13 +43,13 @@ document.title = SITE.name + ' · ' + SITE.tagline;
 const saved = store.get('prefs', {});
 const st = {
   reg:new Set(saved.reg || []), cat:new Set(saved.cat || []), aud:new Set(saved.aud || []), stt:new Set(saved.stt || []), src:new Set(saved.src || []),
-  q:'', bm:false, page:1, srcOpen:false, regOpen:false, srcQ:'', ops:saved.ops === true, live:saved.live !== false,
+  q:'', bm:false, page:1, srcOpen:false, regOpen:false, srcQ:'', all:saved.all === true, live:saved.live !== false,
   size:SIZES.includes(saved.size) ? saved.size : 30,
   view:saved.view === '목록' ? '목록' : '블록',
   sort:SORTS.includes(saved.sort) ? saved.sort : '마감임박순',
   panel:window.innerWidth >= 768 ? (saved.panel ?? false) : false,
 };
-const savePrefs = () => store.set('prefs', { reg:[...st.reg], cat:[...st.cat], aud:[...st.aud], stt:[...st.stt], src:[...st.src], size:st.size, view:st.view, sort:st.sort, panel:st.panel, ops:st.ops, live:st.live });
+const savePrefs = () => store.set('prefs', { reg:[...st.reg], cat:[...st.cat], aud:[...st.aud], stt:[...st.stt], src:[...st.src], size:st.size, view:st.view, sort:st.sort, panel:st.panel, all:st.all, live:st.live });
 let marks = new Set(store.get('bm', []));
 const saveMarks = () => store.set('bm', [...marks]);
 
@@ -74,6 +74,19 @@ const sttOne = (p, f) => { const i = dlInfo(p);
   if (!i) return false;
   if (f === '진행 중') return i.s === '진행 중' || i.s === '마감 임박' || i.s === '상시';
   return i.s === f; };
+// ---------- 관련 적은 글 숨기기 ----------
+// 기본 화면에서만 숨긴다(데이터는 그대로). '전체 보기'를 켜거나 기관을 직접 고르면 다시 보인다.
+const KEEP = /강사|멘토|공방|공예|소잉|재봉|봉제|패션|업사이클|플리|마켓|셀러|AI/; // 이 말이 제목에 있으면 어느 기관이든 남긴다
+const LOW_SRC = new Set(['artmore-job','seoul-youth','gn-job','gn-jahwal','gn-welfare','gn-family','sb-lib','gb-lib','lll-eunpyeong','sb-childcare','gwangjin-arts','geumcheon-arts']);
+const isNoise = p => {
+  const t = p.title || '';
+  if (KEEP.test(t)) return false;
+  if (LOW_SRC.has(p.source) || p.category === '운영안내') return true;
+  if (/업무추진비|집행\s*(내역|현황)|수의계약|계약\s*내역/.test(t)) return true;
+  if (/합격|서류\s*(전형|심사)|면접|임용/.test(t) && /채용|기간제|공무원|임기제|직원|근로자|인력|요원/.test(t)) return true; // 직원 채용 결과
+  return p.category === '채용' && !/디지털|진로/.test(t);
+};
+const relevant = p => st.all || !isNoise(p);
 const badge = p => { const i = dlInfo(p); return i ? '<span class="dl ' + i.cls + '">' + esc(i.label) + '</span>' : ''; };
 // 카드 왼쪽 '마감 칸': D-day와 마감일(요일 포함)을 크게 보여 준다
 const rail = p => {
@@ -104,7 +117,8 @@ function cleanSum(s) {
 const conds = {
   reg: p => !st.reg.size || [...st.reg].some(r => regHas(p, r)),
   src: p => !st.src.size || st.src.has(p.sourceName),
-  cat: p => st.cat.size ? st.cat.has(p.category) : (st.ops || p.category !== '운영안내'), // 운영안내(휴관·이용 제한 등)는 기본으로 접는다
+  rel: p => st.bm || st.src.has(p.sourceName) || relevant(p),
+  cat: p => !st.cat.size || st.cat.has(p.category),
   aud: p => !st.aud.size || (p.audiences || []).some(a => st.aud.has(a)),
   stt: p => st.stt.size ? [...st.stt].some(f => sttOne(p, f)) : (!st.live || (dlInfo(p) || {}).s !== '마감'), // 상태를 따로 고르지 않으면 '신청 가능만'(마감 제외)이 적용된다
 };
@@ -125,11 +139,12 @@ function counts(key, values) {
 
 // ---------- 히어로 통계 ----------
 function renderStats() {
-  const open = posts.filter(p => ['진행 중','마감 임박','상시'].includes((dlInfo(p) || {}).s)).length;
-  const soon = posts.filter(p => (dlInfo(p) || {}).s === '마감 임박').length;
-  const fresh = posts.filter(isNew).length;
+  const shown = posts.filter(relevant);
+  const open = shown.filter(p => ['진행 중','마감 임박','상시'].includes((dlInfo(p) || {}).s)).length;
+  const soon = shown.filter(p => (dlInfo(p) || {}).s === '마감 임박').length;
+  const fresh = shown.filter(isNew).length;
   const tiles = [
-    ['all', '전체 공고', posts.length, ''],
+    ['all', '전체 공고', shown.length, ''],
     ['stt=진행 중', '모집·진행 중', open, 'ok'],
     ['stt=마감 임박', '마감 임박', soon, 'hot'],
     ['new', '새 글 (3일)', fresh, ''],
@@ -184,9 +199,9 @@ function regRow() {
     `<option value="서울" ${cur === '서울' ? 'selected' : ''}>서울 공통 (${c['서울']})</option>` + REG_ORDER.map(opt).join('') + '</select></label>';
 }
 function catTabs() {
-  const list = CATS.filter(v => v !== '운영안내' || st.ops || st.cat.has(v));
+  const list = CATS.filter(v => v !== '운영안내' || st.all || st.cat.has(v));
   const c = counts('cat', list);
-  const total = posts.filter(p => matches(p, 'cat') && (st.ops || p.category !== '운영안내')).length; // 전체 탭 숫자는 목록 건수와 같아야 한다
+  const total = posts.filter(p => matches(p, 'cat')).length; // 전체 탭 숫자는 목록 건수와 같아야 한다
   const none = !st.cat.size;
   $('cat').innerHTML = `<button class="tab ${none ? 'on' : ''}" data-k="cat" data-v="전체" data-single="1">전체<i>${total}</i></button>` +
     list.map(v => `<button class="tab ${st.cat.has(v) ? 'on' : ''} ${!st.cat.has(v) && !c[v] ? 'dim' : ''}" data-k="cat" data-v="${esc(v)}" data-single="1">${esc(v)}<i>${c[v]}</i></button>`).join('');
@@ -233,7 +248,7 @@ function renderFilters() {
 
 // ---------- 사이드바 ----------
 function renderSide() {
-  const soon = posts.filter(p => { const i = dlInfo(p); return i && p.deadline && i.rank >= 0 && i.rank < 10000; }).sort((a, b) => dlInfo(a).rank - dlInfo(b).rank).slice(0, 6);
+  const soon = posts.filter(relevant).filter(p => { const i = dlInfo(p); return i && p.deadline && i.rank >= 0 && i.rank < 10000; }).sort((a, b) => dlInfo(a).rank - dlInfo(b).rank).slice(0, 6);
   $('wSoon').innerHTML = soon.length ? soon.map(p => `<li><a href="${esc(p.url)}" target="_blank" rel="noopener"><div class="wm">${badge(p)}<span>${esc(p.sourceName)}</span></div><span class="wt">${esc(p.title)}</span></a></li>`).join('')
     : '<li><p class="none">마감이 임박한 공고가 없습니다.</p></li>';
   const c = {}; posts.forEach(p => c[p.sourceName] = (c[p.sourceName] || 0) + 1);
@@ -244,7 +259,7 @@ function renderSide() {
 
 // ---------- 목록 ----------
 function render() {
-  renderFilters(); navActive();
+  renderStats(); renderFilters(); navActive();
   let rows = posts.filter(p => matches(p));
   const byIdx = (arr, f) => arr.map((p, i) => [p, i]).sort((a, b) => f(a[0], b[0]) || a[1] - b[1]).map(x => x[0]);
   const dkey = p => p.date || (p.firstSeen || '').slice(0, 10);
@@ -255,10 +270,10 @@ function render() {
   if (st.page > pages) st.page = pages;
   const view = rows.slice((st.page - 1) * st.size, st.page * st.size);
   const liveOn = st.live && !st.stt.size;
-  $('count').innerHTML = '<strong>' + rows.length + '</strong>건' + (liveOn ? ' <span class="cnote">· 마감된 공고 제외</span>' : '') + (pages > 1 ? ' · ' + st.page + '/' + pages + '쪽' : '');
-  $('liveBox').innerHTML = `<label class="live"><input type="checkbox" id="liveChk" ${liveOn ? 'checked' : ''}> <span>마감 제외</span></label>`;
+  $('count').innerHTML = '<strong>' + rows.length + '</strong>건' + (liveOn ? ' <span class="cnote">· 마감된 공고 제외</span>' : '') + (st.all ? '' : ' <span class="cnote">· 관련 적은 글 숨김</span>') + (pages > 1 ? ' · ' + st.page + '/' + pages + '쪽' : '');
+  $('liveBox').innerHTML = `<label class="live"><input type="checkbox" id="liveChk" ${liveOn ? 'checked' : ''}> <span>마감 제외</span></label><label class="live"><input type="checkbox" id="allChk" ${st.all ? 'checked' : ''}> <span>전체 보기</span></label>`;
   $('sorts').innerHTML = '<label class="sel-wrap"><span class="sel-l">정렬</span><select id="sortSel" class="sel" aria-label="정렬 기준">' + SORTS.map(n => `<option value="${n}" ${st.sort === n ? 'selected' : ''}>${n}</option>`).join('') + '</select></label>';
-  $('opsBox').innerHTML = `<label class="ops"><input type="checkbox" id="opsChk" ${st.ops ? 'checked' : ''}> 운영안내(휴관·이용 제한 등)도 함께 보기</label>`;
+  $('opsBox').innerHTML = '<p class="reg-note">직원 채용·결과 공고, 휴관 안내 등 관련이 적은 글은 숨깁니다. 상단 \'전체 보기\'를 켜면 모두 보입니다.</p>';
   const pg = (n, label, dis, on) => `<button class="pg ${on ? 'on' : ''}" ${dis ? 'disabled' : ''} data-k="page" data-v="${n}">${label}</button>`;
   const nums = [];
   for (let i = 1; i <= pages; i++) if (i === 1 || i === pages || Math.abs(i - st.page) <= 2) nums.push(i);
@@ -326,7 +341,7 @@ document.addEventListener('click', e => {
   if (e.target.closest('#totop')) window.scrollTo({ top: 0, behavior: 'smooth' });
 });
 document.addEventListener('change', e => {
-  if (e.target.id === 'opsChk') { st.ops = e.target.checked; st.page = 1; savePrefs(); render(); }
+  if (e.target.id === 'allChk') { st.all = e.target.checked; st.page = 1; savePrefs(); render(); }
   if (e.target.id === 'regSel') { const v = e.target.value; if (v !== '__multi') { st.reg.clear(); if (v) st.reg.add(v); st.page = 1; savePrefs(); render(); } }
   if (e.target.id === 'liveChk') { st.live = e.target.checked; if (st.live) st.stt.clear(); st.page = 1; savePrefs(); render(); }
   if (e.target.id === 'sortSel') { st.sort = e.target.value; st.page = 1; savePrefs(); render(); }
@@ -345,6 +360,5 @@ window.addEventListener('hashchange', fromHash);
 const d = new Date(updatedAt), age = Math.floor((Date.now() - d) / 864e5);
 const fu = $('ftUpd'); if (fu) fu.textContent = '공고 데이터 마지막 갱신 ' + d.toLocaleString('ko-KR', { month:'numeric', day:'numeric', hour:'2-digit', minute:'2-digit' }) + (age >= 2 ? ' (' + age + '일 경과)' : '');
 
-renderStats();
 render();
 if (location.hash) fromHash();
