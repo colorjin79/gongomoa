@@ -1,6 +1,23 @@
 {
- "updatedAt": "2026-12-25T02:19:06.098Z",
+ "updatedAt": "2026-12-25T13:27:06.889Z",
  "posts": [
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "[(주)대성아트센터] [디큐브 링크아트센터] 하우스 안내원 모집 공고",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96266",
+   "date": "2026-12-25",
+   "region": "구로",
+   "deadline": "2027-01-03",
+   "firstSeen": "2026-12-25T13:27:06.889Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "(주)대성아트센터 채용. 근무지 서울 구로구 경인로 662 (신도림동, 디큐브시티). 경력무관. 시급 10,700원 ~ 11,000원. 마감…",
+   "ai": false,
+   "dl": null
+  },
   {
    "source": "sb-gu",
    "sourceName": "성북구청",
@@ -1529,6 +1546,57 @@
    ],
    "summary": "주식회사 공공도시 채용. 근무지 서울특별시 동대문구 서울시립대로 117. 경력무관. 연봉 26,900,000원 ~ 35,000,000원. 마감 원문…",
    "ai": false,
+   "dl": null
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "성북구보건소 건강돌봄센터 기간제 근로자 예비합격자(운동사) 최종합격 안내 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45735",
+   "date": "2026-12-24",
+   "region": "성북",
+   "firstSeen": "2026-12-25T13:27:06.889Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "어르신 건강주치의 사업기간제 근로자(간호사) 채용 (재)공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45731",
+   "date": "2026-12-24",
+   "region": "성북",
+   "firstSeen": "2026-12-25T13:27:06.889Z",
+   "category": "채용",
+   "audiences": [
+    "중장년·어르신"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": "2026-12-31",
+   "dl": null
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "서울형 키즈카페 서울 매력일자리 참여자 모집 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45716",
+   "date": "2026-12-24",
+   "region": "성북",
+   "firstSeen": "2026-12-25T13:27:06.889Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": "2027-01-08",
    "dl": null
   },
   {
@@ -3098,6 +3166,91 @@
    "dl": "closed"
   },
   {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "성북구 기간제근로자(2027년 성북구청 당직전담요원) 최종합격자 발표 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45713",
+   "date": "2026-12-23",
+   "region": "성북",
+   "firstSeen": "2026-12-25T13:27:06.889Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "성북탄소중립배움터 기간제근로자 채용 최종합격자 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45712",
+   "date": "2026-12-23",
+   "region": "성북",
+   "firstSeen": "2026-12-25T13:27:06.889Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "성북구 시간선택제임기제공무원(금연・금주 단속원) 면접심사 합격자 발표 및 임용등록 안내",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45705",
+   "date": "2026-12-23",
+   "region": "성북",
+   "firstSeen": "2026-12-25T13:27:06.889Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "2026년 놀이큐레이터(기간제근로자) 5차 채용 서류심사 합격자 발표",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45704",
+   "date": "2026-12-23",
+   "region": "성북",
+   "firstSeen": "2026-12-25T13:27:06.889Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "2027년도 성북구 공원녹지관리 분야 기간제근로자 채용 최종합격자 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45692",
+   "date": "2026-12-23",
+   "region": "성북",
+   "firstSeen": "2026-12-25T13:27:06.889Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
    "source": "sb-gu",
    "sourceName": "성북구청",
    "title": "2026학년도 겨울방학 성신여자대학교와 함께하는 원어민 영어캠프 수강생 모집 [12.23.(수) 오전 10:00 ~ 선착순 모집]",
@@ -4322,6 +4475,40 @@
    "ai": false,
    "deadline": null,
    "dl": null
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "성북구 보건소 농식품바우처사업 기간제근로자(영양사) 최종 합격자 발표",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45701",
+   "date": "2026-12-22",
+   "region": "성북",
+   "firstSeen": "2026-12-25T13:27:06.889Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "성북구 시간선택제임기제공무원(불법주정차 현장단속분야) 채용시험 최종합격자 발표",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45686",
+   "date": "2026-12-22",
+   "region": "성북",
+   "firstSeen": "2026-12-25T13:27:06.889Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
   },
   {
    "source": "p50-gdc",
