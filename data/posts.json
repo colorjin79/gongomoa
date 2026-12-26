@@ -1,6 +1,23 @@
 {
- "updatedAt": "2026-12-25T13:27:06.889Z",
+ "updatedAt": "2026-12-26T02:09:02.475Z",
  "posts": [
+  {
+   "source": "sb-gu",
+   "sourceName": "성북구청",
+   "title": "2027년 정미년 성북구 신년인사회 개최",
+   "url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586500&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+   "date": "2026-12-26",
+   "region": "성북",
+   "firstSeen": "2026-12-26T02:09:02.475Z",
+   "category": "행사·공연",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "성북구는 2027년 정미년 새해를 맞아 구민과 함께 희망을 나누고 구정 운영 방향과 미래 비전을 공유하는 「2027년 성북구 신년인사회」를 개최합니다.이번 신년인사회는 ‘살아보면 성북, 더 큰…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
   {
    "source": "artmore-job",
    "sourceName": "아트모아 채용",
@@ -1555,7 +1572,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45735",
    "date": "2026-12-24",
    "region": "성북",
-   "firstSeen": "2026-12-25T13:27:06.889Z",
+   "firstSeen": "2026-12-26T02:09:02.475Z",
    "category": "채용",
    "audiences": [
     "가족·다문화"
@@ -1572,7 +1589,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45731",
    "date": "2026-12-24",
    "region": "성북",
-   "firstSeen": "2026-12-25T13:27:06.889Z",
+   "firstSeen": "2026-12-26T02:09:02.475Z",
    "category": "채용",
    "audiences": [
     "중장년·어르신"
@@ -1589,7 +1606,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45716",
    "date": "2026-12-24",
    "region": "성북",
-   "firstSeen": "2026-12-25T13:27:06.889Z",
+   "firstSeen": "2026-12-26T02:09:02.475Z",
    "category": "프로그램",
    "audiences": [
     "시민 일반"
@@ -3172,7 +3189,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45713",
    "date": "2026-12-23",
    "region": "성북",
-   "firstSeen": "2026-12-25T13:27:06.889Z",
+   "firstSeen": "2026-12-26T02:09:02.475Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -3189,7 +3206,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45712",
    "date": "2026-12-23",
    "region": "성북",
-   "firstSeen": "2026-12-25T13:27:06.889Z",
+   "firstSeen": "2026-12-26T02:09:02.475Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -3206,7 +3223,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45705",
    "date": "2026-12-23",
    "region": "성북",
-   "firstSeen": "2026-12-25T13:27:06.889Z",
+   "firstSeen": "2026-12-26T02:09:02.475Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -3223,7 +3240,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45704",
    "date": "2026-12-23",
    "region": "성북",
-   "firstSeen": "2026-12-25T13:27:06.889Z",
+   "firstSeen": "2026-12-26T02:09:02.475Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -3240,7 +3257,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45692",
    "date": "2026-12-23",
    "region": "성북",
-   "firstSeen": "2026-12-25T13:27:06.889Z",
+   "firstSeen": "2026-12-26T02:09:02.475Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -4483,7 +4500,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45701",
    "date": "2026-12-22",
    "region": "성북",
-   "firstSeen": "2026-12-25T13:27:06.889Z",
+   "firstSeen": "2026-12-26T02:09:02.475Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -4500,7 +4517,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45686",
    "date": "2026-12-22",
    "region": "성북",
-   "firstSeen": "2026-12-25T13:27:06.889Z",
+   "firstSeen": "2026-12-26T02:09:02.475Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
