@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T01:18:46.424Z",
+ "updatedAt": "2026-12-27T12:56:36.864Z",
  "posts": [
   {
    "source": "sb-gu",
@@ -1685,13 +1685,30 @@
    "dl": null
   },
   {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "2026 노원구립여성합창단 신규단원 모집 최종 합격자 공고",
+   "url": "https://nowonarts.kr/channels/notice/posts/6546",
+   "date": "2026-12-24",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "채용",
+   "audiences": [
+    "여성"
+   ],
+   "summary": "공지사항 2026 노원구립여성합창단 신규단원 모집 최종 합격자 공고 2026.12.24 145 현재 URL 복사 블로그 바로가기 이전글 노원문화재단 하우스매니저 및 조명감독 인력 위촉 공고 다음글…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
    "source": "sb-gu-gosi",
    "sourceName": "성북구청",
    "title": "성북구보건소 건강돌봄센터 기간제 근로자 예비합격자(운동사) 최종합격 안내 공고",
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45735",
    "date": "2026-12-24",
    "region": "성북",
-   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "firstSeen": "2026-12-27T12:56:36.864Z",
    "category": "채용",
    "audiences": [
     "가족·다문화"
@@ -1708,7 +1725,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45731",
    "date": "2026-12-24",
    "region": "성북",
-   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "firstSeen": "2026-12-27T12:56:36.864Z",
    "category": "채용",
    "audiences": [
     "중장년·어르신"
@@ -1725,7 +1742,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45716",
    "date": "2026-12-24",
    "region": "성북",
-   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "firstSeen": "2026-12-27T12:56:36.864Z",
    "category": "프로그램",
    "audiences": [
     "시민 일반"
@@ -1734,23 +1751,6 @@
    "ai": false,
    "deadline": "2027-01-08",
    "dl": null
-  },
-  {
-   "source": "nowon-arts",
-   "sourceName": "노원문화재단",
-   "title": "2026 노원구립여성합창단 신규단원 모집 최종 합격자 공고",
-   "url": "https://nowonarts.kr/channels/notice/posts/6546",
-   "date": "2026-12-24",
-   "region": "노원",
-   "firstSeen": "2026-12-27T01:18:46.424Z",
-   "category": "채용",
-   "audiences": [
-    "여성"
-   ],
-   "summary": "공지사항 2026 노원구립여성합창단 신규단원 모집 최종 합격자 공고 2026.12.24 145 현재 URL 복사 블로그 바로가기 이전글 노원문화재단 하우스매니저 및 조명감독 인력 위촉 공고 다음글…",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
   },
   {
    "source": "sb-gu",
@@ -3319,91 +3319,6 @@
    "dl": "closed"
   },
   {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "성북구 기간제근로자(2027년 성북구청 당직전담요원) 최종합격자 발표 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45713",
-   "date": "2026-12-23",
-   "region": "성북",
-   "firstSeen": "2026-12-27T01:18:46.424Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "성북탄소중립배움터 기간제근로자 채용 최종합격자 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45712",
-   "date": "2026-12-23",
-   "region": "성북",
-   "firstSeen": "2026-12-27T01:18:46.424Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "성북구 시간선택제임기제공무원(금연・금주 단속원) 면접심사 합격자 발표 및 임용등록 안내",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45705",
-   "date": "2026-12-23",
-   "region": "성북",
-   "firstSeen": "2026-12-27T01:18:46.424Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "2026년 놀이큐레이터(기간제근로자) 5차 채용 서류심사 합격자 발표",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45704",
-   "date": "2026-12-23",
-   "region": "성북",
-   "firstSeen": "2026-12-27T01:18:46.424Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "2027년도 성북구 공원녹지관리 분야 기간제근로자 채용 최종합격자 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45692",
-   "date": "2026-12-23",
-   "region": "성북",
-   "firstSeen": "2026-12-27T01:18:46.424Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
    "source": "nowon-arts",
    "sourceName": "노원문화재단",
    "title": "2027년 노원문화재단 문화시설 상반기 정기대관 선정 결과안내",
@@ -3433,6 +3348,91 @@
     "아동·청소년"
    ],
    "summary": "공지사항 2026 노원구립청소년합창단 신규단원 모집 최종 합격자 공고 2026.12.23 189 현재 URL 복사 블로그 바로가기 이전글 2026 노원구립여성합창단 신규단원 모집 최종 합격자 공고…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "성북구 기간제근로자(2027년 성북구청 당직전담요원) 최종합격자 발표 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45713",
+   "date": "2026-12-23",
+   "region": "성북",
+   "firstSeen": "2026-12-27T12:56:36.864Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "성북탄소중립배움터 기간제근로자 채용 최종합격자 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45712",
+   "date": "2026-12-23",
+   "region": "성북",
+   "firstSeen": "2026-12-27T12:56:36.864Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "성북구 시간선택제임기제공무원(금연・금주 단속원) 면접심사 합격자 발표 및 임용등록 안내",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45705",
+   "date": "2026-12-23",
+   "region": "성북",
+   "firstSeen": "2026-12-27T12:56:36.864Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "2026년 놀이큐레이터(기간제근로자) 5차 채용 서류심사 합격자 발표",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45704",
+   "date": "2026-12-23",
+   "region": "성북",
+   "firstSeen": "2026-12-27T12:56:36.864Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-gu-gosi",
+   "sourceName": "성북구청",
+   "title": "2027년도 성북구 공원녹지관리 분야 기간제근로자 채용 최종합격자 공고",
+   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45692",
+   "date": "2026-12-23",
+   "region": "성북",
+   "firstSeen": "2026-12-27T12:56:36.864Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
    "ai": false,
    "deadline": null,
    "dl": "closed"
@@ -4670,7 +4670,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45701",
    "date": "2026-12-22",
    "region": "성북",
-   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "firstSeen": "2026-12-27T12:56:36.864Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -4687,7 +4687,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45686",
    "date": "2026-12-22",
    "region": "성북",
-   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "firstSeen": "2026-12-27T12:56:36.864Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
