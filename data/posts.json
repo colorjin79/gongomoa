@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T12:45:13.324Z",
+ "updatedAt": "2026-12-27T01:18:46.424Z",
  "posts": [
   {
    "source": "sb-gu",
@@ -118,6 +118,23 @@
    ],
    "summary": "국민일보 채용. 근무지 서울 종로구 대학로 112 (동숭동). 경력무관. 시급 10,700원 ~ 10,700원. 마감…",
    "ai": false,
+   "dl": null
+  },
+  {
+   "source": "gwangjin-gu",
+   "sourceName": "광진구청",
+   "title": "주간행사예정표(2026.12.28.~2027.1.3.)",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6639803&menuNo=200",
+   "date": "2026-12-26",
+   "region": "광진",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": "2027-01-03",
    "dl": null
   },
   {
@@ -1674,7 +1691,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45735",
    "date": "2026-12-24",
    "region": "성북",
-   "firstSeen": "2026-12-26T12:45:13.324Z",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
    "category": "채용",
    "audiences": [
     "가족·다문화"
@@ -1691,7 +1708,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45731",
    "date": "2026-12-24",
    "region": "성북",
-   "firstSeen": "2026-12-26T12:45:13.324Z",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
    "category": "채용",
    "audiences": [
     "중장년·어르신"
@@ -1708,7 +1725,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45716",
    "date": "2026-12-24",
    "region": "성북",
-   "firstSeen": "2026-12-26T12:45:13.324Z",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
    "category": "프로그램",
    "audiences": [
     "시민 일반"
@@ -1717,6 +1734,23 @@
    "ai": false,
    "deadline": "2027-01-08",
    "dl": null
+  },
+  {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "2026 노원구립여성합창단 신규단원 모집 최종 합격자 공고",
+   "url": "https://nowonarts.kr/channels/notice/posts/6546",
+   "date": "2026-12-24",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "채용",
+   "audiences": [
+    "여성"
+   ],
+   "summary": "공지사항 2026 노원구립여성합창단 신규단원 모집 최종 합격자 공고 2026.12.24 145 현재 URL 복사 블로그 바로가기 이전글 노원문화재단 하우스매니저 및 조명감독 인력 위촉 공고 다음글…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
   },
   {
    "source": "sb-gu",
@@ -3291,7 +3325,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45713",
    "date": "2026-12-23",
    "region": "성북",
-   "firstSeen": "2026-12-26T12:45:13.324Z",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -3308,7 +3342,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45712",
    "date": "2026-12-23",
    "region": "성북",
-   "firstSeen": "2026-12-26T12:45:13.324Z",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -3325,7 +3359,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45705",
    "date": "2026-12-23",
    "region": "성북",
-   "firstSeen": "2026-12-26T12:45:13.324Z",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -3342,7 +3376,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45704",
    "date": "2026-12-23",
    "region": "성북",
-   "firstSeen": "2026-12-26T12:45:13.324Z",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -3359,12 +3393,46 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45692",
    "date": "2026-12-23",
    "region": "성북",
-   "firstSeen": "2026-12-26T12:45:13.324Z",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
    ],
    "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "2027년 노원문화재단 문화시설 상반기 정기대관 선정 결과안내",
+   "url": "https://nowonarts.kr/channels/notice/posts/6544",
+   "date": "2026-12-23",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "입찰·대관",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "공지사항 2027년 노원문화재단 문화시설 상반기 정기대관 선정 결과안내 2026.12.23 218 현재 URL 복사 블로그 바로가기 이전글 2026 노원구립청소년합창단 신규단원 모집 최종 합격자…",
+   "ai": false,
+   "deadline": "2026-12-31",
+   "dl": "closed"
+  },
+  {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "2026 노원구립청소년합창단 신규단원 모집 최종 합격자 공고",
+   "url": "https://nowonarts.kr/channels/notice/posts/6545",
+   "date": "2026-12-23",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "채용",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "공지사항 2026 노원구립청소년합창단 신규단원 모집 최종 합격자 공고 2026.12.23 189 현재 URL 복사 블로그 바로가기 이전글 2026 노원구립여성합창단 신규단원 모집 최종 합격자 공고…",
    "ai": false,
    "deadline": null,
    "dl": "closed"
@@ -4602,7 +4670,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45701",
    "date": "2026-12-22",
    "region": "성북",
-   "firstSeen": "2026-12-26T12:45:13.324Z",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -4619,7 +4687,7 @@
    "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45686",
    "date": "2026-12-22",
    "region": "성북",
-   "firstSeen": "2026-12-26T12:45:13.324Z",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
    "category": "채용",
    "audiences": [
     "시민 일반"
@@ -6022,6 +6090,23 @@
    "ai": false,
    "deadline": "2026-12-27",
    "dl": null
+  },
+  {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "2026년 13차 노원문화재단 도서관기획실 기간제근로자 최종 합격자 공고",
+   "url": "https://nowonarts.kr/channels/job/posts/6541",
+   "date": "2026-12-21",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "채용공고 2026년 13차 노원문화재단 도서관기획실 기간제근로자 최종 합격자 공고 2026.12.21 553 현재 URL 복사 블로그…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
   },
   {
    "source": "artmore-job",
@@ -7689,6 +7774,23 @@
    "ai": false,
    "deadline": null,
    "dl": null
+  },
+  {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "2026년 제10차 공개채용 공고 서류심사 합격자 및 면접심사 안내",
+   "url": "https://nowonarts.kr/channels/job/posts/6540",
+   "date": "2026-12-18",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "채용공고 2026년 제10차 공개채용 공고 서류심사 합격자 및 면접심사 안내 2026.12.18 1,415 현재 URL 복사 블로그 바로가기 2026년 제10차 공개채용 바로가기 이전글 2026년…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
   },
   {
    "source": "gn-job",
@@ -11363,6 +11465,23 @@
    "ai": false,
    "deadline": null,
    "dl": null
+  },
+  {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "2026년 13차 노원문화재단 도서관기획실 기간제 서류전형합격자 및 면접전형 공고",
+   "url": "https://nowonarts.kr/channels/job/posts/6539",
+   "date": "2026-12-15",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "채용공고 2026년 13차 노원문화재단 도서관기획실 기간제 서류전형합격자 및 면접전형 공고 2026.12.15 1,632 현재 URL 복사 블로그…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
   },
   {
    "source": "sb-gu",
@@ -16787,6 +16906,40 @@
    "summary": "",
    "ai": false,
    "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "2026년 고객만족도 조사 안내(~ 12/31)",
+   "url": "https://nowonarts.kr/channels/notice/posts/6538",
+   "date": "2026-12-09",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "공지사항 2026년 고객만족도 조사 안내(~ 12/31) 2026.12.09 39,577 현재 URL 복사 블로그 바로가기 노원문화재단 고객만족도 조사 참여 ☞ 개인고객용 ☞ 단체고객용 이전글…",
+   "ai": false,
+   "deadline": "2026-12-31",
+   "dl": null
+  },
+  {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "2027년 노원문화재단 문화시설 상반기 정기대관 공고",
+   "url": "https://nowonarts.kr/channels/notice/posts/6537",
+   "date": "2026-12-09",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "입찰·대관",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "공지사항 2027년 노원문화재단 문화시설 상반기 정기대관 공고 2026.12.09 2,289 현재 URL 복사 블로그…",
+   "ai": false,
+   "deadline": "2026-12-16",
    "dl": null
   },
   {
@@ -22964,6 +23117,23 @@
    "dl": null
   },
   {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "2026년 제10차 공개채용 공고",
+   "url": "https://nowonarts.kr/channels/job/posts/6532",
+   "date": "2026-12-02",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "채용공고 2026년 제10차 공개채용 공고 2026.12.02 7,238 현재 URL 복사 블로그 바로가기 2026년 제10차 공개채용…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gn-job",
    "sourceName": "강남구일자리통합지원센터",
    "title": "서울특별시 강남구 시간선택제임기제공무원(마급) 채용 공고",
@@ -24728,6 +24898,23 @@
     "시민 일반"
    ],
    "summary": "접수 방법 상세 안내 : 서대문구평생학습포털평생학습포털 사용법: 서대문구평생학습포털접수 하러 가기:…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "2026년 13차 노원문화재단 도서관기획실 채용 공고 [기간제-장애인전형]",
+   "url": "https://nowonarts.kr/channels/job/posts/6531",
+   "date": "2026-12-01",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "채용공고 2026년 13차 노원문화재단 도서관기획실 채용 공고 2026.12.01 2,760 현재 URL 복사 블로그 바로가기 ☞…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -29755,6 +29942,23 @@
    "dl": null
   },
   {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "2026년 12차 노원문화재단 도서관기획실 직원 채용 최종 합격자 공고[대체계약직-사서]",
+   "url": "https://nowonarts.kr/channels/job/posts/6527",
+   "date": "2026-11-26",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "채용공고 2026년 12차 노원문화재단 도서관기획실 직원 채용 최종 합격자 공고 2026.11.26 2,353 현재 URL 복사 블로그…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
    "source": "gn-job",
    "sourceName": "강남구일자리통합지원센터",
    "title": "2027년 강남구 아동복지교사 공개 채용 최종합격자 발표",
@@ -31252,6 +31456,41 @@
    "ai": false,
    "deadline": null,
    "dl": null
+  },
+  {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "2027 상반기 노원문화재단 공연장 [노원문화예술회관/노원어린이극장] 정기대관 공고",
+   "url": "https://nowonarts.kr/channels/notice/posts/6526",
+   "date": "2026-11-25",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "입찰·대관",
+   "audiences": [
+    "아동·청소년",
+    "예술인·단체"
+   ],
+   "summary": "공지사항 2027 상반기 노원문화재단 공연장 정기대관 공고 2026.11.25 2,856 현재 URL 복사 블로그 바로가기 ○2027 상반기(1~6월) 공연장 정기대관 추가 접수 불가/일정…",
+   "ai": false,
+   "deadline": "2026-12-16",
+   "dl": null
+  },
+  {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "2026년 11차 노원문화재단 도서관기획실 기간제근로자 최종 합격자 공고",
+   "url": "https://nowonarts.kr/channels/job/posts/6525",
+   "date": "2026-11-25",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "채용공고 2026년 11차 노원문화재단 도서관기획실 기간제근로자 최종 합격자 공고 2026.11.25 2,449 현재 URL 복사 블로그…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
   },
   {
    "source": "gn-job",
@@ -36429,6 +36668,23 @@
    "dl": null
   },
   {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "2026년 12차 노원문화재단 도서관기획실 대체계약직(사서) 서류전형합격자 및 면접전형 공고",
+   "url": "https://nowonarts.kr/channels/job/posts/6523",
+   "date": "2026-11-19",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "채용공고 2026년 12차 노원문화재단 도서관기획실 대체계약직(사서) 서류전형합격자 및 면접전형 공고 2026.11.19 2,774 현재 URL 복사 블로그…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
    "source": "sb-gu",
    "sourceName": "성북구청",
    "title": "성북구 노인의집(노인공동생활주택) 지원 사업",
@@ -38947,6 +39203,23 @@
    "dl": null
   },
   {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "2026년 11차 노원문화재단 도서관기획실 기간제 서류전형합격자 및 면접전형 공고",
+   "url": "https://nowonarts.kr/channels/job/posts/6521",
+   "date": "2026-11-13",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "채용공고 2026년 11차 노원문화재단 도서관기획실 기간제 서류전형합격자 및 면접전형 공고 2026.11.13 3,364 현재 URL 복사 블로그…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
    "source": "sb-lib",
    "sourceName": "성북구립도서관",
    "title": "[공지] 성북라운지 휴실 안내(11/17,화)",
@@ -39575,6 +39848,23 @@
    "ai": false,
    "deadline": "2026-11-30",
    "dl": null
+  },
+  {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "2026년 제9차 공개채용 최종합격자 공고",
+   "url": "https://nowonarts.kr/channels/job/posts/6520",
+   "date": "2026-11-12",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "채용공고 2026년 제9차 공개채용 최종합격자 공고 2026.11.12 2,652 현재 URL 복사 블로그 바로가기 2026년 제9차 공개채용 최종합격자 공고 이전글 2026년 11차 노원문화재단…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
   },
   {
    "source": "sb-lib",
@@ -40950,6 +41240,23 @@
     "예술인·단체"
    ],
    "summary": "○ 상 품 명: 예술현장 안심공제 ○ 가입대상: 공연·전시 등을 기획·운영하는 예술사업자 ○ 상품구성 1) 예술인 상해: 출연진 및 스태프의 상해·질병 보장 2) 행사주최자 배상책임: 관객…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "[도서관기획실] 외부 서비스 침해사고에 따른 개인정보 유출 가능성 안내",
+   "url": "https://nowonarts.kr/channels/notice/posts/6515",
+   "date": "2026-11-06",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "공지사항 외부 서비스 침해사고에 따른 개인정보 유출 가능성 안내 2026.11.06 965 현재 URL 복사 블로그 바로가기 이전글 2026 노원구립여성합창단 신규단원 모집 공고 다음글 노원…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -42829,6 +43136,23 @@
    "dl": null
   },
   {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "[모집] 노원 전문예술인 AI 실무 특강 참여자 모집",
+   "url": "https://nowonarts.kr/channels/notice/posts/6492",
+   "date": "2026-10-26",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "프로그램",
+   "audiences": [
+    "예술인·단체"
+   ],
+   "summary": "공지사항 노원 전문예술인 AI 실무 특강 참여자 모집 2026.10.26 3,202 현재 URL 복사 블로그 바로가기 참가신청바로가기>>>>>>>https://naver.me/GjycMPA5…",
+   "ai": false,
+   "deadline": "2026-11-05",
+   "dl": null
+  },
+  {
    "source": "gb-family",
    "sourceName": "강북구가족센터",
    "title": "(제2026-02-011호) 2026년 강북구가족센터 다문화가족 자녀 기초학습 한국어 강사 채용 공고",
@@ -44207,6 +44531,23 @@
    "dl": null
   },
   {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "[2026 노원달빛산책] 우천으로 인한 주말 공연 취소(10. 18. 일)",
+   "url": "https://nowonarts.kr/channels/notice/posts/6488",
+   "date": "2026-10-18",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "행사·공연",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "공지사항 우천으로 인한 주말 공연 취소(10. 18. 일) 2026.10.18 1,304 현재 URL 복사 블로그 바로가기 금일 노원 당현마루에서 예정된 주말 공연(국악축제)는 우천으로 인해…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "jinro-seodaemun",
    "sourceName": "서대문진로직업체험지원센터 바람",
    "title": "[구인] [긴급] 홍은청소년문화의집 [정규직] 채용 공고 2026.10.17",
@@ -44547,6 +44888,23 @@
    "dl": null
   },
   {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "2026년 지역문화행사 지원사업(전시분야) 운영단체 공모 심사 결과 발표",
+   "url": "https://nowonarts.kr/channels/notice/posts/6484",
+   "date": "2026-10-14",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "공지사항 2026년 지역문화행사 지원사업(전시분야) 운영단체 공모 심사 결과 발표 2026.10.14 2,877 현재 URL 복사 블로그 바로가기 이전글 우천으로 인한 주말 공연 취소(10.…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
    "source": "gb-family",
    "sourceName": "강북구가족센터",
    "title": "[홍보] 도봉문화재단 ‘도봉의 문화를 잇다 - 도문잇’ 안내",
@@ -44699,6 +45057,23 @@
    "ai": false,
    "deadline": null,
    "dl": null
+  },
+  {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "「2026 찾아가는 문화예술나눔 ‘돗자리 영화제’」 운영단체 선정 결과 안내",
+   "url": "https://nowonarts.kr/channels/notice/posts/6483",
+   "date": "2026-10-13",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "예술인·단체"
+   ],
+   "summary": "공지사항 「2026 찾아가는 문화예술나눔 ‘돗자리 영화제’」 운영단체 선정 결과 안내 2026.10.13 1,234 현재 URL 복사 블로그…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
   },
   {
    "source": "seoul-youth",
@@ -45240,6 +45615,23 @@
     "시민 일반"
    ],
    "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "노원문화재단 운영시설 한글날 운영 및 휴관 안내",
+   "url": "https://nowonarts.kr/channels/notice/posts/6478",
+   "date": "2026-10-08",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "운영안내",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "공지사항 노원문화재단 운영시설 한글날 운영 및 휴관 안내 2026.10.08 1,190 현재 URL 복사 블로그 바로가기 이전글 「2026 찾아가는 문화예술나눔 ‘돗자리 영화제’」 운영단체 선정…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -50436,6 +50828,23 @@
    "dl": null
   },
   {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "공공기관 사칭 범죄 주의 (노원문화재단 직원 사칭 등)",
+   "url": "https://nowonarts.kr/channels/notice/posts/6332",
+   "date": "2026-04-08",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "운영안내",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "공지사항 공공기관 사칭 범죄 주의 (노원문화재단 직원 사칭 등) 2026.04.08 5,926 현재 URL 복사 블로그…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "lll-seongdong",
    "sourceName": "성동구평생학습관",
    "title": "성동구평생학습관 [2026년 2분기 정기강좌 수강생 모집]",
@@ -52193,6 +52602,23 @@
    "dl": null
   },
   {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "노원문화지도 등록 안내 (예술인·단체, 노원행사, 노원문화공간)",
+   "url": "https://nowonarts.kr/channels/notice/posts/5109",
+   "date": "2025-02-14",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "기타",
+   "audiences": [
+    "예술인·단체"
+   ],
+   "summary": "공지사항 노원문화지도 등록 안내 (예술인·단체, 노원행사, 노원문화공간) 2025.02.14 54,641 현재 URL 복사 블로그 바로가기 노원문화지도 바로가기(클릭) ※필독※ 노원문화지도…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gn-yeoksam",
    "sourceName": "역삼청소년센터",
    "title": "2026년 8월 프로그램 방문/온라인 접수 안내 및 유의사항",
@@ -52648,6 +53074,23 @@
     "예술인·단체"
    ],
    "summary": "공지사항 노원문화예술회관 유료회원 신규가입 중단 안내 2023.08.29 110,322 현재 URL 복사 블로그 바로가기 안녕하세요, 노원문화재단입니다.현재 운영 중인 노원문화예술회관 멤버십…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "nowon-arts",
+   "sourceName": "노원문화재단",
+   "title": "노원문화예술회관 유료회원 신규가입 중단 안내",
+   "url": "https://nowonarts.kr/channels/notice/posts/4919",
+   "date": "2023-08-29",
+   "region": "노원",
+   "firstSeen": "2026-12-27T01:18:46.424Z",
+   "category": "기타",
+   "audiences": [
+    "예술인·단체"
+   ],
+   "summary": "공지사항 노원문화예술회관 유료회원 신규가입 중단 안내 2023.08.29 110,824 현재 URL 복사 블로그 바로가기 안녕하세요, 노원문화재단입니다.현재 운영 중인 노원문화예술회관 멤버십…",
    "ai": false,
    "deadline": null,
    "dl": null
