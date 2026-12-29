@@ -45,7 +45,12 @@ function extractBody(html, selectors) {
 
 const db = fs.existsSync(DB) ? JSON.parse(fs.readFileSync(DB, 'utf8')) : { posts: [] };
 const known = new Map(db.posts.map((p) => [p.url, { body: '', ...p }]));
-for (const [url, p] of known) if (classify(p).category === '행정공고' || url.includes('selectEminwonView.do?key=6977')) known.delete(url); // 고시공고 게시판 글 포함 // 이미 담긴 행정공고도 제거
+// 이미 담긴 행정공고·고시공고 게시판 글 제거. 일부 기관만 수집할 때(--only)는 다시 채울 수 없으므로 다른 기관 글은 건드리지 않는다
+for (const [url, p] of known) {
+  if (ONLY.length && !ONLY.includes(p.source)) continue;
+  // 채용공고 수집기(sb-gu-gosi)도 같은 주소 형식을 쓰므로 제외한다. 지우면 수집 때마다 '새 글'이 된다
+  if (classify(p).category === '행정공고' || (url.includes('selectEminwonView.do?key=6977') && p.source !== 'sb-gu-gosi')) known.delete(url);
+}
 const now = new Date().toISOString();
 
 for (const src of SOURCES) {
