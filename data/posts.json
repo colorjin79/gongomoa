@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T04:10:05.445Z",
+ "updatedAt": "2026-12-29T09:50:36.431Z",
  "posts": [
   {
    "source": "gn-job",
@@ -324,6 +324,281 @@
    "ai": false,
    "deadline": null,
    "dl": null
+  },
+  {
+   "source": "sb-lib",
+   "sourceName": "성북구립도서관",
+   "title": "[운영일정]아리랑도서관 1월 휴관일 및 행사일정 안내",
+   "url": "https://www.sblib.seoul.kr/library/menu/10038/bbs/20001/bbsArticleDetail.do?bbsArticleIdx=259185",
+   "date": "2026-12-29",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "운영안내",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sb-lib",
+   "sourceName": "성북구립도서관",
+   "title": "[안내] 글빛도서관 운영시간 연장(1/19~) 및 자율수령존 운영(1/5~)",
+   "url": "https://www.sblib.seoul.kr/library/menu/10038/bbs/20001/bbsArticleDetail.do?bbsArticleIdx=259184",
+   "date": "2026-12-29",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "운영안내",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "안녕하세요, 글빛도서관입니다. 2027년 새로워지는 글빛도서관을 소개드립니다. \"시간은 넉넉하게, 책은 편리하게\" -1월 5일(화)부터: 자율수령존 운영 -1월 19일(화)부터: 평일 운영시간…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sb-lib",
+   "sourceName": "성북구립도서관",
+   "title": "[안내] 청수도서관 1월 운영",
+   "url": "https://www.sblib.seoul.kr/library/menu/10038/bbs/20001/bbsArticleDetail.do?bbsArticleIdx=259183",
+   "date": "2026-12-29",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "· 법정공휴일: 1/1(신정) · 정기휴관일: 1/4, 1/11, 1/18, 1/25 매주 월요일 · 운 영 시 간: 화요일~일요일 9:00~18:00 ※ 휴관일에 도서반납 시 1층 입구…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sb-lib",
+   "sourceName": "성북구립도서관",
+   "title": "[안내] 월곡꿈그림도서관 2027년 1월 휴관일 안내",
+   "url": "https://www.sblib.seoul.kr/library/menu/10038/bbs/20001/bbsArticleDetail.do?bbsArticleIdx=259181",
+   "date": "2026-12-29",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "운영안내",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "<월곡꿈그림도서관 2027년 1월 휴관일 안내> - 1월 1일 (금): 신정(공휴일) - 1월 4일 (월): 정기휴관일 - 1월 11일 (월): 정기휴관일 - 1월 18일 (월): 정기휴관일 -…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sbgb-edu",
+   "sourceName": "성북강북교육지원청",
+   "title": "(~1.12.)부정당업자 입찰참가자격 제한 처분 사전통지(청문실시통지) 공시송달 공고",
+   "url": "http://sbgbedu.sen.go.kr/CMS/admininfo/admininfo06/admininfo0601/admininfo060101/1361919_2938.html",
+   "date": "2026-12-29",
+   "region": "성북·강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "입찰·대관",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "서울특별시교육청의 공시송달 공고 게시 협조 요청에 따라 다음과 같이 게시합니다. 1. 공고명: 부정당업자 입찰참가자격 제한 처분 사전통지(청문실시통지) 공시송달 공고 2. 공고내용: 참조 3.…",
+   "ai": false,
+   "deadline": "2027-01-12",
+   "dl": null
+  },
+  {
+   "source": "sbgb-edu",
+   "sourceName": "성북강북교육지원청",
+   "title": "(재공고)2027 지역연계 교육프로그램 공모 안내",
+   "url": "http://sbgbedu.sen.go.kr/CMS/admininfo/admininfo04/admininfo0401/admininfo040101/1361908_2909.html",
+   "date": "2026-12-29",
+   "region": "성북·강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "2027 성북강북교육협력특화지구 지역연계 교육프로그램 공모사업 공고 ■ 공모기간 : 2026. 12. 23.(수) ~ 12. 30.(수) - 공모 선정 결과 발표: 2027. 2. 15.(월) ~…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-family",
+   "sourceName": "강북구가족센터",
+   "title": "(제2027-02-004호) 2027년 강북구가족센터 이중언어학습지원사업 이중언어강사 채용 공고",
+   "url": "https://gangbuk.familynet.or.kr/center/lay1/bbs/S295T311C313/A/7/view.do?article_seq=275897",
+   "date": "2026-12-29",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "강사모집",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "처음으로 로그인 회원가입(sign up) 통합검색 알림공간 알림공간 알림공간 공지사항 채용공고 사진게시판 센터소개 센터소개 센터소개 인사말 센터연혁 사업소개 공동육아나눔터 조직/구성원 오시는길…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-family",
+   "sourceName": "강북구가족센터",
+   "title": "(제2027-02-002호) 2026년 강북구가족센터 다문화가족 자녀 기초학습 강사 채용 서류전형 결과공고",
+   "url": "https://gangbuk.familynet.or.kr/center/lay1/bbs/S295T311C313/A/7/view.do?article_seq=275840",
+   "date": "2026-12-29",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "강사모집",
+   "audiences": [
+    "아동·청소년",
+    "가족·다문화"
+   ],
+   "summary": "안 녕하세요. 강북구가족센터입니다.2027년 강북구가족센터 다문화가족 자녀 기초학습 강사 채용(제2027-02-002호)에 대한 서류전형 합격결과를 안내드립니다. 1. 다문화가족 자녀 강사…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "2026년 16차 성북구 가족센터 직원 채용 공고",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275978",
+   "date": "2026-12-29",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "[서울중구가족센터] 직원 채용 1차 서류 전형 결과 공지",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275974",
+   "date": "2026-12-29",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "[동작구 가족센터] 가족사업2팀 육아휴직 대체인력 긴급채용공고 서류전형결과(제2026-025호)",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275950",
+   "date": "2026-12-29",
+   "region": "동작",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "서초구가족센터 계약직 팀원 합격자 공고",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275919",
+   "date": "2026-12-29",
+   "region": "서초",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "송파구가족센터 직원 채용 재공고",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275909",
+   "date": "2026-12-29",
+   "region": "송파",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "(제2027-02-004호) 2027년 강북구가족센터 이중언어학습지원사업 이중언어강사 채용 공고",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275897",
+   "date": "2026-12-29",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "광진구가족센터 다문화가족 자녀 지원 사업 전담인력 채용 연장 공고 최종 합격자 결과 발표",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275847",
+   "date": "2026-12-29",
+   "region": "광진",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "아동·청소년",
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "(제2027-02-002호) 2026년 강북구가족센터 다문화가족 자녀 기초학습 강사 채용 서류전형 결과공고",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275840",
+   "date": "2026-12-29",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "아동·청소년",
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
   },
   {
    "source": "seoul-youth",
@@ -1757,40 +2032,6 @@
    "dl": null
   },
   {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "성북구 축구 및 풋살교실 지도자 모집 서류심사 결과 및 면접시험 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45750",
-   "date": "2026-12-28",
-   "region": "성북",
-   "firstSeen": "2026-12-29T04:10:05.445Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": null
-  },
-  {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "구조 및 응급처치 교육사업 기간제근로자(응급구조사) 채용 최종합격자 발표",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45743",
-   "date": "2026-12-28",
-   "region": "성북",
-   "firstSeen": "2026-12-29T04:10:05.445Z",
-   "category": "채용",
-   "audiences": [
-    "시민 일반"
-   ],
-   "summary": "",
-   "ai": false,
-   "deadline": null,
-   "dl": "closed"
-  },
-  {
    "source": "lll-gangdong",
    "sourceName": "강동구 평생학습관",
    "title": "강동구평생학습관 「평생학습동아리」 정비 대상 공고",
@@ -1803,6 +2044,261 @@
     "시민 일반"
    ],
    "summary": "강동구 평생학습관 공지. 강동구평생학습관 「평생학습동아리」 정비 대상…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sbgb-edu",
+   "sourceName": "성북강북교육지원청",
+   "title": "2026년 지방공무원 채용 최종응시현황(2026. 12. 28. 13시(최종) 기준)",
+   "url": "http://sbgbedu.sen.go.kr/CMS/admininfo/admininfo8/admininfo9011/admininfo90114/1361893_9579.html",
+   "date": "2026-12-28",
+   "region": "성북·강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "* 2027년 지방공무원 채용 응시원서 접수현황을 붙임과 같이 알려드립니다. -기준일시: 2026. 12. 28. 13시(최종) - 문의처: 서울성북강북교육지원청 학교통합지원과 통합지원 2팀…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sbgb-edu",
+   "sourceName": "성북강북교육지원청",
+   "title": "2026년 지방공무원 채용 중간응시현황(2026. 12. 25. 13시(중간) 기준)",
+   "url": "http://sbgbedu.sen.go.kr/CMS/admininfo/admininfo8/admininfo9011/admininfo90114/1361858_9579.html",
+   "date": "2026-12-28",
+   "region": "성북·강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "* 2027년 지방공무원 채용 응시원서 접수현황을 붙임과 같이 알려드립니다. -기준일시: 2026. 12. 25. 13시(중간) - 문의처: 서울성북강북교육지원청 학교통합지원과 통합지원 2팀…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-family",
+   "sourceName": "강북구가족센터",
+   "title": "2026년 강북구가족센터 4차 정기노사협의회 결과 보고",
+   "url": "https://gangbuk.familynet.or.kr/center/lay1/bbs/S295T311C312/A/6/view.do?article_seq=275637",
+   "date": "2026-12-28",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "강북구가족센터에서2026년 4차 정기노사협의회를 진행하였음을…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-family",
+   "sourceName": "강북구가족센터",
+   "title": "(제2026-01-013호) 2026년 강북구가족센터 직원 채용 서류전형 결과",
+   "url": "https://gangbuk.familynet.or.kr/center/lay1/bbs/S295T311C313/A/7/view.do?article_seq=275772",
+   "date": "2026-12-28",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "​안녕하세요. 강북구가족센터입니다.2026년 강북구가족센터 직원채용(제2026-01-0013호)에 대한 서류전형 합격결과를 안내드립니다. 1. 가족사업(월-금/팀원) 연번성명휴대전화…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-yongsan",
+   "sourceName": "용산구교육종합포털",
+   "title": "2027년 용산구 원어민 외국어교실 수강생 모집",
+   "url": "https://yedu.yongsan.go.kr/pms/board/detail.do?boardidn=1024&decorator=user27EdTotal&menucdv=04010000&boardseqn=1249&sitecdv=S0000500&mode=detail1&budget=03&currentPage=0",
+   "date": "2026-12-28",
+   "region": "용산",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "(제2026-01-013호) 2026년 강북구가족센터 직원 채용 서류전형 결과",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275772",
+   "date": "2026-12-28",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "도봉구가족센터 공동육아나눔터 시간제 보조인력 1차 서류전형 합격결과",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275738",
+   "date": "2026-12-28",
+   "region": "도봉",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "노원구가족센터 직원(기본사업 선임팀원, 진로설계지원사업 선임팀원) 채용 공고",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275730",
+   "date": "2026-12-28",
+   "region": "노원",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "도봉구가족센터 직원 채용 1차 서류전형 합격결과",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275725",
+   "date": "2026-12-28",
+   "region": "도봉",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "노원구가족센터 직원(기본사업 선임팀원, 취약·위기가족지원사업 상담사, 진로설계지원사업 선임팀원) 1차 합격자 결과발표",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275703",
+   "date": "2026-12-28",
+   "region": "노원",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "성동구가족센터 직원채용 공고(운영지원 팀원)",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275673",
+   "date": "2026-12-28",
+   "region": "성동",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "[공고 제 2026-12호] 마포구가족센터 서류전형 합격자 발표",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275669",
+   "date": "2026-12-28",
+   "region": "마포",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "2026년 15차 성북구가족센터 직원 채용 서류전형 합격자 발표",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275635",
+   "date": "2026-12-28",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "2026년 14차 성북구가족센터 직원 채용 서류전형 합격자 발표",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275634",
+   "date": "2026-12-28",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sb-lib",
+   "sourceName": "성북구립도서관",
+   "title": "[공지] 해오름도서관 2027년 1월 운영 안내",
+   "url": "https://www.sblib.seoul.kr/library/menu/10038/bbs/20001/bbsArticleDetail.do?bbsArticleIdx=259175",
+   "date": "2026-12-27",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "■ 해오름도서관 2027년 1월 운영 안내 - 정기휴관일: 4(월), 11(월), 18(월), 25(월) - 법정공휴일: 1(금) 신정 - 매주 월요일은 정기휴관일입니다. - 그 외 도서관 쉬는…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -3559,13 +4055,115 @@
    "dl": null
   },
   {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "성북구보건소 건강돌봄센터 기간제 근로자 예비합격자(운동사) 최종합격 안내 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45735",
+   "source": "sb-lib",
+   "sourceName": "성북구립도서관",
+   "title": "[안내] <달마다 책장 12월> 신착도서 도착(2차)",
+   "url": "https://www.sblib.seoul.kr/library/menu/10038/bbs/20001/bbsArticleDetail.do?bbsArticleIdx=259171",
    "date": "2026-12-24",
    "region": "성북",
-   "firstSeen": "2026-12-29T04:10:05.445Z",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "운영안내",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "12/24(목) 오전 11시, 2026년 12월 2차 신착도서가 배가됩니다. 신착도서는 각 자료실의 <달마다 책장> 서가에 비치됩니다~ 신착도서 목록은…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sbgb-edu",
+   "sourceName": "성북강북교육지원청",
+   "title": "(4차) 2027.3.1.자 성북강북교육지원청 중학교 교사 전보 전입 예정 교사 수 안내",
+   "url": "http://sbgbedu.sen.go.kr/CMS/admininfo/admininfo02/admininfo0201/admininfo020101/1361826_2828.html",
+   "date": "2026-12-24",
+   "region": "성북·강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "(4차) 2027.3.1.자 성북강북교육지원청 중학교 교사 전보 전입 예정 교사 수를 붙임과 같이 안내합니다. 가. 일시: 2026. 12. 28.(월) 17:00 나. 내용: 2027.3.1.자…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-family",
+   "sourceName": "강북구가족센터",
+   "title": "2027년 강북구가족센터(1인가구지원센터) 및 아이돌봄지원사업 세입세출예산서 공고",
+   "url": "https://gangbuk.familynet.or.kr/center/lay1/bbs/S295T311C312/A/6/view.do?article_seq=275453",
+   "date": "2026-12-24",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "사회복지법인 및 사회복지시설 재무․회계규칙 제10조(예산의 편성 및 결정절차) 4항의 규정에 의거, 강북구가족센터(1인가구지원센터) 및 아이돌봄지원사업 2027년 세입·세출 예산서를 아래와 같이…",
+   "ai": false,
+   "deadline": "2027-01-13",
+   "dl": null
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "[서울중구가족센터] 한국어교육 강사 채용 공고",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275525",
+   "date": "2026-12-24",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "2026년 금천구가족센터 직원 채용 재공고(1인가구지원사업 외)",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275522",
+   "date": "2026-12-24",
+   "region": "금천",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "[서울중구] 2027년 서울 중구 1차 아이돌봄사 모집",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275512",
+   "date": "2026-12-24",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "[서울중구] 2026년 서울 중구 10차 아이돌봄사 면접 전형 결과 공지",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275510",
+   "date": "2026-12-24",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
    "category": "채용",
    "audiences": [
     "가족·다문화"
@@ -3576,37 +4174,108 @@
    "dl": "closed"
   },
   {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "어르신 건강주치의 사업기간제 근로자(간호사) 채용 (재)공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45731",
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "양천구가족센터 직원채용(제2026-05호) 최종합격자 공고",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275507",
    "date": "2026-12-24",
-   "region": "성북",
-   "firstSeen": "2026-12-29T04:10:05.445Z",
+   "region": "양천",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
    "category": "채용",
    "audiences": [
-    "중장년·어르신"
+    "가족·다문화"
    ],
    "summary": "",
    "ai": false,
-   "deadline": "2026-12-31",
-   "dl": null
+   "deadline": null,
+   "dl": "closed"
   },
   {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "서울형 키즈카페 서울 매력일자리 참여자 모집 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45716",
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "[1차 합격자 발표] 중랑구가족센터 다문화가족자녀 기초학습지원 전담인력 채용 서류 전형 합격자 발표",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275489",
    "date": "2026-12-24",
-   "region": "성북",
-   "firstSeen": "2026-12-29T04:10:05.445Z",
-   "category": "프로그램",
+   "region": "중랑",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
    "audiences": [
-    "시민 일반"
+    "아동·청소년",
+    "가족·다문화"
    ],
    "summary": "",
    "ai": false,
-   "deadline": "2027-01-08",
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "영등포구가족센터 팀원 (①통번역 전담인력-러시아어·태국어·필리핀어, ②다문화가족 자녀 언어발달지도사) 최종합격자 공고",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275415",
+   "date": "2026-12-24",
+   "region": "영등포",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "아동·청소년",
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "서초구가족센터 계약직 팀원(보조인력) 서류합격자 공고",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275407",
+   "date": "2026-12-24",
+   "region": "서초",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "광진구가족센터 다문화가족 자녀 지원 사업 전담인력 채용 연장 공고 서류전형 합격자 결과 발표",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275403",
+   "date": "2026-12-24",
+   "region": "광진",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "아동·청소년",
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "2027년 법무부 사회통합프로그램 강사 채용 공고",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275387",
+   "date": "2026-12-24",
+   "region": "영등포",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
    "dl": null
   },
   {
@@ -5244,16 +5913,84 @@
    "dl": null
   },
   {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "성북구 기간제근로자(2027년 성북구청 당직전담요원) 최종합격자 발표 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45713",
+   "source": "sbgb-edu",
+   "sourceName": "성북강북교육지원청",
+   "title": "2027 지역연계 교육프로그램 공모 안내",
+   "url": "http://sbgbedu.sen.go.kr/CMS/admininfo/admininfo04/admininfo0401/admininfo040101/1361780_2909.html",
    "date": "2026-12-23",
-   "region": "성북",
-   "firstSeen": "2026-12-29T04:10:05.445Z",
-   "category": "채용",
+   "region": "성북·강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "지원사업·공모",
    "audiences": [
     "시민 일반"
+   ],
+   "summary": "2027 성북강북교육협력특화지구 지역연계 교육프로그램 공모사업 공고 ■ 공모기간 : 2026. 12. 23.(수) ~ 12. 30.(수) - 공모 선정 결과 발표: 2027. 2. 15.(월) ~…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-se",
+   "sourceName": "강북구사회적경제지원센터",
+   "title": "강북구 사회연대경제기업의 지역사회 공헌 모니터링 결과 공유",
+   "url": "https://gbse.kr/bbs/board.php?bo_table=3_4&wr_id=49",
+   "date": "2026-12-23",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "페이지 정보 작성자 관리자 댓글 0건 조회 12회 작성일 26-12-23 14:39 목록 본문 관련링크 https://forms.gle/JdhvrJ5epuQWGVZ28 1회 연결 다음글2026…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-yongsan",
+   "sourceName": "용산구교육종합포털",
+   "title": "2027년 1차 평생학습관 동아리실 사용 동아리 모집 안내",
+   "url": "https://yedu.yongsan.go.kr/pms/board/detail.do?boardidn=1024&decorator=user27EdTotal&menucdv=04010000&boardseqn=1248&sitecdv=S0000500&mode=detail1&budget=03&currentPage=0",
+   "date": "2026-12-23",
+   "region": "용산",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "용산구교육종합포털 공지. 2027년 1차 평생학습관 동아리실 사용 동아리 모집…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-yongsan",
+   "sourceName": "용산구교육종합포털",
+   "title": "2026년 평생교육이용권 사용기한 및 사용기관 알림",
+   "url": "https://yedu.yongsan.go.kr/pms/board/detail.do?boardidn=1024&decorator=user27EdTotal&menucdv=04010000&boardseqn=1247&sitecdv=S0000500&mode=detail1&budget=03&currentPage=0",
+   "date": "2026-12-23",
+   "region": "용산",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "용산구교육종합포털 공지. 2026년 평생교육이용권 사용기한 및 사용기관…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "[동작구가족센터] 2026년 종사자(공동육아나눔터 보조인력) 긴급채용 최종합격 결과(제2026-024호)",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275352",
+   "date": "2026-12-23",
+   "region": "동작",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
    ],
    "summary": "",
    "ai": false,
@@ -5261,16 +5998,34 @@
    "dl": "closed"
   },
   {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "성북탄소중립배움터 기간제근로자 채용 최종합격자 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45712",
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "광진구가족센터 통합가족사업 팀원 채용 연장 공고",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275336",
    "date": "2026-12-23",
-   "region": "성북",
-   "firstSeen": "2026-12-29T04:10:05.445Z",
+   "region": "광진",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
    "category": "채용",
    "audiences": [
-    "시민 일반"
+    "가족·다문화"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "familynet-seoul",
+   "sourceName": "가족센터(서울 지역센터 채용)",
+   "title": "[일정변경] '중랑구가족센터 다문화가족자녀 기초학습지원사업 전담인력 채용' 서류심사 결과 발표 연기 안내",
+   "url": "https://www.familynet.or.kr/web/lay1/bbs/S1T299C416/A/15/view.do?article_seq=275216",
+   "date": "2026-12-23",
+   "region": "중랑",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "아동·청소년",
+    "가족·다문화"
    ],
    "summary": "",
    "ai": false,
@@ -5278,55 +6033,89 @@
    "dl": "closed"
   },
   {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "성북구 시간선택제임기제공무원(금연・금주 단속원) 면접심사 합격자 발표 및 임용등록 안내",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45705",
+   "source": "sehub",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "[공고] 2026년 판로지원 참여기업 상표권・유통계약 법률상담 지원사업 참여기업 모집 선정결과",
+   "url": "https://sehub.net/archives/2158428",
    "date": "2026-12-23",
-   "region": "성북",
-   "firstSeen": "2026-12-29T04:10:05.445Z",
-   "category": "채용",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "지원사업·공모",
    "audiences": [
-    "시민 일반"
+    "소상공인·사회적기업"
    ],
-   "summary": "",
+   "summary": "서울특별시 사회적경제지원센터 공고번호 2026-083호 2026년 판로지원 참여기업 상표권.유통계약 법률상담 지원사업 선정결과 공고 『 2026년 판로지원 참여기업 상표권.유통계약 법률상담…",
    "ai": false,
    "deadline": null,
    "dl": "closed"
   },
   {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "2026년 놀이큐레이터(기간제근로자) 5차 채용 서류심사 합격자 발표",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45704",
+   "source": "sehub-job",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "[공공도시] 서비스 개발자 모집",
+   "url": "https://sehub.net/archives/2158432",
    "date": "2026-12-23",
-   "region": "성북",
-   "firstSeen": "2026-12-29T04:10:05.445Z",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
    "category": "채용",
    "audiences": [
-    "시민 일반"
+    "소상공인·사회적기업"
    ],
-   "summary": "",
+   "summary": "현장에서 쌓은 경험을, 더 넓은 현장으로. 공공도시에서 함께 일할 동료를 찾습니다. 공공도시는 정책과 끝까지 함께하는 회사입니다. 도시재생과 상권, 사회적경제 분야에서 정책을 설계하고, 현장에서…",
    "ai": false,
    "deadline": null,
-   "dl": "closed"
+   "dl": null
   },
   {
-   "source": "sb-gu-gosi",
-   "sourceName": "성북구청",
-   "title": "2027년도 성북구 공원녹지관리 분야 기간제근로자 채용 최종합격자 공고",
-   "url": "https://www.sb.go.kr/www/selectEminwonView.do?key=6977&notAncmtMgtNo=45692",
+   "source": "sehub-job",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "구로구공익활동지원센터 직원 채용 (홍보행정팀장)",
+   "url": "https://sehub.net/archives/2158416",
    "date": "2026-12-23",
-   "region": "성북",
-   "firstSeen": "2026-12-29T04:10:05.445Z",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
    "category": "채용",
    "audiences": [
-    "시민 일반"
+    "소상공인·사회적기업"
    ],
-   "summary": "",
+   "summary": "구로구공익활동지원센터 직원 채용공고 (홍보행정팀장) 사) 구로공익단체협의회에서는 구로구공익활동지원센터와 함께 할 직원을 공개 모집합니다. 관련한 채용 계획을 다음과 같이 공고하오니 많은 관심과…",
+   "ai": false,
+   "deadline": "2027-01-05",
+   "dl": null
+  },
+  {
+   "source": "sehub-job",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "[공공도시] 콘텐츠·경영지원 매니저 채용",
+   "url": "https://sehub.net/archives/2158422",
+   "date": "2026-12-23",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "정책과 끝까지 함께하는 회사, 주식회사 공공도시가 콘텐츠·경영지원 매니저를 찾습니다. ■ 담당 업무 – 회사 콘텐츠 기획·제작 (뉴스레터, 블로그, 인스타그램 카드뉴스) – 채용·홍보 채널 운영…",
    "ai": false,
    "deadline": null,
-   "dl": "closed"
+   "dl": null
+  },
+  {
+   "source": "sehub-job",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "[구로사경센터] 구로사회적경제통합지원센터 매니저 채용 공고(~1.7)",
+   "url": "https://sehub.net/archives/2158419",
+   "date": "2026-12-23",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "구로사회적경제통합지원센터 매니저 채용 공고 구로사회적경제통합지원센터는 구로구내의 사회적경제기업(사회적기업, 마을기업, 협동조합, 자활기업)을 육성하고 사회적경제 생태계 조성 및 활성화를 목적으로…",
+   "ai": false,
+   "deadline": "2027-01-07",
+   "dl": null
   },
   {
    "source": "sb-gu",
@@ -6553,6 +7342,125 @@
    "ai": false,
    "deadline": null,
    "dl": null
+  },
+  {
+   "source": "sb-lib",
+   "sourceName": "성북구립도서관",
+   "title": "[안내] 글빛도서관 신착도서 비치(2026년 12차)",
+   "url": "https://www.sblib.seoul.kr/library/menu/10038/bbs/20001/bbsArticleDetail.do?bbsArticleIdx=259164",
+   "date": "2026-12-22",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "운영안내",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "12월 22일(화) 2026년 12차 마지막 신착도서가 도착했습니다. 신착도서는 2주간 신착도서 서가에 비치됩니다(~1/5). 신착도서…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sb-lib",
+   "sourceName": "성북구립도서관",
+   "title": "📌2026년 성북길빛도서관 이용 만족도 조사 안내",
+   "url": "https://www.sblib.seoul.kr/library/menu/10038/bbs/20001/bbsArticleDetail.do?bbsArticleIdx=259163",
+   "date": "2026-12-22",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "→ 온라인 참여 바로가기 안녕하세요. 2026년 한 해 동안 성북길빛도서관을 이용해 주셔서 감사합니다. 성북길빛도서관의 이용 경험과 운영에 대한 의견을 듣고, 2027년 운영 방향에 반영하고자…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sb-lib",
+   "sourceName": "성북구립도서관",
+   "title": "[2026.12.31.]야간운영시간 단축 안내(성북정보도서관, 아리랑도서관, 성북길빛도서관)",
+   "url": "https://www.sblib.seoul.kr/library/menu/10038/bbs/20001/bbsArticleDetail.do?bbsArticleIdx=259162",
+   "date": "2026-12-22",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "운영안내",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "야간운영시간 단축 안내 일 시: 2026년12월31일(목) 장 소: 성북정보도서관, 아리랑도서관, 성북길빛도서관 운영시간: 09:00~18:00 2026년 12월 31일(목) 종무로 인하여…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sb-lib",
+   "sourceName": "성북구립도서관",
+   "title": "[안내] 아리랑도서관 신착도서 비치 안내 (2026년 12차, 13차 통합)",
+   "url": "https://www.sblib.seoul.kr/library/menu/10038/bbs/20001/bbsArticleDetail.do?bbsArticleIdx=259161",
+   "date": "2026-12-22",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "운영안내",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "아리랑도서관 2026년 12차, 13차 신착도서 도착 안내 - 아리랑도서관 신착도서(2026년 12차, 13차)가 도착했습니다. 통합 총 378권입니다. - 신착도서는 각 자료실 신착도서 코너에…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sbgb-edu",
+   "sourceName": "성북강북교육지원청",
+   "title": "2027~2029학년도 취학권역별 사립유치원 설립 가능 여부 안내",
+   "url": "http://sbgbedu.sen.go.kr/CMS/admininfo/admininfo05/admininfo0501/admininfo050101/1361733_2923.html",
+   "date": "2026-12-22",
+   "region": "성북·강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "「유아교육법 시행령」 제17조 제5항에 따라 2027~2029학년도 유아배치계획 상 사립유치원 설립 가능 여부를 붙임과 같이…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-family",
+   "sourceName": "강북구가족센터",
+   "title": "12월, 1월 휴관안내",
+   "url": "https://gangbuk.familynet.or.kr/center/lay1/bbs/S295T311C312/A/6/view.do?article_seq=275148",
+   "date": "2026-12-22",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "운영안내",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "처음으로 로그인 회원가입(sign up) 통합검색 알림공간 알림공간 알림공간 공지사항 채용공고 사진게시판 센터소개 센터소개 센터소개 인사말 센터연혁 사업소개 공동육아나눔터 조직/구성원 오시는길…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-family",
+   "sourceName": "강북구가족센터",
+   "title": "(제2027-04-001호) 2027년 강북구 1인가구지원센터 위촉상담사 채용 최종합격자 공고",
+   "url": "https://gangbuk.familynet.or.kr/center/lay1/bbs/S295T311C313/A/7/view.do?article_seq=275124",
+   "date": "2026-12-22",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "안녕하세요. 강북구 1인가구지원센터입니다.2027년 강북구 1인가구지원센터 위촉상담사 채용(제2027-04-001호)에 대한 최종 합격 결과를 안내드립니다. 1. 위촉상담사 연번성명휴대전화…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
   },
   {
    "source": "p50-gdc",
@@ -7964,6 +8872,40 @@
    "ai": false,
    "deadline": null,
    "dl": "closed"
+  },
+  {
+   "source": "sehub-job",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "화성시사회적경제지원센터 직원(팀장) 채용 공고",
+   "url": "https://sehub.net/archives/2158413",
+   "date": "2026-12-21",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sehub-job",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "(~1/3) [푸르메재단] 마케팅팀(캠페인기획) 팀원 채용합니다.",
+   "url": "https://sehub.net/archives/2158410",
+   "date": "2026-12-21",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "푸르메재단은요? 단순히 기부를 받아 장애인을 돕는 단체가 아닙니다. 문을 열고 밖으로 나가 세상과 마주하라고 ‘등 떠밀어주는’ 곳 입니다. 직원에게 이런 것을 요구합니다. ‘무슨 일을 할 수…",
+   "ai": false,
+   "deadline": "2027-01-03",
+   "dl": null
   },
   {
    "source": "artmore-job",
@@ -9650,6 +10592,23 @@
    "dl": "closed"
   },
   {
+   "source": "gb-family",
+   "sourceName": "강북구가족센터",
+   "title": "(제2027-02-003) 2027년 강북구가족센터 한국어강사 채용 공고",
+   "url": "https://gangbuk.familynet.or.kr/center/lay1/bbs/S295T311C313/A/7/view.do?article_seq=274749",
+   "date": "2026-12-18",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "강사모집",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "처음으로 로그인 회원가입(sign up) 통합검색 알림공간 알림공간 알림공간 공지사항 채용공고 사진게시판 센터소개 센터소개 센터소개 인사말 센터연혁 사업소개 공동육아나눔터 조직/구성원 오시는길…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gn-job",
    "sourceName": "강남구일자리통합지원센터",
    "title": "서울특별시 강남구 시간선택제임기제공무원(마급, 구직상담・취업알선) 채용 서류전형 합격자 및 면접시험 일정 공고",
@@ -10855,6 +11814,23 @@
    "ai": false,
    "deadline": null,
    "dl": "closed"
+  },
+  {
+   "source": "sehub",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "태안 가의도 종자 마늘로 꿀마늘 만들기 행사",
+   "url": "https://sehub.net/archives/2158408",
+   "date": "2026-12-17",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "섬마늘로 만드는 달콤한 선물 🎁 태안 육쪽마늘의 시작, 가의도! 섬농부들이 정성껏 키운 가의도 해풍마늘로 꿀마늘을 만들어 보는 원데이 클래스를 준비했습니다. 가의도 해풍마늘과 국내산 꿀을 활용한…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
   },
   {
    "source": "gn-job",
@@ -12117,6 +13093,57 @@
    "dl": null
   },
   {
+   "source": "gb-family",
+   "sourceName": "강북구가족센터",
+   "title": "(제2027-02-001호) 2027년 강북구가족센터 위촉상담사 채용 최종합격자 공고",
+   "url": "https://gangbuk.familynet.or.kr/center/lay1/bbs/S295T311C313/A/7/view.do?article_seq=274403",
+   "date": "2026-12-16",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "안녕하세요. 강북구가족센터입니다.2027년 강북구가족센터 위촉상담사 채용(제2027-02-001호)에 대한 최종 합격 결과를 안내드립니다. 1. 위촉상담사 연번성명휴대전화…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "gb-family",
+   "sourceName": "강북구가족센터",
+   "title": "(제2027-04-001호) 2027년 강북구1인가구지원센터 위촉상담사 채용 서류전형 결과",
+   "url": "https://gangbuk.familynet.or.kr/center/lay1/bbs/S295T311C313/A/7/view.do?article_seq=274346",
+   "date": "2026-12-16",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "안녕하세요. 강북구가족센터입니다.2026년 강북구1인가구지원센터 위촉상담사 채용(제2027-04-001호)에 대한 서류전형 결과를 안내드립니다.1. 위촉상담사연번성명휴대전화 끝자리1김민*56592…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-se",
+   "sourceName": "강북구사회적경제지원센터",
+   "title": "[수의계약] 강북나눔돌봄센터 GPS기반 출퇴근 기록 및 대시보드 개발",
+   "url": "https://gbse.kr/bbs/board.php?bo_table=3_1&wr_id=277",
+   "date": "2026-12-16",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "입찰·대관",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "페이지 정보 작성자 관리자 댓글 0건 조회 57회 작성일 26-12-16 16:07 목록 본문…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-gu",
    "sourceName": "성북구청",
    "title": "2027년 성북구 청년도전지원사업 운영인력 채용",
@@ -13339,6 +14366,91 @@
    "ai": false,
    "deadline": null,
    "dl": "closed"
+  },
+  {
+   "source": "gb-family",
+   "sourceName": "강북구가족센터",
+   "title": "강북구가족센터 12월호 뉴스레터",
+   "url": "https://gangbuk.familynet.or.kr/center/lay1/bbs/S295T311C312/A/6/view.do?article_seq=274191",
+   "date": "2026-12-15",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "강북구가족센터 12월 뉴스레터입니다.자세한 내용은 홈페이지 사진게시판 등을 통해 확인하실 수 있습니다…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-family",
+   "sourceName": "강북구가족센터",
+   "title": "(제2027-02-001호) 2027년 강북구가족센터 위촉상담사 채용 서류전형 결과",
+   "url": "https://gangbuk.familynet.or.kr/center/lay1/bbs/S295T311C313/A/7/view.do?article_seq=274276",
+   "date": "2026-12-15",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "안녕하세요. 강북구가족센터입니다.2027년 강북구가족센터 위촉상담사 채용(제2027-02-001호)에 대한 서류전형 결과를 안내드립니다.1. 위촉상담사연번성명휴대전화…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sehub",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "[은평구사회적경제허브센터] 2026 은평 사회적경제 홈커밍데이 개최 (12. 22.)",
+   "url": "https://sehub.net/archives/2158403",
+   "date": "2026-12-15",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "행사·공연",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "2026년 은평 사회적경제의 성과를 나누고, 2027년 더 넓은 연대를 준비하는 연말 홈커밍 자리에 초대합니다. ■ 행사 개요 ㅇ 행사명 : 2026 은평 사회적경제기업 네트워킹 데이(4차) 은평…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sehub-job",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "장애인일자리사업 복지일자리 담당(대체인력) 채용 공고",
+   "url": "https://sehub.net/archives/2158398",
+   "date": "2026-12-15",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "강동장애인자립생활센터 복지일자리 담당(대체인력) 채용을 아래와 같이 공고하오니 역량 있는 여러분들의 많은 관심과 지원 바랍니다. 가. 모집분야 : 장애인일자리사업 복지일자리 담당(대체인력) 나.…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sehub-job",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "구로구공익활동지원센터 직원 채용",
+   "url": "https://sehub.net/archives/2158396",
+   "date": "2026-12-15",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
   },
   {
    "source": "sb-gu",
@@ -14577,6 +15689,23 @@
     "아동·청소년"
    ],
    "summary": "송파런 평생학습 공지. 공지 송파구 원어민 영어캠프 2026학년도 초등학생 원어민 영어캠프 풍납센터 중급반 대기자 추가 모집 안내 홍지연 2026-12-14…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sehub",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "[서울특별시 사회적경제지원센터] 2026년 성과공유회에 초대합니다!",
+   "url": "https://sehub.net/archives/2158386",
+   "date": "2026-12-14",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "안녕하세요. 서울특별시 사회적경제지원센터입니다. 어느덧 2026년을 마무리하는 시기가 되었습니다. 올 한 해 함께 만들어 온 성과를 돌아보고, 경험과 가치를 나누는 성과공유회를 개최합니다.…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -16299,6 +17428,126 @@
    "dl": null
   },
   {
+   "source": "sb-culture",
+   "sourceName": "성북문화재단",
+   "title": "[돌곶이생활예술문화센터] 2027년 1~3월 프로그램 모집",
+   "url": "https://sbculture.or.kr/culture/bbs/BMSR00005/view.do?boardId=35807&menuNo=500144",
+   "date": "2026-12-11",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "카카오톡 ● 2027년 1~3월 프로그램 ●1~3월, 일상에 문화를 더할 돌센 프로그램을 소개합니다~!● 카테고리#미술 #음악 #문화 #공예 #생활● 키포인트!- 10회차 이상 긴 호흡으로 익힐…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sb-culture",
+   "sourceName": "성북문화재단",
+   "title": "<존X무의미해>",
+   "url": "https://sbculture.or.kr/culture/bbs/BMSR00005/view.do?boardId=35806&menuNo=500144",
+   "date": "2026-12-11",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "협력대관공연 예약링크 :…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-family",
+   "sourceName": "강북구가족센터",
+   "title": "강북구1인가구지원센터 2026년 11월 뉴스레터(제18호)",
+   "url": "https://gangbuk.familynet.or.kr/center/lay1/bbs/S295T311C312/A/6/view.do?article_seq=273960",
+   "date": "2026-12-11",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "처음으로 로그인 회원가입(sign up) 통합검색 알림공간 알림공간 알림공간 공지사항 채용공고 사진게시판 센터소개 센터소개 센터소개 인사말 센터연혁 사업소개 공동육아나눔터 조직/구성원 오시는길…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-family",
+   "sourceName": "강북구가족센터",
+   "title": "(제2027-02-002호) 2027년 강북구가족센터 다문화가족 자녀 기초학습 강사 채용 공고",
+   "url": "https://gangbuk.familynet.or.kr/center/lay1/bbs/S295T311C313/A/7/view.do?article_seq=273905",
+   "date": "2026-12-11",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "강사모집",
+   "audiences": [
+    "아동·청소년",
+    "가족·다문화"
+   ],
+   "summary": "처음으로 로그인 회원가입(sign up) 통합검색 알림공간 알림공간 알림공간 공지사항 채용공고 사진게시판 센터소개 센터소개 센터소개 인사말 센터연혁 사업소개 공동육아나눔터 조직/구성원 오시는길…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-se",
+   "sourceName": "강북구사회적경제지원센터",
+   "title": "[수의계약] 2026년 강북구 사회적경제 축제 '다가치잇장' 포토부스 렌탈건",
+   "url": "https://gbse.kr/bbs/board.php?bo_table=3_1&wr_id=276",
+   "date": "2026-12-11",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "입찰·대관",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "페이지 정보 작성자 관리자 댓글 0건 조회 59회 작성일 26-12-11 12:46 목록 본문 이전글 강북나눔돌봄센터 GPS기반 출퇴근 기록 및 대시보드 개발 26.12.16 다음글 2026년…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "jinro-eunpyeong",
+   "sourceName": "은평구진로직업체험지원센터 드림아지트",
+   "title": "은평대전 대학생 멘토 땡큐힐링Day 안내",
+   "url": "https://www.dreamazit.or.kr/sub02/sub01.php?ptype=view&idx=18628&page=1&code=newboard01",
+   "date": "2026-12-11",
+   "region": "은평",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구진로직업체험지원센터 드림아지트 공지. 은평대전 대학생 멘토 땡큐힐링Day…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sehub",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "환경위기 극복을 위한 2차 공모 (성과모델 창출형)",
+   "url": "https://sehub.net/archives/2158380",
+   "date": "2026-12-11",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "🌱 환경위기 극복을 위한 <초록 챌린지> 2차 모집 환경문제 해결을 위해 현장에서 새로운 해법을 시도하고, 더 큰 변화로 만들어 갈 비영리 단체를 찾습니다. ✅ 대상: 국내 환경문제 해결 사업을…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-gu",
    "sourceName": "성북구청",
    "title": "2027년 겨울방학 자기주도학습·토론 프로그램 수강생 모집 [12.10.(목)10시~선착순]",
@@ -17522,6 +18771,159 @@
    "summary": "",
    "ai": false,
    "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sb-culture",
+   "sourceName": "성북문화재단",
+   "title": "[제10회 성북미술대전] <성북, 예술과 꿈을 그리는 동네> 수상작 전시",
+   "url": "https://sbculture.or.kr/culture/bbs/BMSR00005/view.do?boardId=35805&menuNo=500144",
+   "date": "2026-12-10",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "■ 성북, 예술과 꿈을 그리는 동네여러분은 어릴 적 살던 동네를 그림으로 그려본 적 있으신가요? 매일 걷던 골목, 친구와 놀던 놀이터, 그리고 그곳에서 키우던 꿈까지요.올해 성북미술대전에 참여한…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-family",
+   "sourceName": "강북구가족센터",
+   "title": "2026년 강북구가족센터 4차 정기노사협의회 소집공고",
+   "url": "https://gangbuk.familynet.or.kr/center/lay1/bbs/S295T311C312/A/6/view.do?article_seq=273765",
+   "date": "2026-12-10",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "처음으로 로그인 회원가입(sign up) 통합검색 알림공간 알림공간 알림공간 공지사항 채용공고 사진게시판 센터소개 센터소개 센터소개 인사말 센터연혁 사업소개 공동육아나눔터 조직/구성원 오시는길…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-se",
+   "sourceName": "강북구사회적경제지원센터",
+   "title": "[수의계약] 2026년 초기육성 지원사업 삼양동 꽃송이버섯 브랜드 전략 수립 및 패키지디자인 컨설팅 계약건",
+   "url": "https://gbse.kr/bbs/board.php?bo_table=3_1&wr_id=275",
+   "date": "2026-12-10",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "입찰·대관",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "페이지 정보 작성자 관리자 댓글 0건 조회 46회 작성일 26-12-10 11:52 목록 본문 이전글 2026년 강북구 사회적경제 축제 '다가치잇장' 포토부스 렌탈건 26.12.11 다음글…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-se",
+   "sourceName": "강북구사회적경제지원센터",
+   "title": "[수의계약] 2026년 강북구 사회적경제 축제 '다가치잇장' 무대구성 및 전기간선 용역건",
+   "url": "https://gbse.kr/bbs/board.php?bo_table=3_1&wr_id=274",
+   "date": "2026-12-10",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "입찰·대관",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "페이지 정보 작성자 관리자 댓글 0건 조회 49회 작성일 26-12-10 10:56 목록 본문 이전글 2026년 초기육성 지원사업 삼양동 꽃송이버섯 브랜드 전략 수립 및 패키지디자인 컨설팅 계약건…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-se",
+   "sourceName": "강북구사회적경제지원센터",
+   "title": "[수의계약] 2026년 강북구 사회적경제 축제 '다가치잇장' 이벤트부스 캐리커쳐&페이스페인팅 용역건",
+   "url": "https://gbse.kr/bbs/board.php?bo_table=3_1&wr_id=273",
+   "date": "2026-12-10",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "입찰·대관",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "페이지 정보 작성자 관리자 댓글 0건 조회 38회 작성일 26-12-10 09:39 목록 본문 이전글 2026년 강북구 사회적경제 축제 '다가치잇장' 무대구성 및 전기간선 용역건 26.12.10…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-se",
+   "sourceName": "강북구사회적경제지원센터",
+   "title": "[수의계약] 2026년 강북구 사회적경제 축제 '다가치잇장' 발전기 렌탈건",
+   "url": "https://gbse.kr/bbs/board.php?bo_table=3_1&wr_id=272",
+   "date": "2026-12-10",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "입찰·대관",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "페이지 정보 작성자 관리자 댓글 0건 조회 32회 작성일 26-12-10 09:37 목록 본문 이전글 2026년 강북구 사회적경제 축제 '다가치잇장' 이벤트부스 캐리커쳐&페이스페인팅 용역건…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-se",
+   "sourceName": "강북구사회적경제지원센터",
+   "title": "[수의계약] 2026년 강북구 사회적경제 축제 '다가치잇장' 쉼터 부스 렌탈건",
+   "url": "https://gbse.kr/bbs/board.php?bo_table=3_1&wr_id=271",
+   "date": "2026-12-10",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "입찰·대관",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "페이지 정보 작성자 관리자 댓글 0건 조회 29회 작성일 26-12-10 09:01 목록 본문 이전글 2026년 강북구 사회적경제 축제 '다가치잇장' 발전기 렌탈건 26.12.10 다음글…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sehub",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "2027년 서울시 마을기업 모집 공고",
+   "url": "https://sehub.net/archives/2158373",
+   "date": "2026-12-10",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "서울특별시 공고 제2026-3400호 2027년 서울시 마을기업 모집 공고 서울특별시는 마을주민이 주도하여 지역자원을 활용한 수익사업을 통해 소득과 일자리를 창출하고 지역문제를 자발적으로 해결하여…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sehub",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "2027 숲과나눔 학업·연구 장학생 모집(12/14(월)~1/5(화) 14시까지)",
+   "url": "https://sehub.net/archives/2158370",
+   "date": "2026-12-10",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "2027년 ‘숲과나눔 인재양성 프로그램’의 장학생을 모집합니다. 숲과나눔은 환경·안전·보건 분야에서 ‘나눔을 실천할 인재’를 길러 ‘숲처럼 건강한 사회’를 만들고자 합니다. 과학적 사고와 공동체에…",
+   "ai": false,
+   "deadline": "2027-01-05",
    "dl": null
   },
   {
@@ -18800,6 +20202,142 @@
    "dl": null
   },
   {
+   "source": "gb-family",
+   "sourceName": "강북구가족센터",
+   "title": "강북구가족센터 공동육아나눔터 3분기 뉴스레터",
+   "url": "https://gangbuk.familynet.or.kr/center/lay1/bbs/S295T311C312/A/6/view.do?article_seq=273599",
+   "date": "2026-12-09",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "처음으로 로그인 회원가입(sign up) 통합검색 알림공간 알림공간 알림공간 공지사항 채용공고 사진게시판 센터소개 센터소개 센터소개 인사말 센터연혁 사업소개 공동육아나눔터 조직/구성원 오시는길…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-family",
+   "sourceName": "강북구가족센터",
+   "title": "강북구가족센터 2026년 4분기 운영위원회 결과 보고",
+   "url": "https://gangbuk.familynet.or.kr/center/lay1/bbs/S295T311C312/A/6/view.do?article_seq=273471",
+   "date": "2026-12-09",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "<강북구가족센터 2026년 4분기 운영위원회 결과보고>1. 일시 : 2026년 11월 24일(화) 10:00-12:002. 장소 : 대면 회의 진행(센터 4층 다목적강당)3. 참석자 : 총…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-se",
+   "sourceName": "강북구사회적경제지원센터",
+   "title": "[수의계약] 2026년 강북구 사회적경제 축제 '다가치잇장' 행사 용품 렌탈건",
+   "url": "https://gbse.kr/bbs/board.php?bo_table=3_1&wr_id=270",
+   "date": "2026-12-09",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "입찰·대관",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "페이지 정보 작성자 관리자 댓글 0건 조회 37회 작성일 26-12-09 16:45 목록 본문 이전글 2026년 강북구 사회적경제 축제 '다가치잇장' 쉼터 부스 렌탈건 26.12.10 다음글…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-se",
+   "sourceName": "강북구사회적경제지원센터",
+   "title": "[수의계약] 2026년 강북구 사회적경제 축제 '다가치잇장' 행사 부스 렌탈건",
+   "url": "https://gbse.kr/bbs/board.php?bo_table=3_1&wr_id=269",
+   "date": "2026-12-09",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "입찰·대관",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "페이지 정보 작성자 관리자 댓글 0건 조회 31회 작성일 26-12-09 15:44 목록 본문 이전글 2026년 강북구 사회적경제 축제 '다가치잇장' 행사 용품 렌탈건 26.12.09 다음글…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-se",
+   "sourceName": "강북구사회적경제지원센터",
+   "title": "[수의계약] 2026년 강북구 사회적경제 축제 다가치잇장 구급 긴급이송 용역건",
+   "url": "https://gbse.kr/bbs/board.php?bo_table=3_1&wr_id=268",
+   "date": "2026-12-09",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "입찰·대관",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "페이지 정보 작성자 관리자 댓글 0건 조회 34회 작성일 26-12-09 12:10 목록 본문 이전글 2026년 강북구 사회적경제 축제 '다가치잇장' 행사 부스 렌탈건 26.12.09 다음글…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-se",
+   "sourceName": "강북구사회적경제지원센터",
+   "title": "[수의계약] 2026년 다가치잇장 무대&백월 1일 렌탈건",
+   "url": "https://gbse.kr/bbs/board.php?bo_table=3_1&wr_id=267",
+   "date": "2026-12-09",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "입찰·대관",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "페이지 정보 작성자 관리자 댓글 0건 조회 34회 작성일 26-12-09 11:55 목록 본문 이전글 2026년 강북구 사회적경제 축제 다가치잇장 구급 긴급이송 용역건 26.12.09 다음글…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-se",
+   "sourceName": "강북구사회적경제지원센터",
+   "title": "[수의계약] 초기육성지원_(준)삼양동꽃송이협동조합 건조기 렌탈 4개월건",
+   "url": "https://gbse.kr/bbs/board.php?bo_table=3_1&wr_id=266",
+   "date": "2026-12-09",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "입찰·대관",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "페이지 정보 작성자 관리자 댓글 0건 조회 28회 작성일 26-12-09 11:44 목록 본문 이전글 2026년 다가치잇장 무대&백월 1일 렌탈건 26.12.09 다음글 도시빈곤 : 우리의…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sehub-job",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "[아산나눔재단] 2027년 상반기 대학생 인턴 채용 (~1/6)",
+   "url": "https://sehub.net/archives/2158356",
+   "date": "2026-12-09",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": "2027-01-06",
+   "dl": null
+  },
+  {
    "source": "guro-gu",
    "sourceName": "구로구청",
    "title": "구로월드카페 톡톡 서류심사 합격자 발표 및 면접심사 계획 공고",
@@ -19767,6 +21305,125 @@
    "ai": false,
    "deadline": null,
    "dl": "closed"
+  },
+  {
+   "source": "sb-culture",
+   "sourceName": "성북문화재단",
+   "title": "[12월 14일(월) 20:00 ~ 22:00] 전산시스템 점검에 따른 홈페이지 서비스 중지 안내",
+   "url": "https://sbculture.or.kr/culture/bbs/BMSR00021/view.do?boardId=35802&menuNo=500049",
+   "date": "2026-12-08",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "운영안내",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "구분 일반공지 홈페이지 서버 점검 시간 동안 홈페이지 및 상호대차/무인예약 등 서비스 이용이 중지되오니 양해 부탁드립니다.이용에 불편을 드려 죄송합니다.■ 점검 일시2026. 12. 14(월)…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sbgb-edu",
+   "sourceName": "성북강북교육지원청",
+   "title": "2026년 지방공무원 채용 최종응시현황(2026. 12. 8. 14시(최종) 기준)",
+   "url": "http://sbgbedu.sen.go.kr/CMS/admininfo/admininfo8/admininfo9011/admininfo90114/1361531_9579.html",
+   "date": "2026-12-08",
+   "region": "성북·강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "* 2027년 지방공무원 채용 응시원서 접수현황을 붙임과 같이 알려드립니다. -기준일시: 2026. 12. 8. 14:00(최종) - 문의처: 서울성북강북교육지원청 학교통합지원과 통합지원 2팀…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-family",
+   "sourceName": "강북구가족센터",
+   "title": "2026년 강북구가족센터(아이돌봄지원사업) 11월 업무추진비 내역 공개",
+   "url": "https://gangbuk.familynet.or.kr/center/lay1/bbs/S295T311C312/A/6/view.do?article_seq=273380",
+   "date": "2026-12-08",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "처음으로 로그인 회원가입(sign up) 통합검색 알림공간 알림공간 알림공간 공지사항 채용공고 사진게시판 센터소개 센터소개 센터소개 인사말 센터연혁 사업소개 공동육아나눔터 조직/구성원 오시는길…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-family",
+   "sourceName": "강북구가족센터",
+   "title": "(제2026-01-013호) 2026년 강북구가족센터 직원 채용 공고(기간연장)",
+   "url": "https://gangbuk.familynet.or.kr/center/lay1/bbs/S295T311C313/A/7/view.do?article_seq=273452",
+   "date": "2026-12-08",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "처음으로 로그인 회원가입(sign up) 통합검색 알림공간 알림공간 알림공간 공지사항 채용공고 사진게시판 센터소개 센터소개 센터소개 인사말 센터연혁 사업소개 공동육아나눔터 조직/구성원 오시는길…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sehub",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "[공고] 2026년 판로지원 참여기업 상표권・유통계약 법률상담 지원사업 참여기업 모집 공고(~12/15(화) 18:00까지)",
+   "url": "https://sehub.net/archives/2158348",
+   "date": "2026-12-08",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "서울특별시 사회적경제지원센터 공고 제2026-082호 2026년 판로지원 참여기업 상표권・유통계약 법률상담 지원사업 참여기업 모집 공고 「서울특별시 사회적경제지원센터 운영 위·수탁 협약서」…",
+   "ai": false,
+   "deadline": "2026-12-15",
+   "dl": null
+  },
+  {
+   "source": "sehub",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "<2027년 마을기업 지정 대비 필수교육 개요>",
+   "url": "https://sehub.net/archives/2158341",
+   "date": "2026-12-08",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "(서울시사회적경제지원센터 공고 2026-79호) 안녕하세요, 서울시사회적경제지원센터 성장지원팀입니다. 서울시사회적경제지원센터에서는 신규, 재지정, 고도화 마을기업을 희망하시는 단체, 법인들을…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sehub",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "구로구 사회적경제 빌리지 입주기업 모집 공고",
+   "url": "https://sehub.net/archives/2158334",
+   "date": "2026-12-08",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "서울특별시 구로구 공고 제2026-2180호 구로구 사회적경제 빌리지 입주기업 모집 공고 「서울특별시 구로구 사회적경제 기본 조례」에 따라 구로구 사회적경제 빌리지의 입주기업을 아래와 같이 모집…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
   },
   {
    "source": "gn-job",
@@ -21071,6 +22728,40 @@
    "category": "프로그램",
    "audiences": [
     "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "jinro-eunpyeong",
+   "sourceName": "은평구진로직업체험지원센터 드림아지트",
+   "title": "2026년 전국 진로교육 성과공유회 안내",
+   "url": "https://www.dreamazit.or.kr/sub02/sub01.php?ptype=view&idx=18626&page=1&code=newboard01",
+   "date": "2026-12-07",
+   "region": "은평",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구진로직업체험지원센터 드림아지트 공지. 2026년 전국 진로교육 성과공유회…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sehub",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "♡ 뉴스레터 12월호를 만나보세요~",
+   "url": "https://sehub.net/archives/2158314",
+   "date": "2026-12-07",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "소상공인·사회적기업"
    ],
    "summary": "",
    "ai": false,
@@ -22543,6 +24234,57 @@
    "dl": null
   },
   {
+   "source": "sb-culture",
+   "sourceName": "성북문화재단",
+   "title": "[성북문화예술교육센터] 장위동 주민 감독 10인의 '첫 스크린' <행복할 결심> 결과공유 영화 상영회 초대",
+   "url": "https://sbculture.or.kr/culture/bbs/BMSR00005/view.do?boardId=35800&menuNo=500144",
+   "date": "2026-12-04",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "예술인·단체"
+   ],
+   "summary": "제목 2026 성북문화예술교육센터 <행복할 결심> 결과 공유 영화 상영회낚싯대를 드리우고 친구들과 보낸 오후,할머니와의 추억이 깃든 시장,반려견 '장수'와 함께 걷는 길.장위동 주민 감독 열 분이…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sehub",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "2027년 샤로수길 크리스마스 플리마켓 참여기업 모집 선정결과 공고",
+   "url": "https://sehub.net/archives/2158295",
+   "date": "2026-12-04",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "2026년 샤로수길 크리스마스 플리마켓』 참여기업 모집 선정 결과를 다음과 같이 공고합니다. 2026. 11. 30. 서울특별시 사회적경제지원센터장 ❍ 선정 결과 연번 기업명(무작위 순) 선정…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
+   "source": "sehub",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "2026년 서울 소셜 팝업마켓(언더스탠드애비뉴 성수) 참여기업 모집 선정결과 공고",
+   "url": "https://sehub.net/archives/2158293",
+   "date": "2026-12-04",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "『2026년 서울 소셜 팝업마켓(언더스탠드애비뉴 성수)』 참여기업 모집 선정 결과를 다음과 같이 공고합니다. 2026. 11. 30. 서울특별시 사회적경제지원센터장 ❍ 선정 결과 연번…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
    "source": "sb-gu",
    "sourceName": "성북구청",
    "title": "길고양이 돌봄 시민 순회 교육",
@@ -23747,6 +25489,57 @@
    "summary": "2027년 서울청년센터 영등포 청년지원매니저 채용 공고 서울청년센터 영등포는 (재)서울현대교육재단이 영등포구의 위탁을 받아 운영하는 청년공간입니다. 청년의 일상을 살피고 필요한 정책과 자원을…",
    "ai": false,
    "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sb-culture",
+   "sourceName": "성북문화재단",
+   "title": "화랑로32 마켓",
+   "url": "https://sbculture.or.kr/culture/bbs/BMSR00005/view.do?boardId=35799&menuNo=500144",
+   "date": "2026-12-03",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "행사·공연",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "● 화랑로32 마켓 OPEN! ●올겨울, 돌곶이생활예술문화센터에서 만나는 특별한 크리스마스 마켓!우리 동네 상인과 공방 작가, 생활예술인 그리고 돌센이들이 함께 만드는 따뜻하고 즐거운 마켓이…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sehub-job",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "[(재)환경과생명문화재단 이다]운영지원 총무 채용(~12/14)",
+   "url": "https://sehub.net/archives/2158285",
+   "date": "2026-12-03",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "📢 환경과생명문화재단 이다 직원 채용 운영지원 총무를 모집합니다. 환경과생명문화재단 이다는 인간과 비인간의 경계를 넘어 모든 생명이 저마다 존중받고 공존하는 사회를 지향합니다. 이다의 가치와…",
+   "ai": false,
+   "deadline": "2026-12-14",
+   "dl": null
+  },
+  {
+   "source": "sehub-job",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "[(재)환경과생명문화재단 이다]생명권아카데미 활동가(연구·기획) 채용(~12/14)",
+   "url": "https://sehub.net/archives/2158282",
+   "date": "2026-12-03",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "📢 환경과생명문화재단 이다 직원 채용 생명권아카데미 활동가(연구·기획)를 모집합니다. 환경과생명문화재단 이다는 인간과 비인간의 경계를 넘어 모든 생명이 저마다 존중받고 공존하는 사회를…",
+   "ai": false,
+   "deadline": "2026-12-14",
    "dl": null
   },
   {
@@ -24986,6 +26779,57 @@
     "시민 일반"
    ],
    "summary": "채용공고 2026년 제10차 공개채용 공고 2026.12.02 7,238 현재 URL 복사 블로그 바로가기 2026년 제10차 공개채용…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "jinro-eunpyeong",
+   "sourceName": "은평구진로직업체험지원센터 드림아지트",
+   "title": "2026년 하반기 직업인 멘토 간담회 안내",
+   "url": "https://www.dreamazit.or.kr/sub02/sub01.php?ptype=view&idx=18625&page=1&code=newboard01",
+   "date": "2026-12-02",
+   "region": "은평",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구진로직업체험지원센터 드림아지트 공지. 2026년 하반기 직업인 멘토 간담회…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sehub",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "2026년도 2차(하반기) 서울시 지역형 예비사회적기업 지정 공고",
+   "url": "https://sehub.net/archives/2158269",
+   "date": "2026-12-02",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "서울특별시 공고 제2026–3339호 2026년도 2차(하반기) 서울시 지역형 예비사회적기업 지정 공고 2026년 제2차(하반기) 서울시 지역형 예비사회적기업 지정 기업을 아래와 같이 공고합니다.…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sehub",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "[스타트업,중소기업]종사자 아빠 대상 [아이와 함께 하는 쿠킹틀래스] 참여자 모집(무료)",
+   "url": "https://sehub.net/archives/2158266",
+   "date": "2026-12-02",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "🍠 워라밸 식탁 | 우리 가족 행복 식탁 – 고구마 또띠아 랩 만들기 주말 아침, 아이랑 같이 부엌에 서본 적 있으세요? 이번 워라밸 식탁은 아빠와 아이가 한 팀이 되는 쿠킹 클래스예요.…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -26772,6 +28616,40 @@
     "시민 일반"
    ],
    "summary": "채용공고 2026년 13차 노원문화재단 도서관기획실 채용 공고 2026.12.01 2,760 현재 URL 복사 블로그 바로가기 ☞…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gb-family",
+   "sourceName": "강북구가족센터",
+   "title": "강북구가족센터(1인가구지원센터) 2026년 4차 추가경정예산 공고",
+   "url": "https://gangbuk.familynet.or.kr/center/lay1/bbs/S295T311C312/A/6/view.do?article_seq=272300",
+   "date": "2026-12-01",
+   "region": "강북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "강북구가족센터(1인가구지원센터)의 2026년 4차 추가경정예산서를 아래와 같이 공고합니다.1) 강북구가족센터(강북구1인가구지원센터)-관련법령 : 사회복지법인 및 사회복지시설 재무회계규칙 제10조…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sehub",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "[협동조합 역량강화 프로그램(기본) 3회차] 운영 안내",
+   "url": "https://sehub.net/archives/2158257",
+   "date": "2026-12-01",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "서울특별시 사회적경제지원센터에서는 관내 (사회적)협동조합 종사자분들을 대상으로 협동조합 조직의 사업화 실무 애로 해소를 위한 맞춤형 교육을 추진하고자 를 다음과 같이 운영합니다. 해당 분야…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -28617,6 +30495,40 @@
    "dl": null
   },
   {
+   "source": "sb-culture",
+   "sourceName": "성북문화재단",
+   "title": "[성북여성문화센터] <누구나 근력 플러스> 신규 강좌 오픈 안내",
+   "url": "https://sbculture.or.kr/culture/bbs/BMSR00005/view.do?boardId=35794&menuNo=500144",
+   "date": "2026-11-30",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "여성"
+   ],
+   "summary": "수강료: 105,000원(3개월)장소: 성북여성문화센터 1층 스포츠교실준비물: 편한복장(요가복 등)접수방법:…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sehub",
+   "sourceName": "서울시사회적경제지원센터",
+   "title": "2026 AI시대, 소상공인협동조합 비즈니스 혁신 네트워킹 개최",
+   "url": "https://sehub.net/archives/2158255",
+   "date": "2026-11-30",
+   "region": "서울",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "행사·공연",
+   "audiences": [
+    "소상공인·사회적기업"
+   ],
+   "summary": "2026 사회연대경제! 소상공인협동조합 송년 네트워킹 안내 AI 시대, 소상공인협동조합 비즈니스 혁신 네트워킹 사회연대경제와 AX·DX 대전환 시대를 맞아 소상공인협동조합의 새로운 사업 기회와…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "artmore-job",
    "sourceName": "아트모아 채용",
    "title": "[엠(M)발레단] [M발레단] 홍보마케팅 담당자 모집",
@@ -30456,6 +32368,23 @@
    "dl": null
   },
   {
+   "source": "jinro-eunpyeong",
+   "sourceName": "은평구진로직업체험지원센터 드림아지트",
+   "title": "은평구진로직업체험지원센터 2026년 4분기 수의계약 내역 공시",
+   "url": "https://www.dreamazit.or.kr/sub02/sub01.php?ptype=view&idx=18624&page=1&code=newboard01",
+   "date": "2026-11-27",
+   "region": "은평",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "입찰·대관",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구진로직업체험지원센터 드림아지트 공지. 은평구진로직업체험지원센터 2026년 4분기 수의계약 내역…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-gu",
    "sourceName": "성북구청",
    "title": "2027년 서울특별시 민방위 교육강사 선발 공고(접수기간 2026. 12. 10. ~ 12. 11.)",
@@ -31814,6 +33743,23 @@
    "ai": false,
    "deadline": null,
    "dl": "closed"
+  },
+  {
+   "source": "sb-culture",
+   "sourceName": "성북문화재단",
+   "title": "[제10회 성북미술대전] 수상자 발표 및 출품작 반환 안내",
+   "url": "https://sbculture.or.kr/culture/bbs/BMSR00021/view.do?boardId=35793&menuNo=500049",
+   "date": "2026-11-26",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "구분 일반공지 제10회 성북미술대전 수상자 제10회 성북미술대전에 참여해 주신 모든 학생과 보호자 여러분께 감사드립니다.선정된 수상자 120명(본상 30명, 입상 90명)을 발표합니다. 수상을…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
   },
   {
    "source": "gn-job",
@@ -33350,6 +35296,74 @@
    "dl": "closed"
   },
   {
+   "source": "sb-culture",
+   "sourceName": "성북문화재단",
+   "title": "[성북여성문화센터] <크리스마스 케잌 만들기> 특강 안내",
+   "url": "https://sbculture.or.kr/culture/bbs/BMSR00005/view.do?boardId=35788&menuNo=500144",
+   "date": "2026-11-25",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "여성"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sb-culture",
+   "sourceName": "성북문화재단",
+   "title": "[성북여성문화센터] <한자랑 놀高 친해지高> 특강 안내",
+   "url": "https://sbculture.or.kr/culture/bbs/BMSR00005/view.do?boardId=35787&menuNo=500144",
+   "date": "2026-11-25",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "여성"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sb-culture",
+   "sourceName": "성북문화재단",
+   "title": "「공연은 처음이라」",
+   "url": "https://sbculture.or.kr/culture/bbs/BMSR00005/view.do?boardId=35786&menuNo=500144",
+   "date": "2026-11-25",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "행사·공연",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sb-culture",
+   "sourceName": "성북문화재단",
+   "title": "미아리고개예술극장 공동기획공연 <멸망의 로맨스> 공연안내",
+   "url": "https://sbculture.or.kr/culture/bbs/BMSR00005/view.do?boardId=35785&menuNo=500144",
+   "date": "2026-11-25",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "행사·공연",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gn-job",
    "sourceName": "강남구일자리통합지원센터",
    "title": "서울특별시 강남구 시간선택제임기제공무원(라급, 동물보호업무분야) 채용 서류전형 합격자 및 면접시험 일정 공고",
@@ -34741,6 +36755,40 @@
     "시민 일반"
    ],
    "summary": "서대문구와 관학협력 협약(학점당 30% 감면) 이 체결된 경희사이버대학교에서 2027년 1학기 신·편입생 모집을 다음과 같이 진행합니다.관심있는 주민 여러분들 께서는 붙임 첨부 파일을 참고해주시기…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "sb-culture",
+   "sourceName": "성북문화재단",
+   "title": "­[11월 25일(수) 11:30 ~ 12:30] 전산시스템 점검에 따른 홈페이지 서비스 중지 안내",
+   "url": "https://sbculture.or.kr/culture/bbs/BMSR00021/view.do?boardId=35784&menuNo=500049",
+   "date": "2026-11-24",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "운영안내",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "구분 일반공지 홈페이지 서버 점검 시간 동안 홈페이지 및 상호대차/무인예약 등 서비스 이용이 중지되오니 양해 부탁드립니다.이용에 불편을 드려 죄송합니다.■ 점검 일시2026. 11. 25(수)…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-yongsan",
+   "sourceName": "용산구교육종합포털",
+   "title": "2026학년도 겨울방학 어린이 영어캠프 최종 선발자 명단 공지",
+   "url": "https://yedu.yongsan.go.kr/pms/board/detail.do?boardidn=1024&decorator=user27EdTotal&menucdv=04010000&boardseqn=1246&sitecdv=S0000500&mode=detail1&budget=03&currentPage=0",
+   "date": "2026-11-24",
+   "region": "용산",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "용산구교육종합포털 공지. 2026학년도 겨울방학 어린이 영어캠프 최종 선발자 명단…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -36226,6 +38274,40 @@
    "dl": null
   },
   {
+   "source": "sb-culture",
+   "sourceName": "성북문화재단",
+   "title": "­[11월 23일(월) 18:30 ~ 23:59] 전산시스템 점검에 따른 홈페이지 서비스 중지 안내",
+   "url": "https://sbculture.or.kr/culture/bbs/BMSR00021/view.do?boardId=35782&menuNo=500049",
+   "date": "2026-11-23",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "운영안내",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "구분 일반공지 홈페이지 서버 점검 시간 동안 홈페이지 및 상호대차/무인예약 등 서비스 이용이 중지되오니 양해 부탁드립니다.이용에 불편을 드려 죄송합니다.■ 점검 일시2026. 11. 23(월)…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-yongsan",
+   "sourceName": "용산구교육종합포털",
+   "title": "2026학년도 겨울방학 어린이 영어캠프 전산추첨 결과 공지",
+   "url": "https://yedu.yongsan.go.kr/pms/board/detail.do?boardidn=1024&decorator=user27EdTotal&menucdv=04010000&boardseqn=1245&sitecdv=S0000500&mode=detail1&budget=03&currentPage=0",
+   "date": "2026-11-23",
+   "region": "용산",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "용산구교육종합포털 공지. 2026학년도 겨울방학 어린이 영어캠프 전산추첨 결과…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gcn-gu",
    "sourceName": "금천구청",
    "title": "시간선택제임기제공무원(라급, 문화시설분야) 경력경쟁임용시험 시행계획 재공고",
@@ -37361,6 +39443,23 @@
     "시민 일반"
    ],
    "summary": "동대문구 평생학습관 공지. 2026년 12월 동네배움터 프로그램 수강생…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-yongsan",
+   "sourceName": "용산구교육종합포털",
+   "title": "2026학년도 겨울방학 어린이 영어캠프 추첨번호 공지 - 선발자 명단 아닙니다. 전체 접수 인원 명단입니다",
+   "url": "https://yedu.yongsan.go.kr/pms/board/detail.do?boardidn=1024&decorator=user27EdTotal&menucdv=04010000&boardseqn=1244&sitecdv=S0000500&mode=detail1&budget=03&currentPage=0",
+   "date": "2026-11-20",
+   "region": "용산",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "용산구교육종합포털 공지. 2026학년도 겨울방학 어린이 영어캠프 추첨번호 공지 - 선발자 명단 아닙니다. 전체 접수 인원…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -38540,6 +40639,23 @@
    "ai": false,
    "deadline": null,
    "dl": "closed"
+  },
+  {
+   "source": "sb-culture",
+   "sourceName": "성북문화재단",
+   "title": "[성북문화예술교육센터]장애/비장애 통합 문화예술교육 <모두 예술로> 참여자 모집",
+   "url": "https://sbculture.or.kr/culture/bbs/BMSR00005/view.do?boardId=35777&menuNo=500144",
+   "date": "2026-11-19",
+   "region": "성북",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "예술인·단체"
+   ],
+   "summary": "2026 성북문화예술교육센터 모두를 위한 문화예술교육 <모두 예술로> 참여자 모집모두를 위한 문화예술교육 2026 <모두 예술로>우리가, 여기에, 함께“서로 다른 몸과 리듬을 가진 우리가 한자리에…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
   },
   {
    "source": "sb-gu",
@@ -42200,6 +44316,23 @@
    "dl": null
   },
   {
+   "source": "lll-yongsan",
+   "sourceName": "용산구교육종합포털",
+   "title": "12월 구민정보화교육 안내",
+   "url": "https://yedu.yongsan.go.kr/pms/board/detail.do?boardidn=1024&decorator=user27EdTotal&menucdv=04010000&boardseqn=1243&sitecdv=S0000500&mode=detail1&budget=03&currentPage=0",
+   "date": "2026-11-11",
+   "region": "용산",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-lib",
    "sourceName": "성북구립도서관",
    "title": "[모집] 성북정보도서관 「오늘 밤, 도서관」 : 지친 일상을 채우는 힐링 필라테스 안내",
@@ -43273,6 +45406,23 @@
    "dl": null
   },
   {
+   "source": "lll-yongsan",
+   "sourceName": "용산구교육종합포털",
+   "title": "2026학년도 겨울방학 어린이 영어캠프 수강신청 관련 안내",
+   "url": "https://yedu.yongsan.go.kr/pms/board/detail.do?boardidn=1024&decorator=user27EdTotal&menucdv=04010000&boardseqn=1241&sitecdv=S0000500&mode=detail1&budget=03&currentPage=0",
+   "date": "2026-11-05",
+   "region": "용산",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "용산구교육종합포털 공지. 2026학년도 겨울방학 어린이 영어캠프 수강신청 관련…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gb-family",
    "sourceName": "강북구가족센터",
    "title": "[홍보] 서울시 대시민특강 7차 ｀2027 핀테크 미래와 트렌드-디지털 금융의 변화´ 안내",
@@ -43869,6 +46019,23 @@
    "dl": null
   },
   {
+   "source": "jinro-eunpyeong",
+   "sourceName": "은평구진로직업체험지원센터 드림아지트",
+   "title": "은평구진로직업체험지원센터 2026년 3분기 수의계약 내역 공시",
+   "url": "https://www.dreamazit.or.kr/sub02/sub01.php?ptype=view&idx=18622&page=1&code=newboard01",
+   "date": "2026-11-03",
+   "region": "은평",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "입찰·대관",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구진로직업체험지원센터 드림아지트 공지. 은평구진로직업체험지원센터 2026년 3분기 수의계약 내역…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-culture",
    "sourceName": "성북문화재단",
    "title": "어린이공연 <그것 참 좋타!!> _ 천장산우화극장 기획공연",
@@ -44313,6 +46480,23 @@
    "dl": null
   },
   {
+   "source": "lll-yongsan",
+   "sourceName": "용산구교육종합포털",
+   "title": "용 산 구 일 자 리 드 림 데 이 안내",
+   "url": "https://yedu.yongsan.go.kr/pms/board/detail.do?boardidn=1024&decorator=user27EdTotal&menucdv=04010000&boardseqn=1238&sitecdv=S0000500&mode=detail1&budget=03&currentPage=0",
+   "date": "2026-10-30",
+   "region": "용산",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gb-se",
    "sourceName": "강북구사회적경제지원센터",
    "title": "[수의계약] 강북구사회적경제지원센터 10주년 기념대회(성과보고회) 영상촬영 및 제작",
@@ -44376,6 +46560,23 @@
     "시민 일반"
    ],
    "summary": "강남구평생학습 공지. 2026 하반기 강남열린대학 〈도슨트(작품해설사) 전문가 양성 과정〉 모집…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "jinro-eunpyeong",
+   "sourceName": "은평구진로직업체험지원센터 드림아지트",
+   "title": "2026년 제8회 인공지능과 청소년의 만남 「AI 페스티벌」사전 신청자 확정 명단 안내",
+   "url": "https://www.dreamazit.or.kr/sub02/sub01.php?ptype=view&idx=18621&page=1&code=newboard01",
+   "date": "2026-10-29",
+   "region": "은평",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "행사·공연",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구진로직업체험지원센터 드림아지트 공지. 2026년 제8회 인공지능과 청소년의 만남 「AI 페스티벌」사전 신청자 확정 명단…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -44512,6 +46713,40 @@
     "시민 일반"
    ],
    "summary": "도봉배움e 공지. 2026년 11월 도봉구 구민정보화교육 선정자 명단…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "jinro-eunpyeong",
+   "sourceName": "은평구진로직업체험지원센터 드림아지트",
+   "title": "2026 서울진로직업체험지원센터 진로포럼 안내",
+   "url": "https://www.dreamazit.or.kr/sub02/sub01.php?ptype=view&idx=18620&page=1&code=newboard01",
+   "date": "2026-10-28",
+   "region": "은평",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구진로직업체험지원센터 드림아지트 공지. 2026 서울진로직업체험지원센터 진로포럼…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "jinro-eunpyeong",
+   "sourceName": "은평구진로직업체험지원센터 드림아지트",
+   "title": "2026년 인증기관 대상 교육기부 진로체험 사례 공모전",
+   "url": "https://www.dreamazit.or.kr/sub02/sub01.php?ptype=view&idx=18619&page=1&code=newboard01",
+   "date": "2026-10-28",
+   "region": "은평",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구진로직업체험지원센터 드림아지트 공지. 2026년 인증기관 대상 교육기부 진로체험 사례…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -45010,6 +47245,23 @@
    "dl": null
   },
   {
+   "source": "lll-yeongdeungpo",
+   "sourceName": "영등포 통합예약 공지",
+   "title": "2026년 12월 구민 AI 교육 안내",
+   "url": "https://www.ydp.go.kr/reserve/selectBbsNttView.do?bbsNo=377&nttNo=420886&&pageUnit=10&key=4852&pageIndex=1",
+   "date": "2026-10-26",
+   "region": "영등포",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gb-family",
    "sourceName": "강북구가족센터",
    "title": "(제2026-02-011호) 2026년 강북구가족센터 다문화가족 자녀 기초학습 한국어 강사 채용 공고",
@@ -45278,6 +47530,23 @@
     "아동·청소년"
    ],
    "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "jinro-eunpyeong",
+   "sourceName": "은평구진로직업체험지원센터 드림아지트",
+   "title": "AI 과학수사 직업체험 「도난 사건 수사 – 오늘은 내가 과학수사관」 시범운영 안내",
+   "url": "https://www.dreamazit.or.kr/sub02/sub01.php?ptype=view&idx=18618&page=1&code=newboard01",
+   "date": "2026-10-23",
+   "region": "은평",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구진로직업체험지원센터 드림아지트 공지. AI 과학수사 직업체험 「도난 사건 수사 – 오늘은 내가 과학수사관」 시범운영…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -46609,6 +48878,23 @@
    "dl": null
   },
   {
+   "source": "jinro-eunpyeong",
+   "sourceName": "은평구진로직업체험지원센터 드림아지트",
+   "title": "2026년 모두를 위한 서울진로교육포럼 안내",
+   "url": "https://www.dreamazit.or.kr/sub02/sub01.php?ptype=view&idx=18616&page=1&code=newboard01",
+   "date": "2026-10-15",
+   "region": "은평",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구진로직업체험지원센터 드림아지트 공지. 2026년 모두를 위한 서울진로교육포럼…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-culture",
    "sourceName": "성북문화재단",
    "title": "공동기획공연 <나의 돈키호테씨> 공연 안내",
@@ -46933,6 +49219,23 @@
    "dl": "closed"
   },
   {
+   "source": "lll-yongsan",
+   "sourceName": "용산구교육종합포털",
+   "title": "11월 구민정보화교육 안내",
+   "url": "https://yedu.yongsan.go.kr/pms/board/detail.do?boardidn=1024&decorator=user27EdTotal&menucdv=04010000&boardseqn=1237&sitecdv=S0000500&mode=detail1&budget=03&currentPage=0",
+   "date": "2026-10-13",
+   "region": "용산",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "seoul-youth",
    "sourceName": "서울청년센터",
    "title": "서울청년센터 서초 [서초, 강남] 10월 2주 동네정보퐁퐁",
@@ -47066,6 +49369,23 @@
    "summary": "구로평생학습관 공지. 2026년 2학기 AI & Digital Program 강좌…",
    "ai": false,
    "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "jinro-eunpyeong",
+   "sourceName": "은평구진로직업체험지원센터 드림아지트",
+   "title": "[기간연장]🤖2026년 제8회 인공지능과 청소년의 만남 「AI 페스티벌」🤖 참여자 모집 (사전신청 ~10월 28일까지, 당일 현장접수 가능)",
+   "url": "https://www.dreamazit.or.kr/sub02/sub01.php?ptype=view&idx=18615&page=1&code=newboard01",
+   "date": "2026-10-10",
+   "region": "은평",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구진로직업체험지원센터 드림아지트 공지. 🤖2026년 제8회 인공지능과 청소년의 만남 「AI 페스티벌」🤖 참여자 모집 (사전신청 ~10월 28일까지, 당일 현장접수…",
+   "ai": false,
+   "deadline": "2026-10-28",
    "dl": null
   },
   {
@@ -47659,6 +49979,23 @@
     "청년"
    ],
    "summary": "마포 평생학습포털 공지. 마포구보건소와 함께하는 서울청년센터 마포 1인가구…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "jinro-eunpyeong",
+   "sourceName": "은평구진로직업체험지원센터 드림아지트",
+   "title": "2026년 제8회 인공지능과 청소년의 만남 「AI 페스티벌」자원봉사자 모집",
+   "url": "https://www.dreamazit.or.kr/sub02/sub01.php?ptype=view&idx=18614&page=1&code=newboard01",
+   "date": "2026-10-07",
+   "region": "은평",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "행사·공연",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구진로직업체험지원센터 드림아지트 공지. 2026년 제8회 인공지능과 청소년의 만남 「AI 페스티벌」자원봉사자…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -48386,6 +50723,23 @@
    "region": "금천",
    "firstSeen": "2026-11-23T05:57:17.252Z",
    "category": "행사·공연",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-yeongdeungpo",
+   "sourceName": "영등포 통합예약 공지",
+   "title": "2026년 11월 구민 AI 교육 안내",
+   "url": "https://www.ydp.go.kr/reserve/selectBbsNttView.do?bbsNo=377&nttNo=419748&&pageUnit=10&key=4852&pageIndex=1",
+   "date": "2026-09-22",
+   "region": "영등포",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
    "audiences": [
     "시민 일반"
    ],
@@ -49521,6 +51875,23 @@
    "dl": null
   },
   {
+   "source": "jinro-eunpyeong",
+   "sourceName": "은평구진로직업체험지원센터 드림아지트",
+   "title": "2026년 제13회 「은평대전 전공박람회」 참가자 모집",
+   "url": "https://www.dreamazit.or.kr/sub02/sub01.php?ptype=view&idx=18610&page=1&code=newboard01",
+   "date": "2026-09-01",
+   "region": "은평",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구진로직업체험지원센터 드림아지트 공지. 2026년 제13회 「은평대전 전공박람회」 참가자…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gb-family",
    "sourceName": "강북구가족센터",
    "title": "[강북구가족센터] 면접교섭프로그램",
@@ -49640,6 +52011,23 @@
    "dl": null
   },
   {
+   "source": "jinro-eunpyeong",
+   "sourceName": "은평구진로직업체험지원센터 드림아지트",
+   "title": "[채용] 은평구진로직업체험지원센터 진로사업 담당 채용 면접 심사 합격자 발표",
+   "url": "https://www.dreamazit.or.kr/sub02/sub01.php?ptype=view&idx=18608&page=1&code=newboard01",
+   "date": "2026-08-28",
+   "region": "은평",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구진로직업체험지원센터 드림아지트 공지. 은평구진로직업체험지원센터 진로사업 담당 채용 면접 심사 합격자…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
+  },
+  {
    "source": "gn-digital",
    "sourceName": "강남구신중년디지털일자리센터",
    "title": "[모집마감!!!] [선발과정] AI & 디지털 리터러시 강사 양성과정 참여자 모집",
@@ -49723,6 +52111,23 @@
    "ai": false,
    "deadline": null,
    "dl": null
+  },
+  {
+   "source": "jinro-eunpyeong",
+   "sourceName": "은평구진로직업체험지원센터 드림아지트",
+   "title": "[채용] 은평구진로직업체험지원센터 진로사업 담당 채용 서류 심사 합격자 발표",
+   "url": "https://www.dreamazit.or.kr/sub02/sub01.php?ptype=view&idx=18607&page=1&code=newboard01",
+   "date": "2026-08-27",
+   "region": "은평",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구진로직업체험지원센터 드림아지트 공지. 은평구진로직업체험지원센터 진로사업 담당 채용 서류 심사 합격자…",
+   "ai": false,
+   "deadline": null,
+   "dl": "closed"
   },
   {
    "source": "gb-women",
@@ -50043,6 +52448,57 @@
     "시민 일반"
    ],
    "summary": "마포 평생학습포털 공지. 서강대학교 희망연구소 지역 연계 열린강좌 수강생…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-yeongdeungpo",
+   "sourceName": "영등포 통합예약 공지",
+   "title": "2026년 10월 구민 AI 교육 안내",
+   "url": "https://www.ydp.go.kr/reserve/selectBbsNttView.do?bbsNo=377&nttNo=418617&&pageUnit=10&key=4852&pageIndex=1",
+   "date": "2026-08-21",
+   "region": "영등포",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "jinro-eunpyeong",
+   "sourceName": "은평구진로직업체험지원센터 드림아지트",
+   "title": "2026년 제13회 은평대전 전공박람회 자원봉사자 모집(9/5)",
+   "url": "https://www.dreamazit.or.kr/sub02/sub01.php?ptype=view&idx=18606&page=1&code=newboard01",
+   "date": "2026-08-21",
+   "region": "은평",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구진로직업체험지원센터 드림아지트 공지. 2026년 제13회 은평대전 전공박람회 자원봉사자…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "jinro-eunpyeong",
+   "sourceName": "은평구진로직업체험지원센터 드림아지트",
+   "title": "2026년 제15회 대한민국 교육기부 대상공모 안내",
+   "url": "https://www.dreamazit.or.kr/sub02/sub01.php?ptype=view&idx=18605&page=1&code=newboard01",
+   "date": "2026-08-21",
+   "region": "은평",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "지원사업·공모",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구진로직업체험지원센터 드림아지트 공지. 2026년 제15회 대한민국 교육기부 대상공모…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -50457,6 +52913,24 @@
    "dl": null
   },
   {
+   "source": "lll-yeongdeungpo",
+   "sourceName": "영등포 통합예약 공지",
+   "title": "뇌과학자 장동선교수와 함께하는 아동청소년 부모특강",
+   "url": "https://www.ydp.go.kr/reserve/selectBbsNttView.do?bbsNo=377&nttNo=418400&&pageUnit=10&key=4852&pageIndex=1",
+   "date": "2026-08-13",
+   "region": "영등포",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "아동·청소년",
+    "가족·다문화"
+   ],
+   "summary": "영등포 통합예약 공지 공지. 뇌과학자 장동선교수와 함께하는 아동청소년…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "sb-se",
    "sourceName": "성북구사회적경제센터",
    "title": "성북구 하반기 사회투자기금 융자사업 안내｜성북구청",
@@ -50605,6 +53079,23 @@
     "시민 일반"
    ],
    "summary": "종로교육포털 공지. ★ 데이터로 세상을 읽다, 종로구 공공데이터 활용…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "jinro-eunpyeong",
+   "sourceName": "은평구진로직업체험지원센터 드림아지트",
+   "title": "은평구진로직업체험지원센터 진로사업 담당 채용",
+   "url": "https://www.dreamazit.or.kr/sub02/sub01.php?ptype=view&idx=18603&page=1&code=newboard01",
+   "date": "2026-08-11",
+   "region": "은평",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "채용",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구진로직업체험지원센터 드림아지트 공지. 은평구진로직업체험지원센터 진로사업 담당…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -50775,6 +53266,23 @@
     "시민 일반"
    ],
    "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "jinro-eunpyeong",
+   "sourceName": "은평구진로직업체험지원센터 드림아지트",
+   "title": "(모집) 은평구 학부모 대상「재테크 금융교육」참여자 모집",
+   "url": "https://www.dreamazit.or.kr/sub02/sub01.php?ptype=view&idx=18602&page=1&code=newboard01",
+   "date": "2026-08-07",
+   "region": "은평",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "은평구진로직업체험지원센터 드림아지트 공지. (모집) 은평구 학부모 대상「재테크 금융교육」참여자…",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -51256,6 +53764,23 @@
    "dl": null
   },
   {
+   "source": "lll-yeongdeungpo",
+   "sourceName": "영등포 통합예약 공지",
+   "title": "2026년 9월 구민 AI 교육 안내",
+   "url": "https://www.ydp.go.kr/reserve/selectBbsNttView.do?bbsNo=377&nttNo=417419&&pageUnit=10&key=4852&pageIndex=1",
+   "date": "2026-07-24",
+   "region": "영등포",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "lll-mapo",
    "sourceName": "마포 평생학습포털",
    "title": "[보건소] 손목닥터9988 연계 금연클리닉 운영",
@@ -51545,6 +54070,23 @@
    "dl": "closed"
   },
   {
+   "source": "jinro-eunpyeong",
+   "sourceName": "은평구진로직업체험지원센터 드림아지트",
+   "title": "[마감]2026년 은평교육협력특화지구 제13회 「은평대전」전공박람회에 참가할 대학생 멘토를 모집합니다!(~7월 30일까지)",
+   "url": "https://www.dreamazit.or.kr/sub02/sub01.php?ptype=view&idx=18599&page=1&code=newboard01",
+   "date": "2026-07-13",
+   "region": "은평",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "강사모집",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구진로직업체험지원센터 드림아지트 공지. 2026년 은평교육협력특화지구 제13회 「은평대전」전공박람회에 참가할 대학생 멘토를 모집합니다!(~7월…",
+   "ai": false,
+   "deadline": "2026-07-30",
+   "dl": "closed"
+  },
+  {
    "source": "lll-gwanak",
    "sourceName": "관악 교육 공지",
    "title": "2026년 8월 구민정보화교육 안내",
@@ -51799,6 +54341,23 @@
    "ai": false,
    "deadline": null,
    "dl": "closed"
+  },
+  {
+   "source": "lll-yeongdeungpo",
+   "sourceName": "영등포 통합예약 공지",
+   "title": "2026년 8월 구민 AI 교육 안내",
+   "url": "https://www.ydp.go.kr/reserve/selectBbsNttView.do?bbsNo=377&nttNo=416387&&pageUnit=10&key=4852&pageIndex=1",
+   "date": "2026-06-24",
+   "region": "영등포",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
   },
   {
    "source": "kawf",
@@ -52294,6 +54853,23 @@
    "dl": null
   },
   {
+   "source": "lll-yeongdeungpo",
+   "sourceName": "영등포 통합예약 공지",
+   "title": "2026년 7월 구민 AI 교육 안내",
+   "url": "https://www.ydp.go.kr/reserve/selectBbsNttView.do?bbsNo=377&nttNo=414953&&pageUnit=10&key=4852&pageIndex=1",
+   "date": "2026-05-22",
+   "region": "영등포",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "p50-sdm",
    "sourceName": "서대문50플러스센터",
    "title": "「2026년 중장년 국가·민간 자격시험 응시료 및 자격증 발급비 지원사업」",
@@ -52461,6 +55037,23 @@
    "summary": "2026-04-24조회수 587 서울강남지역자활센터 불용물품에 대하여 관련규정(지방자치단체를 당사자로하는 계약에 관한 법률 시행령 제33조, 공유재산 및 물품관리법 시행령 제26조)에 의거하여…",
    "ai": false,
    "deadline": "2026-05-08",
+   "dl": null
+  },
+  {
+   "source": "lll-yeongdeungpo",
+   "sourceName": "영등포 통합예약 공지",
+   "title": "2026년 6월 구민 AI 교육 안내",
+   "url": "https://www.ydp.go.kr/reserve/selectBbsNttView.do?bbsNo=377&nttNo=413922&&pageUnit=10&key=4852&pageIndex=1",
+   "date": "2026-04-24",
+   "region": "영등포",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
    "dl": null
   },
   {
@@ -52850,6 +55443,23 @@
     "아동·청소년"
    ],
    "summary": "동작구진로직업체험지원센터 공지. 2026 동작구 진로직업체험교육사업 전담 직원 채용 재…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "lll-yeongdeungpo",
+   "sourceName": "영등포 통합예약 공지",
+   "title": "2026년 5월 구민 AI 교육 안내",
+   "url": "https://www.ydp.go.kr/reserve/selectBbsNttView.do?bbsNo=377&nttNo=412659&&pageUnit=10&key=4852&pageIndex=1",
+   "date": "2026-03-25",
+   "region": "영등포",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
    "ai": false,
    "deadline": null,
    "dl": null
@@ -53607,6 +56217,23 @@
    "dl": null
   },
   {
+   "source": "jinro-eunpyeong",
+   "sourceName": "은평구진로직업체험지원센터 드림아지트",
+   "title": "2026년 교육부 시스템 '꿈길' 정비 안내 (운영 매뉴얼 참조)",
+   "url": "https://www.dreamazit.or.kr/sub02/sub01.php?ptype=view&idx=18538&page=&code=newboard01",
+   "date": "2026-01-27",
+   "region": "은평",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "프로그램",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구진로직업체험지원센터 드림아지트 공지. 2026년 교육부 시스템 '꿈길' 정비 안내 (운영 매뉴얼…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "gb-50plus",
    "sourceName": "강북50플러스센터",
    "title": "[제2026-003호] 강북50플러스센터 ‘서울 중장년 가치동행일자리 전담인력’ 채용 최종합격자 공고",
@@ -53877,6 +56504,23 @@
    "ai": false,
    "deadline": null,
    "dl": null
+  },
+  {
+   "source": "jinro-eunpyeong",
+   "sourceName": "은평구진로직업체험지원센터 드림아지트",
+   "title": "[상시모집] 2026년 진로 체험처 및 직업인 멘토를 모집합니다.",
+   "url": "https://www.dreamazit.or.kr/sub02/sub01.php?ptype=view&idx=18527&page=&code=newboard01",
+   "date": "2026-01-07",
+   "region": "은평",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "강사모집",
+   "audiences": [
+    "아동·청소년"
+   ],
+   "summary": "은평구진로직업체험지원센터 드림아지트 공지. 2026년 진로 체험처 및 직업인 멘토를…",
+   "ai": false,
+   "deadline": null,
+   "dl": "rolling"
   },
   {
    "source": "seoul-youth",
@@ -54267,6 +56911,23 @@
     "시민 일반"
    ],
    "summary": "노원평생교육포털 공지. 2026년 12월 평생교육(정보화 분야) 강좌…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "jinro-eunpyeong",
+   "sourceName": "은평구진로직업체험지원센터 드림아지트",
+   "title": "★은평구 학부모를 위한 정보제공용 오픈채팅방 개설★",
+   "url": "https://www.dreamazit.or.kr/sub02/sub01.php?ptype=view&idx=18509&page=&code=newboard01",
+   "date": "2025-07-02",
+   "region": "은평",
+   "firstSeen": "2026-12-29T09:50:36.431Z",
+   "category": "기타",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "은평구진로직업체험지원센터 드림아지트 공지. ★은평구 학부모를 위한 정보제공용 오픈채팅방…",
    "ai": false,
    "deadline": null,
    "dl": null
