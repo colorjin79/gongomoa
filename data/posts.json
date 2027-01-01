@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T02:34:01.890Z",
+ "updatedAt": "2027-01-01T14:46:54.825Z",
  "posts": [
   {
    "source": "sb-gu-gosi",
@@ -49,6 +49,57 @@
     "시민 일반"
    ],
    "summary": "인성인형극 채용. 근무지 서울 강북구 오현로 208 (번동, 번동주공아파트). 경력무관. 일급 40,000원 ~ 60,000원. 마감 원문…",
+   "ai": false,
+   "dl": null
+  },
+  {
+   "source": "gwangjin-gu",
+   "sourceName": "광진구청",
+   "title": "여권 묶음 우편 배송 서비스 이용 안내",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6628756&menuNo=200",
+   "date": "2027-01-01",
+   "region": "광진",
+   "firstSeen": "2027-01-01T14:46:54.825Z",
+   "category": "운영안내",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gwangjin-gu",
+   "sourceName": "광진구청",
+   "title": "주간행사예정표(2027.1.4.~2027.1.10.)",
+   "url": "https://www.gwangjin.go.kr/portal/bbs/B0000001/view.do?nttId=6640069&menuNo=200",
+   "date": "2027-01-01",
+   "region": "광진",
+   "firstSeen": "2027-01-01T14:46:54.825Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "",
+   "ai": false,
+   "deadline": "2027-01-10",
+   "dl": null
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "[롯데문화재단] 롯데콘서트홀 하우스어텐던트(공연장 안내원) 모집 공고",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96334",
+   "date": "2027-01-01",
+   "region": "송파",
+   "deadline": "2027-01-07",
+   "firstSeen": "2027-01-01T14:46:54.825Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "롯데문화재단 채용. 근무지 서울 송파구 올림픽로 300 (신천동). 경력무관. 월급 11,000원 ~ 12,000원. 마감…",
    "ai": false,
    "dl": null
   },
@@ -59088,6 +59139,23 @@
    "dl": null
   },
   {
+   "source": "kawf",
+   "sourceName": "한국예술인복지재단",
+   "title": "[안내] 문화예술사업자를 위한 전자계약 서비스 지원",
+   "url": "https://www.kawf.kr/notice/sub01View.do?selIdx=19462",
+   "date": "2026-06-09",
+   "region": "서울",
+   "firstSeen": "2027-01-01T14:46:54.825Z",
+   "category": "기타",
+   "audiences": [
+    "예술인·단체"
+   ],
+   "summary": "안녕하세요. 한국예술인복지재단입니다. 재단에서는 문화예술계의 서면계약 체결 문화 확산을 위한 전자계약 서비스를 지원합니다. 예술인과의 계약 체결이 예정되어 있는 문화예술사업자, 예술단체들의 많은…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
    "source": "lll-songpa",
    "sourceName": "송파런 평생학습",
    "title": "공지 송파구 진학학습지원센터 [송파런 진학학습지원센터] 수시대비 진학프로그램 소개 박민정2 2026-06-08 3,404",
@@ -60616,6 +60684,23 @@
     "아동·청소년"
    ],
    "summary": "도봉진로직업체험지원센터 꿈여울 공지. 직업인·대학생 멘토 신청 방법 안내…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "kawf",
+   "sourceName": "한국예술인복지재단",
+   "title": "[안내] 신속한 심의를 위한 예술활동증명 제도 운영 안내",
+   "url": "https://www.kawf.kr/notice/sub01View.do?selIdx=19294",
+   "date": "2026-02-11",
+   "region": "서울",
+   "firstSeen": "2027-01-01T14:46:54.825Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "안녕하세요. 한국예술인복지재단입니다. 전국의 지자체 및 공공기관 등에서 '예술활동증명 확인서'를 활용하는 예술인 지원 사업이 대폭 증가하고 있습니다. 이에 따라 올해 1월 한 달간 신청 된…",
    "ai": false,
    "deadline": null,
    "dl": null
