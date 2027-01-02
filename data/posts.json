@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T02:32:03.235Z",
+ "updatedAt": "2027-01-02T13:23:17.702Z",
  "posts": [
   {
    "source": "seocho-gu",
@@ -16,6 +16,74 @@
    "summary": "서울특별시 서초구 통․반 설치 조례 시행규칙 제5조(위원회 운영)제4항 및 제6조(통장의 임명절차)제1항에 따라방배3동 통장 임명사항 및 회의록을 아래와 같이 공고합니다. 붙 임 1. 방배3동…",
    "ai": false,
    "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gcn-gu",
+   "sourceName": "금천구청",
+   "title": "2026년 12월 시흥3동 주민자치회 정기회의 자료 및 회의록 공개",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&bbsNo=4&nttNo=272466",
+   "date": "2027-01-02",
+   "region": "금천",
+   "firstSeen": "2027-01-02T13:23:17.702Z",
+   "category": "기타",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "담당부서 시흥3동 연락처 02-2104-5432 작성일 2027.01.02 2026년 12월 시흥3동 주민자치회 정기회의를 개최하고 회의자료 및 회의록을 공개합니다. ○ 일시 : 2026. 12.…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "[롯데문화재단] 롯데콘서트홀 하우스어텐던트(공연장 안내원) 모집 공고",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96338",
+   "date": "2027-01-02",
+   "region": "송파",
+   "deadline": "2027-01-07",
+   "firstSeen": "2027-01-02T13:23:17.702Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "롯데문화재단 채용. 근무지 서울 송파구 올림픽로 300 (신천동). 경력무관. 월급 11,000원 ~ 12,000원. 마감…",
+   "ai": false,
+   "dl": null
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "[스테이지엠] 서울·수도권 투어 공연 현장(하우스) 스태프 모집",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96336",
+   "date": "2027-01-02",
+   "region": "관악",
+   "deadline": "2027-01-12",
+   "firstSeen": "2027-01-02T13:23:17.702Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "스테이지엠 채용. 근무지 서울 관악구 신림로59길 23 (신림동). 경력무관. 시급 10,700원 ~ 10,700원. 마감…",
+   "ai": false,
+   "dl": null
+  },
+  {
+   "source": "artmore-job",
+   "sourceName": "아트모아 채용",
+   "title": "[할리퀸크리에이션즈] 서울숲 씨어터 하우스 스태프 모집 공고 (성동구)",
+   "url": "https://www.artmore.kr/sub/recruit/search_view.do?rec_idx=96335",
+   "date": "2027-01-02",
+   "region": "성동",
+   "deadline": null,
+   "firstSeen": "2027-01-02T13:23:17.702Z",
+   "category": "채용",
+   "audiences": [
+    "시민 일반"
+   ],
+   "summary": "할리퀸크리에이션즈 채용. 근무지 서울 성동구 서울숲2길 32-14 (성수동1가, 갤러리아 포레). 경력무관. 월급 10,700원 ~ 10,700원. 마감 원문…",
+   "ai": false,
    "dl": null
   },
   {
@@ -61383,6 +61451,23 @@
     "아동·청소년"
    ],
    "summary": "동작구진로직업체험지원센터 공지. 2025년 제10회 동작구청소년진로진학박람회 자원봉사자…",
+   "ai": false,
+   "deadline": null,
+   "dl": null
+  },
+  {
+   "source": "gangdong-gu",
+   "sourceName": "강동구청",
+   "title": "[강동문화재단]2025 강동 바람꽃 가족 축제 & 예술장터' 개최",
+   "url": "https://www.gangdong.go.kr/web/newportal/bbs/b_075/151678",
+   "date": "2025-10-02",
+   "region": "강동",
+   "firstSeen": "2027-01-02T13:23:17.702Z",
+   "category": "행사·공연",
+   "audiences": [
+    "가족·다문화"
+   ],
+   "summary": "",
    "ai": false,
    "deadline": null,
    "dl": null
